@@ -3,7 +3,7 @@
 > AI for chartered accountants in India: a practical map for CA firms on which workflows to start with, client-data controls, human review and pilots.
 
 Canonical: https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india
-Last updated: 2026-11-23
+Last updated: 2026-11-30
 
 CA insights · 2026-09-25 · Updated 11 November 2026 · 8 min read
 
@@ -143,6 +143,8 @@ The third advance tax instalment for 2026-27 falls on 15 December 2026, the firs
 
 Year-end is also when the creditors’ ledger gets tested: GST credit on bills unpaid after 180 days has to be reversed under rule 37, late payments to micro and small suppliers delay the income-tax deduction, and auditors start balance confirmations under SA 505. Read [how a CA can use AI for vendor reconciliation and year-end balance confirmations](https://pratikbajoria.com/blog/2026-11-23-ai-for-vendor-reconciliation-in-india-a-cas-method-for-year-end-balance-confirmations) for a matching workflow that keeps write-offs, reversals and confirmations with named people.
 
+On the audit side, more clients now run part of their close through AI tools, and that lands inside the auditor’s report: the section 143(3)(i) opinion on internal financial controls, rule 11(g) audit trail reporting and, for listed companies, the CFO’s certificate on changes in internal control. Read [how a CA should audit a client that uses AI](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls) for an inventory-and-test method and a rubric for what counts as a deficiency.
+
 ## Choosing the assistant itself: ChatGPT, Copilot or Gemini
 
 Once the rules are agreed, partners usually ask which assistant to license. My view is that the deciding factors are where client files already live, how clean folder permissions are, and what the vendor’s business terms say about training, retention and logs, not which demo looked best. I have set out a partner-ready rubric in [ChatGPT, Copilot or Gemini? How a CA firm in India should choose an AI assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant), alongside the [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india) that applies whichever tool you pick.
@@ -196,6 +198,7 @@ Use this as the index. The first list covers running a CA practice with AI; the 
 
 ### Tax, audit and GST workflows
 
+- [Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls)
 - [AI for Vendor Reconciliation in India: A CA’s Method for Year-End Balance Confirmations](https://pratikbajoria.com/blog/2026-11-23-ai-for-vendor-reconciliation-in-india-a-cas-method-for-year-end-balance-confirmations)
 - [Advance Tax by 15 December 2026: How a CA Firm Can Use AI Without Getting the Estimate Wrong](https://pratikbajoria.com/blog/2026-11-16-advance-tax-by-15-december-2026-how-a-ca-firm-can-use-ai-without-getting-the-estimate-wrong)
 - [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely)

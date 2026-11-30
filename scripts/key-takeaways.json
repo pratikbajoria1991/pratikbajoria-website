@@ -122,5 +122,12 @@
     "SA 505 requires the auditor to control confirmation requests; an AI agent emailing vendors from the client’s mailbox is not an external confirmation.",
     "Treat any vendor reply that changes bank details as a fraud risk to verify by call-back, never as a reconciliation item.",
     "Let AI extract, match, sort and draft; keep write-offs, GST reversals and MSME status with named people."
+  ],
+  "2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls": [
+    "Where an AI step sits inside a control over financial reporting, it falls within the auditor’s section 143(3)(i) opinion on internal financial controls.",
+    "Sort each AI use by what it can change: it drafts, it proposes an entry, or it posts directly; anything that posts needs IT general controls.",
+    "Test the human review around the tool and re-perform a sample of its outputs; NIST’s Generative AI Profile names automation bias as a risk.",
+    "Rule 11(g) audit trail reporting still applies to private companies exempt from IFC reporting; shared integration users and imported journals are the usual gaps.",
+    "For listed companies, the CEO and CFO must tell the auditors and audit committee about significant changes in internal control over financial reporting under SEBI’s Listing Regulations."
   ]
 }

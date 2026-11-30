@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-11-24
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-11-30
 
 ---
 
@@ -1160,6 +1160,7 @@ Share your sector, state, approximate business stage and a short description of 
 Canonical: https://pratikbajoria.com/blog
 Last updated: 2026-11-13
 
+- [Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls) - How a CA should audit a client that uses AI in its books: section 143(3)(i) IFC testing, rule 11(g) audit trail checks, SEBI CFO certification and a decision rubric.
 - [AI for Vendor Reconciliation in India: A CA’s Method for Year-End Balance Confirmations](https://pratikbajoria.com/blog/2026-11-23-ai-for-vendor-reconciliation-in-india-a-cas-method-for-year-end-balance-confirmations) - How a CA can use AI to reconcile vendor ledgers before the December close: statement matching, the 180-day GST and MSME checks, and SA 505 confirmations kept with the auditor.
 - [Advance Tax by 15 December 2026: How a CA Firm Can Use AI Without Getting the Estimate Wrong](https://pratikbajoria.com/blog/2026-11-16-advance-tax-by-15-december-2026-how-a-ca-firm-can-use-ai-without-getting-the-estimate-wrong) - How a CA firm can use AI for the 15 December 2026 advance tax instalment under the Income-tax Act, 2025: worksheets, AIS checks and client notes, with the estimate kept human.
 - [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely) - How a CA firm can use AI to remap templates, checklists and client letters from the 1961 Act to the Income-tax Act, 2025 without trusting model-made section numbers.
@@ -2272,6 +2273,156 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls
+
+> How a CA should audit a client that uses AI in its books: section 143(3)(i) IFC testing, rule 11(g) audit trail checks, SEBI CFO certification and a decision rubric.
+
+Canonical: https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls
+Last updated: 2026-11-30
+
+CA insights · 2026-11-30 · 7 min read
+
+How a CA should audit a client that uses AI in its books: section 143(3)(i) IFC testing, rule 11(g) audit trail checks, SEBI CFO certification and a decision rubric.
+
+Key takeaways
+
+- Where an AI step sits inside a control over financial reporting, it falls within the auditor’s section 143(3)(i) opinion on internal financial controls.
+- Sort each AI use by what it can change: it drafts, it proposes an entry, or it posts directly; anything that posts needs IT general controls.
+- Test the human review around the tool and re-perform a sample of its outputs; NIST’s Generative AI Profile names automation bias as a risk.
+- Rule 11(g) audit trail reporting still applies to private companies exempt from IFC reporting; shared integration users and imported journals are the usual gaps.
+- For listed companies, the CEO and CFO must tell the auditors and audit committee about significant changes in internal control over financial reporting under SEBI’s Listing Regulations.
+
+Interim audit work for March year-end companies usually starts around now, and this year one phrase keeps turning up in walkthroughs: “that step is done by the AI now.” Purchase invoices are read by an extraction tool. A bot matches the bank statement. Someone in finance drafts the provisions schedule with an assistant inside Excel.
+
+None of that is a problem in itself. The auditor’s question is whether a control still exists around each step, who owns the output, and whether the books still carry an audit trail you can report on. Here is the method I would use.
+
+## Why this is a reporting question, not a curiosity
+
+Four provisions make a client’s AI use something the auditor has to deal with.
+
+- **Internal financial controls.** Under [section 143(3)(i) of the Companies Act, 2013](https://www.indiacode.nic.in/handle/123456789/2114), the auditor reports whether the company has adequate internal financial controls with reference to financial statements and whether they operate effectively. For a listed company, section 134(5)(e) has the directors state that they laid those controls down. If an AI step sits inside a control, it is inside the scope of that opinion.
+- **The private company exemption.** [MCA notification G.S.R. 583(E)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_22_29_00008_201318_1517807327856&filename=Exemption+to+Private+Companies+under+section+462+of+CA%2C+2013.pdf&type=notification) of 13 June 2017 takes clause (i) away from private companies that are one person or small companies, or that have turnover below ₹50 crore in the latest audited financial statements and borrowings below ₹25 crore at all times during the year; a July 2017 corrigendum made the two limits cumulative. The exemption is lost if the company has defaulted in filing its financial statements or annual return.
+- **The audit trail.** The proviso to rule 3(1) of the Companies (Accounts) Rules, 2014 (inserted by [G.S.R. 205(E)](https://www.indiacode.nic.in/ViewFileUploaded?file=g.s.r._205%28e%29-company_%28accounts%29_amendment_rules%2C_2021.pdf&path=AC_CEN_22_29_00008_201318_1517807327856%2Frulesindividualfile%2F), for financial years starting on or after 1 April 2023) requires accounting software that records an audit trail of every transaction and an edit log of every change, which cannot be disabled. [Rule 11(g) of the Companies (Audit and Auditors) Rules](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_22_29_00008_201318_1517807327856&filename=g.s.r._206%28e%29-companies_%28audit_and_auditors%29_amendment_rules%2C_2021..pdf&type=rule) then has the auditor report whether that feature operated throughout the year for all transactions and was not tampered with. The IFC exemption does not remove this.
+- **Listed companies.** Under regulation 17(8) and Part B of Schedule II of the [SEBI Listing Regulations](https://www.sebi.gov.in/sebi%5Fdata/attachdocs/jun-2026/1780915347745.pdf), the CEO and CFO accept responsibility for internal control over financial reporting and must tell the auditors and the audit committee about significant changes in it during the year. Moving a review step from a person to a model looks to me like exactly that kind of change.
+
+## Step 1: get an honest inventory
+
+The AI policy on the client’s intranet is not the inventory. Ask the people who prepare the numbers, during the walkthrough, which tools they actually use, including any personal chatbot accounts. For each use, record five things: what goes in, what comes out, who acts on the output, which system or ledger it touches, and whose login it runs under.
+
+In mid-market finance teams, the uses that touch the financial statements tend to be the same few: document extraction in payables, bank or sub-ledger matching, accrual or provision drafts, variance commentary and, increasingly, an agent that posts something. My [month-end close guide](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams) describes where these usually sit in the close calendar.
+
+## Step 2: sort each use by what it can change
+
+I sort every use into one of three positions.
+
+1. **It drafts, and a person decides.** A provision schedule or a variance note. The control is the person’s review, and the AI is just a faster preparer.
+2. **It proposes an entry, and a person posts it.** Invoice extraction feeding a posting queue. The control is the approval before posting, plus a completeness check that every source document reached the queue.
+3. **It posts directly.** An integration that writes matched bank entries or journals into the ledger. Now the tool is part of the control, and it needs IT general controls: who can access and configure it, how changes are approved, and how exceptions are monitored.
+
+The third position is the one to slow down on. My piece on [AI agents in accounting](https://pratikbajoria.com/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised) sets out which tasks should never sit there without a human gate.
+
+## Step 3: test the review, not the model
+
+You cannot audit the model itself, but you can audit the human control around it. [NIST’s Generative AI Profile (NIST AI 600-1)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) names confabulation, meaning confidently stated but false output, as a core risk, and describes automation bias: excessive deference to automated systems. In practice that looks like a reviewer approving a whole batch of extracted invoices in minutes because the tool is “usually right”.
+
+So ask the reviewer what exactly they check, what would make them stop, and to show you the exceptions they raised this quarter. A review that has never rejected anything is a warning sign. Then re-perform a sample of AI outputs against the source documents. If you find an error the reviewer passed, the control did not operate, whatever the sign-off log says. It is the standard I apply in [AI in audit working papers](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human).
+
+## Step 4: follow the audit trail into the AI step
+
+AI integrations commonly undermine rule 11(g) in three ways.
+
+- **A shared integration user.** Every entry the tool posts shows the same user ID, so the edit log cannot show who approved what. Ask for a distinct service account and an approval record that links to each entry.
+- **Work done outside the books.** Entries prepared in an AI tool or spreadsheet and imported as one journal. The edit log starts at import, and everything before it, including any change a person made to the AI’s draft, is invisible.
+- **Settings the tool can change.** If the integration account has rights that could switch logging off on the tables it writes to, the “cannot be disabled” condition is in question.
+
+[Microsoft’s guidance on India audit trail requirements](https://learn.microsoft.com/en-us/dynamics365/finance/localizations/india/india-audit-trail-edit) for Dynamics 365 Finance states that customers remain responsible for operating in line with the legislation. For Tally-based clients, my [Tally Prime guide](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books) covers the posting side.
+
+## Step 5: change management for things that are not code
+
+Traditional change management looks for code releases. AI tools change in other ways: someone edits a prompt or a matching rule, or the vendor updates the underlying model without the client doing anything. Ask who can edit prompts and rules, whether those edits are logged and approved, whether the vendor notifies model changes, and whether the client re-tested after one. The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) organises this under its Govern, Map, Measure and Manage functions. It is a useful checklist of what a mature owner would have documented.
+
+Decision rubric for auditing a client’s AI use under internal financial controls. Evaluation framework only; adapt it to the engagement. Not audit guidance or benchmark data.
+
+| Client AI use | Control question | Minimum evidence | Deficiency signal |
+| --- | --- | --- | --- |
+| Drafts a schedule or note for a person | Does the reviewer check against source, not just read the draft? | Review evidence and exceptions raised; re-performed sample | The review has never rejected anything |
+| Extracts documents into a posting queue | Is every source document captured, and is posting approved? | Completeness check from document count to queue; approval record per entry | Totals do not tie, or approval is a batch click |
+| Matches bank or sub-ledger items | Who accepts each class of match, and on what basis? | Match basis recorded; reviewer sign-off per class; sample re-performed | Matches cleared with no basis shown |
+| Posts entries directly into the ledger | Do IT general controls cover the tool as part of the control? | Distinct service account; access list; exception monitoring | Shared user ID, or the account can change logging |
+| Prompts, rules and model versions | Are changes approved, logged and re-tested? | Change log; vendor model-change notices; re-test evidence | Outputs changed mid-year with no record of why |
+| Listed entity disclosure | Was the move to AI reported as a change in ICFR? | Audit committee papers; CFO certificate under regulation 17(8) | A significant control change was never mentioned |
+
+## What ends up in the report
+
+Most findings belong in the management letter, written specifically: which use, which control, what failed and what you recommend. Whether a deficiency is significant or a material weakness for the section 143(3)(i) opinion remains the auditor’s judgement, made on the same basis as any other control. The audit trail points are different. If AI-posted entries were not captured by an operating edit log for part of the year, that is a fact you may have to report under rule 11(g), and the client should hear it in December, not May.
+
+The [NFRA principles on technology in audit](https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean) cover the auditor’s own tools; this is the client’s side.
+
+## Monday-morning checklist
+
+- Ask in every walkthrough this week: “Does any AI tool prepare, match or post anything here?”
+- Build the inventory: input, output, who acts, which system, whose login.
+- Sort each use into drafts, proposes or posts; scope IT general controls for anything that posts.
+- Ask each reviewer for the exceptions they raised this quarter, then re-perform a sample against source documents.
+- Check the integration user ID, whether imported journals hide prior edits, and whether logging can be switched off.
+- Ask who can change prompts, rules or models, and see the last change record.
+- For listed clients, check whether the move to AI was reported to the audit committee as a change in internal control.
+
+For the wider picture, start from the [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india) and the [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india). If you want to see where AI is worth adding to your own practice or finance team, take the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard), look at the scoped [AI Opportunity Audit](https://pratikbajoria.com/audit), or [book a discovery call](https://pratikbajoria.com/#contact).
+
+## Frequently asked questions
+
+### Does a client’s use of AI change the auditor’s IFC reporting?
+
+Not the reporting requirement, but it changes what you test. Where an AI step sits inside a control over financial reporting, it falls within the section 143(3)(i) opinion. Test the human review around the tool, re-perform a sample of its outputs, and treat any tool that posts entries directly as part of the control, with IT general controls over access and changes.
+
+### Do small private companies need IFC reporting if they use AI?
+
+Under MCA notification G.S.R. 583(E) of 2017, as corrected, clause (i) of section 143(3) does not apply to private companies that are one person or small companies, or that have turnover below ₹50 crore and borrowings below ₹25 crore, provided they have not defaulted in filing financial statements or annual returns. Rule 11(g) audit trail reporting still applies to them.
+
+### Does an AI tool posting entries break the audit trail requirement?
+
+Not automatically. The software must still record an audit trail and edit log for every transaction that cannot be disabled. Problems arise when the tool posts under a shared user ID, when entries are prepared outside the books and imported as one journal, or when the integration account can switch logging off.
+
+## Keep reading in this topic
+
+Part of [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
+
+- [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams)
+- [AI Agents for Accounting in India: What to Let Them Do Unsupervised](https://pratikbajoria.com/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised)
+- [AI Tools for Statutory Audit in India: What NFRA’s 2026 Principles Mean](https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean)
+- [AI for Audit Working Papers in India: What a CA Should Automate and What Must Stay Human](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human)
+
+Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+
+## Sources
+
+- [India Code — The Companies Act, 2013 (sections 134(5)(e) and 143(3)(i))](https://www.indiacode.nic.in/handle/123456789/2114)
+- [Ministry of Corporate Affairs — G.S.R. 583(E), 13 June 2017 (exemption to private companies, including section 143(3)(i)), via India Code](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_22_29_00008_201318_1517807327856&filename=Exemption+to+Private+Companies+under+section+462+of+CA%2C+2013.pdf&type=notification)
+- [Ministry of Corporate Affairs — G.S.R. 205(E), Companies (Accounts) Amendment Rules, 2021 (audit trail proviso to rule 3(1)), via India Code](https://www.indiacode.nic.in/ViewFileUploaded?file=g.s.r._205%28e%29-company_%28accounts%29_amendment_rules%2C_2021.pdf&path=AC_CEN_22_29_00008_201318_1517807327856%2Frulesindividualfile%2F)
+- [Ministry of Corporate Affairs — G.S.R. 206(E), Companies (Audit and Auditors) Amendment Rules, 2021 (rule 11(g)), via India Code](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_22_29_00008_201318_1517807327856&filename=g.s.r._206%28e%29-companies_%28audit_and_auditors%29_amendment_rules%2C_2021..pdf&type=rule)
+- [SEBI — Listing Obligations and Disclosure Requirements Regulations, 2015 (amended up to 22 January 2026), regulation 17(8) and Schedule II Part B](https://www.sebi.gov.in/sebi%5Fdata/attachdocs/jun-2026/1780915347745.pdf)
+- [NIST — AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+- [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Microsoft Learn — Audit trail and edit logs for accounting software in India (Dynamics 365 Finance)](https://learn.microsoft.com/en-us/dynamics365/finance/localizations/india/india-audit-trail-edit)
+
+*Disclaimer: this article is general educational commentary from implementation and audit experience. It is not audit, legal or regulatory advice, and it does not replace the Standards on Auditing or ICAI guidance on reporting on internal financial controls and audit trails. Section and rule references are to the Companies Act, 2013, the related MCA rules and notifications as published on India Code, and the SEBI Listing Regulations as amended up to 22 January 2026; check the current texts and any later amendments before scoping an engagement or forming an opinion, and apply your own professional judgement to each client.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [month-end close guide](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams)
+- [AI agents in accounting](https://pratikbajoria.com/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised)
+- [AI in audit working papers](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human)
+- [Tally Prime guide](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books)
+- [NFRA principles on technology in audit](https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean)
+- [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
+- [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5117,248 +5268,106 @@ For assessees who deduct or collect tax, the auditor reports the number of trans
 
 ---
 
-# Drafting Replies to GST and Income Tax Notices With AI Without Losing Control
+# The Monday Morning Test for Any AI Workflow
 
-> A GST or income-tax notice reply is a legal position with a deadline. Here is the clock for ASMT-10, section 74A and appeals, the e-proceedings rules, and where AI helps.
+> If the team cannot explain the workflow in five minutes on Monday, it is not ready for a model.
 
-Canonical: https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control
-Last updated: 2026-10-22
+Canonical: https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow
+Last updated: 2026-10-07
 
-CA insights · 2026-10-12 · 8 min read
+AI implementation · 2026-09-29 · Updated 7 Oct 2026 · 5 min read
 
-Two facts shape every notice reply I review. A GST scrutiny notice in Form ASMT-10 gives the taxpayer 30 days from service to explain, unless the officer allows longer. And a response submitted through the income-tax e-proceedings facility [cannot be edited once it is filed](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq). Put those together and the risk of AI in notice work is obvious: a fast, fluent draft that nobody checked becomes a permanent record before a tax officer.
+If the team cannot explain the workflow in five minutes on Monday, it is not ready for a model.
 
-That is not an argument for avoiding AI. A good reply is mostly organisation: the timeline, the documents, the reconciliation and the relevant provisions, and AI is very good at organisation. The legal position taken on a client’s behalf is a different matter. Below I set out the clock for the common notices, then split the work between the tool and the CA who signs off, using a GST scrutiny notice and an income-tax mismatch query as the two examples.
+If the team cannot explain the workflow in five minutes on Monday, it is not ready for a model. Most AI workflows fail quietly. The model works in a sandbox; the Monday morning handoff does not. The test I use is deliberately simple, so it survives busy weeks, and it can be run as a fifteen-minute stand-up.
 
-## Know the clock before you open a tool
+## The five questions
 
-Deadlines decide how much drafting help you can afford to verify. For GST return scrutiny, [Rule 99 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter11/rule99_v1.00.html) has the proper officer issue Form GST ASMT-10 seeking an explanation within 30 days of service, or a longer period the officer allows. The taxpayer replies in ASMT-11, and if the explanation is accepted the officer issues ASMT-12.
+**1. Who owns it?** One named person accountable for the outcome — not “the finance team” and not the vendor. If ownership is shared, name who breaks the tie.
 
-For demands relating to financial year 2024-25 onwards, [section 74A of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html) sets a single framework: the show cause notice must be issued within 42 months from the due date for the annual return of that year, and the order within 12 months of the notice, extendable by up to six months by a senior officer for recorded reasons.
+**2. What is the metric?** One number that already matters: cycle time, rework, aged exceptions, review hours, days to close. If the metric only exists because the pilot created it, be suspicious.
 
-On the income-tax side, remember that the [Income-tax Act, 2025 came into force on 1 April 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005). Check which Act and which section a notice cites before anyone, human or machine, starts drafting.
+**3. What happens to exceptions?** Where does an item go when the tool is unsure or wrong, who clears it, and by when? A workflow without an exception path is a workflow that silently drops things.
 
-Key GST and income-tax notice timelines, from the official texts. Check the notice itself: an officer may allow a longer period, and dates run from service or communication.
+**4. What data may the tool see?** Name the data classes. Client identity, unpublished financials, payroll and advice drafts are restricted by default. If the answer is “whatever people paste in”, stop here.
 
-| Stage | Form or channel | Time limit | Source |
-| --- | --- | --- | --- |
-| GST scrutiny of returns: explanation sought | ASMT-10, reply in ASMT-11 | 30 days from service of the notice, or a longer period the officer allows | [Rule 99, CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter11/rule99_v1.00.html) |
-| GST demand, FY 2024-25 onwards: show cause notice | Section 74A | Within 42 months from the due date of the annual return for the year | [Section 74A, CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html) |
-| GST demand, FY 2024-25 onwards: order | Section 74A | Within 12 months of the notice, extendable by up to six months for recorded reasons | [Section 74A, CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html) |
-| GST appeal against an order | Appeal to the Appellate Authority | Three months from communication of the order; a further one month may be allowed for sufficient cause | [Section 107, CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter18/section107_v1.00.html) |
-| GST appeal: pre-deposit | With the appeal | The admitted amount in full, plus 10% of the tax in dispute, capped at ₹20 crore under the CGST Act | [Section 107(6), CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter18/section107_v1.00.html) |
-| Income-tax notices and intimations | e-Proceedings on the e-filing portal | As stated in the notice; the submit button can lapse after the response due date for CPC notices | [e-Proceedings FAQ](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq) |
+**5. When is the review?** A recurring slot in the calendar where someone looks at the metric and a sample of outputs. If it is not booked, it will not happen in filing season.
 
-The appeal clock matters for drafting because the reply at notice stage is the record the appellate authority will read later. A weak or inconsistent reply drafted in a hurry is hard to repair three months on.
+If any answer is blank, pause the rollout. Not cancel — pause. Blank answers are cheap to fix before go-live and expensive to fix after.
 
-## What AI does well in notice work
+## A worked example: bank reconciliation in a small practice
 
-- Reading a long notice and listing every specific discrepancy or allegation, with the paragraph it appears in, so nothing is missed in the reply.
-- Building a dated chronology from the client’s returns, correspondence and payment records.
-- Producing the reconciliation the officer is implicitly asking for, for example GSTR-1 against GSTR-3B, or books against the figures in the [Annual Information Statement](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs).
-- Drafting a first version of the reply in a clear structure: facts, reconciliation, submissions, documents enclosed.
-- Preparing the index of annexures and checking that every document referred to is actually attached.
+Take an illustrative CA practice using AI to suggest matches between bank statements and client books. Owner: the manager for that client group. Metric: unreconciled items older than the review date. Exceptions: anything the tool marks below its confidence threshold, plus any match over a value limit the partner sets, goes to a queue the article assistant clears and the manager reviews. Data: bank statements and ledgers stay inside the firm’s approved environment; nothing goes to consumer chatbots. Review: fifteen minutes every Monday on the queue and a sample of auto-matched items.
 
-## What stays with a named CA
+Notice what is missing: the model name. The test does not care which tool you use. It cares whether the work around the tool is designed. That is also why the test travels well across functions — collections, vendor onboarding, WhatsApp intake, document extraction.
 
-Three things. First, the facts check: every number in the reply ties to a source document the reviewer has seen. Second, the legal position: whether to accept and pay, contest, or partly accept, and on what grounds. Third, the decision to file and the filing itself.
+## What failure usually looks like
 
-I would add a fourth for AI drafts specifically: every provision, circular or case cited must be checked against the official text. General-purpose assistants still produce confident references that do not exist or do not say what the draft claims. A reply that cites a non-existent judgment does more damage than a short reply that cites none.
+The metric improves in week one because people are paying attention, then drifts back. Exceptions accumulate because nobody owns the queue. Someone pastes client data into an unapproved tool because the approved one was slower. Each of these is a Monday-test failure that was visible early.
 
-## Mismatch queries start in the AIS
+**Related reading:** start with the [AI for chartered accountants in India](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india) hub, then [AI tools that pay back for finance and CA teams](https://pratikbajoria.com/blog/best-ai-tools-chartered-accountants-finance-professionals), [Notion as a finance control layer](https://pratikbajoria.com/blog/notion-for-finance-professionals-templates-dashboards-workflows).
 
-Many income-tax queries begin with a difference between the return and what third parties reported. The Department’s [Form 168 FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs) explain that the Annual Information Statement shows transactions reported by banks, employers, fund houses, brokers and registrars, and that inaccurate entries should be corrected through the feedback option on the portal. The same FAQs make the point that all actual income must be reported even if it is missing from the AIS.
+## Why most workflows fail on a Monday, not in the demo
 
-This is a good place for AI-assisted preparation before any notice arrives: compare the AIS with the client’s books each year, list differences, and draft the feedback or explanation while the facts are fresh.
+Most AI workflows do not fail in the demo. They fail on a Monday morning, when the person who set them up is on leave, the input file has a new column, and nobody is sure whether last week's output was checked before it went to a client.
 
-## Income-tax e-proceedings: what the portal allows
+That is the normal outcome rather than bad luck. Gartner predicted that [at least 30% of generative AI projects would be abandoned after proof of concept by the end of 2025](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025), citing poor data quality, inadequate risk controls, escalating costs or unclear business value. Meanwhile Microsoft and LinkedIn's 2024 Work Trend Index found that [75% of knowledge workers already use generative AI at work, and 78% of those users bring their own tools](https://news.microsoft.com/source/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/). The workflow is often running before anyone has designed it.
 
-The Department’s [e-Proceedings user manual](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings) says the service lets any registered user view and respond to notices, intimations and letters from the Assessing Officer, CPC or any other income-tax authority, including defective-return notices, prima facie adjustments and suo motu rectifications. A taxpayer can add an authorised representative to respond on their behalf, and each submission generates a transaction ID.
+In a CA or finance team, the test has a specific shape. Can the reviewer see the source document behind each output? Is there a list of what the tool got wrong last week, and what was done about it? Does the article assistant know which client files may never go into it? If the answer to any of those is a shrug, the problem is the operating design, not the model. For the firm-level rules, see the [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india). For a CA-specific map of where to start, see [AI for chartered accountants in India](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
 
-Three portal rules change how I use AI here. Responses can be marked as full or partial, so a holding partial response with the key reconciliation is often better than a rushed full one. Submitted responses can be viewed but [not edited](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq). And for CPC notices the submit button becomes inactive once the response due date has lapsed. Build the AI-assisted draft early, but treat the upload as a one-way door that a named CA opens.
+## Monday-morning checklist
 
-## A review checklist before anything is filed
+- Name the owner.
+- Name the metric that already matters.
+- Name the exception path and who clears it.
+- Name the data classes the tool may see.
+- Book the weekly review — if any line is blank, pause the rollout.
 
-I use this list on every AI-assisted reply. It is short on purpose, so that people actually use it under deadline pressure.
+## Keep reading in this topic
 
-- The notice section, Act and tax period are confirmed against the notice itself, including whether it cites the Income-tax Act, 1961 or the Income-tax Act, 2025.
-- The deadline is diaried from the date of service or communication, not the date the client forwarded the notice.
-- Every figure in the draft ties to a return, the books or the AIS, with the working on file.
-- Every section, rule, circular and case cited has been opened and read in the official text.
-- The legal position (accept, contest or partly accept) is recorded as the reviewing CA’s decision.
-- Annexures listed in the reply match the files actually uploaded.
-- The AI draft, the reviewer’s changes and the filed version are all kept on the client file.
+This guide is part of [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india).
 
-## Client data rules for notice work
+- [A 90-Day AI Opportunity Audit Without the Theatre](https://pratikbajoria.com/audit)
+- [Why Most Corporate AI Pilots Never Reach Production](https://pratikbajoria.com/blog/corporate-ai-pilots)
 
-Notice files contain more personal and sensitive data than almost any other work in a practice. Use firm-controlled tools with retention settings you have checked, and share only what the task needs. The [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) were notified in November 2025 with an 18-month phased timeline, which is enough time to set this up properly but not enough to ignore it. My [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india) covers the wider review gates.
-
-- No client notice goes into a personal chatbot account.
-- Redact identifiers where the task does not need them.
-- Keep the AI draft, the reviewer’s changes and the final filed reply in the file.
-- Log who reviewed and approved each reply.
-
-## Frequently asked questions
-
-### How long do I have to reply to a GST ASMT-10 notice?
-
-Rule 99 of the CGST Rules provides for an explanation within 30 days of service of the notice, or such further period as the proper officer may permit. The reply is filed in Form GST ASMT-11.
-
-### Can I use ChatGPT to draft a reply to a tax notice?
-
-You can use an approved, firm-controlled assistant to organise facts and prepare a first draft. A CA must check every fact and citation against source documents and official texts, decide the legal position, and approve the final reply before filing.
-
-### What is the time limit under section 74A of the CGST Act?
-
-For financial year 2024-25 onwards, the show cause notice must be issued within 42 months from the due date for furnishing the annual return for that year, and the order within 12 months of the notice, extendable by up to six months.
-
-### How do I correct a wrong entry in the AIS?
-
-Open the AIS on the e-filing portal, select the transaction and submit feedback with the appropriate reason, such as incorrect, duplicate or not related. The Taxpayer Information Summary updates after the feedback is processed; it cannot be edited directly.
-
-### Can I edit a response after submitting it on the income-tax e-filing portal?
-
-No. The Income Tax Department’s e-Proceedings FAQ says a response cannot be edited once submitted. You can view what was submitted, so check the draft fully before uploading.
-
-### How long do I have to file a GST appeal against an order?
-
-Section 107 of the CGST Act allows three months from the date the order is communicated, and the Appellate Authority may allow a further one month if there was sufficient cause for the delay. A pre-deposit of the admitted amount plus 10% of the disputed tax is required.
+Also useful: [AI implementation for finance teams: the CFO and controller guide](https://pratikbajoria.com/ai-implementation-for-finance-teams).
 
 ## Sources
 
-- [CBIC: Rule 99, CGST Rules, 2017 (scrutiny of returns, ASMT-10/11/12)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter11/rule99_v1.00.html)
-- [CBIC: Section 74A, CGST Act, 2017](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter15/Section74A_v1.00.html)
-- [Income Tax Department: Form No. 168 (Annual Information Statement) FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs)
-- [PIB: Income-tax Act, 2025 comes into force from 1 April 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005)
-- [PIB: Government notifies DPDP Rules (14 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
-- [CBIC: Section 107, CGST Act, 2017 (appeals to Appellate Authority)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter18/section107_v1.00.html)
-- [Income Tax Department: e-Proceedings FAQ (e-filing portal)](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq)
-- [Income Tax Department: e-Proceedings user manual](https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Gartner — 30% of generative AI projects predicted to be abandoned after proof of concept by end of 2025 (29 July 2024)](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025)
+- [Microsoft and LinkedIn — 2024 Work Trend Index](https://news.microsoft.com/source/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/)
 
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+Educational commentary from implementation work — not personalised financial, tax, legal or investment advice. Verify vendor pricing, privacy terms and your own policies before you buy.
+
+Tools worth evaluating
+
+[**Notion** Knowledge management and workspace Visit Notion official site ↗](https://www.notion.so/product)
+
+Tool links go to the vendor’s official site. No affiliate tracking is active on this page yet. Recommendations are based on fit for finance, ops and AI implementation work — not on commission.
 
 *Educational content; not financial, investment, or legal advice.*
 
 ## Related
-- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [DPDP Act and AI in CA firms: a client-data decision rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
-- [Using AI for TDS Reconciliation in Indian CA Firms: From 26AS to Form 168](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168)
-- [How Indian CA Firms Can Use AI for GST Reconciliation Without Risking Client Data](https://pratikbajoria.com/blog/2026-09-28-how-indian-ca-firms-can-use-ai-for-gst-reconciliation-without-risking-client-data)
-- [AI for Tax Audit in India: Form 3CD This Year, Form 26 Next Year](https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# AI for Tax Audit in India: Form 3CD This Year, Form 26 Next Year
-
-> Form 26 replaces Form 3CD from tax year 2026-27. Where AI helps a CA prepare tax audit data, and where the reported position must stay with the signer.
-
-Canonical: https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year
-Last updated: 2026-10-22
-
-CA insights · 2026-10-09 · 5 min read
-
-**Key takeaways**
-
-- Form No. 26 under section 63 of the Income-tax Act, 2025 applies for tax years beginning on or after 1 April 2026; Forms 3CA, 3CB and 3CD continue for assessment years up to 2026-27.
-- AI helps with the data work: ledger scrutiny, TDS/TCS reconciliation, cross-checking books against the Annual Information Statement and drafting document requests.
-- Clause answers, the classification of observations and the signature stay with the accountant.
-- Form 26 asks for the IP address and country of the server holding electronic books and the address of the India-located daily backup (Rule 46).
-- Use the remaining Form 3CD season as a pilot before Form 26 work starts.
-
-Tax audit is about to change shape, and that makes this a sensible moment to decide where AI belongs in it. The [Income-tax Act, 2025 came into force on 1 April 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005), and with it a new tax audit report: [Form No. 26 under section 63](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs), which applies to tax years beginning on or after 1 April 2026. For audits relating to assessment year 2026-27 and earlier, Forms 3CA, 3CB and 3CD [continue to apply](https://taxguru.in/income-tax/ay-2026-27-tax-audit-forms-3ca-3cb-3cd-apply-form-26-starts.html).
-
-So most practices will run one more season on Form 3CD while preparing for a form that is built very differently. In both, my view is the same: AI can do a great deal of the data work behind the clauses, and none of the reporting judgement.
-
-## What actually changes with Form 26
-
-The Department’s [Form 26 FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs) describe a report in four parts: Part A for the assessee’s particulars, Part B for the statement of particulars under section 63, Part C where accounts are audited under another law (the old Form 3CA case) and Part D where they are not (the old Form 3CB case). The signing accountant must quote a UDIN, and the firm registration number where the audit is in the firm’s name.
-
-- Business threshold: total sales, turnover or gross receipts above ₹1 crore, rising to ₹10 crore where cash receipts and cash payments each stay within 5% of the total ([Form 26 FAQ 3](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)).
-- Profession threshold: gross receipts above ₹50 lakh.
-- Due date: one month before the return due date, so 30 September or 31 October depending on the return deadline.
-
-Three design choices matter for automation. Every clause in Part B needs a mandatory Yes or No answer. Detailed schedules are triggered only when a clause is answered Yes. And the FAQs say the data has been aligned with the return of income so that it can, going forward, be used to populate the ITR. That is a structured-data report, which is exactly the kind of work machines handle well, and exactly the kind where one wrong flag flows straight into the return.
-
-## Where AI genuinely helps in tax audit preparation
-
-Most of the hours in a tax audit go into pulling, classifying and tying out data rather than forming opinions. That is where I would point AI first, always on data the firm controls.
-
-- Ledger scrutiny for clause-relevant items: payments that could breach cash limits, expenses that may be personal or capital in nature, and entries that need a second look before the clause answer is drafted.
-- Reconciling TDS and TCS. Form 26 asks the auditor for the number of transactions reported and not reported in the TDS/TCS returns as they stand after the latest correction, and the amount not reported ([FAQ 38](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)). Matching ledgers to returns at transaction level is tedious and well suited to scripts.
-- Cross-checking the client’s books against the [Annual Information Statement](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs), so that differences are explained before the report is signed rather than after a notice arrives.
-- Drafting the first version of the explanatory notes and the list of documents to request from the client.
-
-## Where it must not decide
-
-Form 26 asks the auditor to classify every observation or qualification clause-wise as made on a test-check basis applying materiality, based on management representation, or as something the auditor was unable to verify ([FAQ 35](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)). It also asks for the impact on profit, loss or book profit of qualifications and other matters in the statutory audit ([FAQ 36](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)). Those are judgements about evidence. An AI tool can help assemble the evidence; it cannot decide which category applies, and it cannot sign.
-
-The same goes for every Yes or No answer that carries a tax consequence. I would let AI propose an answer with the supporting ledger extract, and require the engagement partner or manager to accept each one explicitly. If the reviewer cannot see why the tool proposed Yes, the answer stays blank until they can.
-
-## Watch the new data-location question
-
-One Form 26 change touches technology directly. Under Rule 46, where books of account are kept electronically they must remain accessible in India at all times, with a daily backup on servers located in India, and Form 26 asks for the IP address and country of the server holding the accounting data and the address of the India-located backup server ([FAQ 18](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)).
-
-That has two consequences for a practice. You will need to ask clients where their cloud accounting data actually sits, and you should ask the same question of any AI or data tool your own team uses on client books. If a tool cannot tell you where it stores and processes data, it is not ready for tax audit work.
-
-## How I would prepare a practice this year
-
-Use the remaining Form 3CD season as the pilot. Pick two or three clause areas with heavy data work, script the extraction and matching, and keep the reviewer’s sign-off on every output. By the time Form 26 work starts for tax year 2026-27, the firm will know which steps are reliable and which still need a human doing them end to end. My [90-day pilot playbook](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india) sets out how to run that test.
-
-- Map each Form 26 Part B clause to the data source in the client’s books.
-- Build reusable checks for the high-volume clauses first: TDS/TCS, loans and deposits by mode, and quantitative details for trading and manufacturing clients.
-- Write down, per clause, what the tool may propose and what only a reviewer may conclude.
-- Ask every client about server location and backups before fieldwork, not during it.
-
-The same evidence often feeds the companies audit report. For the CARO side, see [AI for CARO 2020 reporting: where it helps and where judgement stays](https://pratikbajoria.com/blog/2026-10-16-ai-for-caro-2020-reporting-where-it-helps-and-where-judgement-stays); for training juniors to check tool output on both reports, see [AI and articleship](https://pratikbajoria.com/blog/2026-10-15-ai-and-articleship-how-ca-firms-should-train-article-assistants-now).
-
-## Frequently asked questions
-
-### When does Form 26 replace Form 3CD?
-
-Form No. 26 applies for tax years beginning on or after 1 April 2026, under section 63 of the Income-tax Act, 2025. Forms 3CA, 3CB and 3CD continue for tax audits relating to assessment years up to 2026-27.
-
-### Can AI fill in a tax audit report?
-
-It can prepare the data and propose answers for review, which is where most of the time goes. The clause answers, the categorisation of observations and the signature remain the accountant’s responsibility, and every proposed answer should be checked against the books before it is accepted.
-
-### What is the tax audit threshold under the new Act?
-
-According to the Department’s Form 26 FAQs, business turnover above ₹1 crore (₹10 crore where cash receipts and payments each stay within 5%), professional receipts above ₹50 lakh, and certain presumptive taxation cases.
-
-### Does server location matter for tax audit now?
-
-Yes. Form 26 asks for the IP address and country of the server holding electronic books and the address of the India-located daily backup, in line with Rule 46 of the Income-tax Rules, 2026.
-
-## Sources
-
-- [Income Tax Department: Form No. 26 FAQs (tax audit under section 63, Income-tax Act, 2025)](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)
-- [PIB: Income-tax Act, 2025 comes into force from 1 April 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005)
-- [TaxGuru: AY 2026-27 tax audit — Forms 3CA, 3CB and 3CD still apply; Form 26 starts later](https://taxguru.in/income-tax/ay-2026-27-tax-audit-forms-3ca-3cb-3cd-apply-form-26-starts.html)
-- [Income Tax Department: Form No. 168 (Annual Information Statement) FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [AI for Audit Working Papers in India: What a CA Should Automate and What Must Stay Human](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human)
-- [Using AI for TDS Reconciliation in Indian CA Firms: From 26AS to Form 168](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168)
-- [AI for Internal Audit in Indian Companies: A Practical Starting Point](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [Drafting Replies to GST and Income Tax Notices With AI Without Losing Control](https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control)
+- [AI for chartered accountants in India](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
+- [AI tools that pay back for finance and CA teams](https://pratikbajoria.com/blog/best-ai-tools-chartered-accountants-finance-professionals)
+- [Notion as a finance control layer](https://pratikbajoria.com/blog/notion-for-finance-professionals-templates-dashboards-workflows)
+- [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
+- [A 90-Day AI Opportunity Audit Without the Theatre](https://pratikbajoria.com/audit)
+- [Why Most Corporate AI Pilots Never Reach Production](https://pratikbajoria.com/blog/corporate-ai-pilots)
+- [AI implementation for finance teams: the CFO and controller guide](https://pratikbajoria.com/ai-implementation-for-finance-teams)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
 
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 36 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 37 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [Drafting Replies to GST and Income Tax Notices With AI Without Losing Control](https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control.md)
 - [Finance AI ROI for Mid-Market Companies in India: A CA's Decision Rubric](https://pratikbajoria.com/blog/2026-10-12-finance-ai-roi-for-mid-market-companies-in-india-a-cas-decision-rubric.md)
+- [AI for Tax Audit in India: Form 3CD This Year, Form 26 Next Year](https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year.md)
 - [AI for Internal Audit in Indian Companies: A Practical Starting Point](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point.md)
 - [AI Courses for Chartered Accountants in India: What Is Actually Worth It](https://pratikbajoria.com/blog/2026-10-07-ai-courses-for-chartered-accountants-in-india-what-is-worth-it.md)
 - [How Audit and Accounting Firms in India Are Using AI in 2026](https://pratikbajoria.com/blog/2026-10-07-how-audit-and-accounting-firms-in-india-are-using-ai.md)
@@ -5371,7 +5380,6 @@ This file is capped at about 450k characters. 36 older articles are not included
 - [AI Controls Checklist for CA Firms in India: Practical Review Gates](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india.md)
 - [AI for Chartered Accountants: Practical Use Cases and Control Gates](https://pratikbajoria.com/blog/ai-for-chartered-accountants-practical-use-cases-and-controls.md)
 - [AI for Audit Working Papers in India: What a CA Should Automate and What Must Stay Human](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human.md)
-- [The Monday Morning Test for Any AI Workflow](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow.md)
 - [How Indian CA Firms Can Use AI for GST Reconciliation Without Risking Client Data](https://pratikbajoria.com/blog/2026-09-28-how-indian-ca-firms-can-use-ai-for-gst-reconciliation-without-risking-client-data.md)
 - [WhatsApp Automation That Still Feels Like Customer Care](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care.md)
 - [AI for Chartered Accountants in India: A Practical Implementation Hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india.md)
