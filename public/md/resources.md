@@ -3,7 +3,6 @@
 > Free business workflow automation, MSME operations, cross-border and startup resources. Download the MSME evidence readiness checklist free.
 
 Canonical: https://pratikbajoria.com/resources
-Last updated: 2026-09-18
 
 Free practical tools
 

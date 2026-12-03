@@ -11,8 +11,8 @@
       "title": "I help companies actually implement AI.",
       "summary": "Homepage of Pratik Bajoria, a Chartered Accountant in Kolkata and AI consultant for CA firms and businesses in India: AI Opportunity Audit, workflow automation, finance and compliance AI, workshops, process, FAQ and contact details.",
       "section": "core",
-      "lastModified": "2026-11-11",
-      "tokens": 4560
+      "lastModified": null,
+      "tokens": 4568
     },
     {
       "path": "/audit",
@@ -41,8 +41,8 @@
       "title": "Finance team AI enablement.",
       "summary": "Finance team AI enablement: half-day executive workshop plus optional two-week cohort follow-on. Prompt libraries, SOPs and usage policy sketch.",
       "section": "core",
-      "lastModified": "2026-11-11",
-      "tokens": 921
+      "lastModified": null,
+      "tokens": 914
     },
     {
       "path": "/resources",
@@ -51,8 +51,8 @@
       "title": "Practical resources for the work ahead.",
       "summary": "Free business workflow automation, MSME operations, cross-border and startup resources. Download the MSME evidence readiness checklist free.",
       "section": "core",
-      "lastModified": "2026-09-18",
-      "tokens": 724
+      "lastModified": null,
+      "tokens": 717
     },
     {
       "path": "/msme-services",
@@ -71,8 +71,8 @@
       "title": "Insights",
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
-      "lastModified": "2026-11-13",
-      "tokens": 5406
+      "lastModified": null,
+      "tokens": 5400
     },
     {
       "path": "/startup-operations",
@@ -81,8 +81,8 @@
       "title": "Startup operations, from setup to scale.",
       "summary": "Startup operations support tailored to your stage, city and budget: workspace search, business operations, finance workflows and AI automation, with partner scope made clear.",
       "section": "core",
-      "lastModified": "2026-11-01",
-      "tokens": 1297
+      "lastModified": null,
+      "tokens": 1291
     },
     {
       "path": "/topics",
@@ -91,8 +91,8 @@
       "title": "Practical answers for the AI and finance questions business leaders ask.",
       "summary": "A practical topic guide to AI for Chartered Accountants, finance professionals, entrepreneurs and business leaders from Pratik Bajoria.",
       "section": "core",
-      "lastModified": "2026-11-11",
-      "tokens": 2394
+      "lastModified": null,
+      "tokens": 2388
     },
     {
       "path": "/ai-automation-in-india",
@@ -161,8 +161,8 @@
       "title": "Privacy in plain English.",
       "summary": "Privacy notice for pratikbajoria.com: what the discovery-call, cross-border and newsletter forms store, who can see it, and how to ask for deletion.",
       "section": "legal",
-      "lastModified": "2026-09-18",
-      "tokens": 775
+      "lastModified": null,
+      "tokens": 769
     },
     {
       "path": "/blog/2026-09-14-how-much-should-a-mid-market-finance-team-budget-for-ai",

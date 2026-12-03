@@ -3,7 +3,6 @@
 > Privacy notice for pratikbajoria.com: what the discovery-call, cross-border and newsletter forms store, who can see it, and how to ask for deletion.
 
 Canonical: https://pratikbajoria.com/privacy
-Last updated: 2026-09-18
 
 When you submit a discovery-call request or a cross-border partnership enquiry, or subscribe to the AI Implementation Brief, this site stores the information you provide — such as your name, email, company, phone number and message — in a private Cloudflare D1 database so Pratik can respond and manage the relationship.
 

@@ -3,7 +3,6 @@
 > A practical topic guide to AI for Chartered Accountants, finance professionals, entrepreneurs and business leaders from Pratik Bajoria.
 
 Canonical: https://pratikbajoria.com/topics
-Last updated: 2026-11-11
 
 Topic guide · AI · Finance · Business systems
 

@@ -3,7 +3,6 @@
 > Finance team AI enablement: half-day executive workshop plus optional two-week cohort follow-on. Prompt libraries, SOPs and usage policy sketch.
 
 Canonical: https://pratikbajoria.com/workshops
-Last updated: 2026-11-11
 
 Team enablement · Paid workshop
 

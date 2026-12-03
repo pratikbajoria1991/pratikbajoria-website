@@ -3,7 +3,6 @@
 > Startup operations support tailored to your stage, city and budget: workspace search, business operations, finance workflows and AI automation, with partner scope made clear.
 
 Canonical: https://pratikbajoria.com/startup-operations
-Last updated: 2026-11-01
 
 For founders · Tailored operating support
 
