@@ -10,8 +10,9 @@
 #opportunity-scan-form legend{width:100%;padding:0 0 11px;margin:0 0 15px;border-bottom:1px solid var(--line);font:500 11px var(--mono);letter-spacing:.05em;text-transform:uppercase}
 .opportunity-field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}
 .opportunity-field-grid label{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:600;line-height:1.45}
-.opportunity-field-grid input:not([type=checkbox]),.opportunity-field-grid select{width:100%;min-height:43px;border:1px solid #c8c6bb;border-radius:2px;background:#fffefa;padding:9px 11px;color:var(--ink);font:400 12px var(--sans)}
-.opportunity-field-grid input:focus,.opportunity-field-grid select:focus{outline:2px solid #697a37;outline-offset:1px}
+.opportunity-field-grid input:not([type=checkbox]),.opportunity-field-grid select,.opportunity-field-grid textarea{width:100%;min-height:43px;border:1px solid #c8c6bb;border-radius:2px;background:#fffefa;padding:9px 11px;color:var(--ink);font:400 12px var(--sans)}
+.opportunity-field-grid textarea{min-height:92px;resize:vertical;line-height:1.55}
+.opportunity-field-grid input:focus,.opportunity-field-grid select:focus,.opportunity-field-grid textarea:focus{outline:2px solid #697a37;outline-offset:1px}
 .opportunity-field-help,.opportunity-privacy{font-size:10px;color:var(--muted);line-height:1.55}
 .opportunity-field-help{margin:9px 0 0}
 .opportunity-check{display:flex!important;flex-direction:row!important;align-items:flex-start;gap:10px!important;padding:11px;background:#f2efe7;border-left:2px solid var(--ink);font-weight:500!important}
