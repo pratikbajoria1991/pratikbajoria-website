@@ -120,6 +120,14 @@ The full version, with an opportunity scoring method, is in [a 90-day AI opportu
 - [Build a Lead-Generation System Using AI and Email Automation](https://pratikbajoria.com/blog/build-lead-generation-system-ai-email-automation)
 - [Best AI Tools for Business Research and Competitive Analysis](https://pratikbajoria.com/blog/best-ai-tools-business-research-competitive-analysis)
 
+## Explore support by business context
+
+AI automation is one part of improving how a business runs. Explore these related resources for support tailored to a company’s stage or operating context:
+
+- [Startup operations](https://pratikbajoria.com/startup-operations) — practical support for founders building core operations.
+- [MSME services](https://msme.pratikbajoria.com/) — support for common MSME business needs.
+- [Cross-border business support](https://crossborder.pratikbajoria.com/) — resources for businesses working across markets.
+
 ## Frequently asked questions
 
 ### What is AI for business in India?

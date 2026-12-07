@@ -3,17 +3,17 @@
 > A fixed-fee, two-week AI opportunity audit for business teams and CA firms in India. Map workflows, score use cases by value and risk, and leave with a prioritised 90-day roadmap.
 
 Canonical: https://pratikbajoria.com/audit
-Last updated: 2026-11-11
+Last updated: 2026-12-07
 
 Productised engagement · 2 weeks
 
-An AI opportunity audit, run by a Chartered Accountant in Kolkata: a fixed-fee, two-week sprint that maps workflows, scores use cases, and leaves a prioritised 90-day roadmap. It is built for business teams and for CA firms in India that want throughput gains without weakening review controls.
+A fixed-fee, two-week review of how work moves across your business. We map real workflows, quantify current effort, score value, feasibility and risk, then recommend what to automate, what to improve first, and what to leave alone. You receive a prioritised roadmap for the next 90 days — not a promise of savings.
 
-**Direct answer.** An AI opportunity audit is a fixed-fee, two-week review, led by a Chartered Accountant in Kolkata, of where AI can save time or reduce errors. It maps the work, scores use cases, and leaves a prioritised 90-day roadmap. An AI opportunity audit for CA firms in India applies the same method to delivery and back-office work with review gates.
+**What is an AI opportunity audit?** It is a structured assessment of business workflows to identify where automation may improve time, quality or control. This two-week diagnostic maps workflows, scores use cases on value, feasibility and risk, and produces a prioritised 90-day implementation roadmap. Start with the free interactive scan below; it is an initial screen, not a substitute for a company-specific audit.
 
 For the CA-firm walkthrough, including who it is for and how the two weeks run, read the [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
 
-Last updated 11 November 2026 · Written by [CA Pratik Bajoria](https://pratikbajoria.com/about), Chartered Accountant in Kolkata
+Last updated 7 December 2026 · Written by [CA Pratik Bajoria](https://pratikbajoria.com/about), Chartered Accountant in Kolkata
 
 **As featured in:** [CAclubindia: AI for CA students, what helps exam preparation and what does not](https://www.caclubindia.com/articles/ai-for-ca-students-what-helps-exam-preparation-and-what-does-not-56512.asp)
 
@@ -24,6 +24,18 @@ Last updated 11 November 2026 · Written by [CA Pratik Bajoria](https://pratikba
 **90-day** Prioritised roadmap
 
 **CA-led** Ex-Big 4 · 9+ years
+
+Free interactive tool 10 MIN
+
+## Find the workflow *worth fixing first.*
+
+Use this cross-industry screen for any recurring workflow—from sales and customer service to operations, finance, people, technology, procurement and more. Choose an industry and function, identify where work gets stuck and why it needs attention, then select a candidate use case and the outcome you want. The screen estimates current handling effort and readiness; it does not promise savings or send answers to a server.
+
+### How the 25-point screen works
+
+It combines current monthly handling hours, repeatability, process stability, digital input readiness and accountable ownership. Scores of 20–25 suggest a scoped pilot to validate; 15–19 suggest fixing a readiness gap first; 5–14 suggest measuring or standardising before funding AI. These cut-offs are a transparent prioritisation heuristic, not an industry benchmark.
+
+High-consequence work still needs a responsible person to review outputs before they affect a customer, filing, payment or important decision. Confirm the baseline with process owners and sample real cases before selecting technology.
 
 Fit check 01
 
@@ -153,7 +165,7 @@ Source: [Gartner, 18 November 2025](https://www.gartner.com/en/newsroom/press-re
 - [McKinsey — The state of AI in 2026: On the road to ROI (25 August 2026)](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
 - [Gartner — Finance AI adoption remains steady in 2025 (18 November 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
 
-Updated 22 Oct 2026
+Updated 7 Dec 2026
 
 Investment 03
 
@@ -171,26 +183,26 @@ Method
 
 This is the method in full, so you can judge it before we speak — or run a version yourself. The two-week sprint covers mapping and scoring; the roadmap it leaves takes you to a working release by day 90.
 
-### From two-week audit to a 90-day roadmap
+### From two-week audit to a 90-day implementation roadmap
 
-**Days 1–20: map the work.** Pick the five to eight recurring workflows that consume the most skilled time or create the most rework. For each, write five lines: input, decision, output, owner, and what “good” looks like today. In a CA practice this is usually research and first drafts, document extraction, reconciliations, reporting packs and routine client communication. In a finance team it is close, payables, collections and management reporting.
+**Audit days 1–3: map the work.** Select five to eight recurring workflows with meaningful skilled effort, rework or service impact. Record inputs, decisions, outputs, owners, systems and what “good” means today.
 
-**Days 21–45: score and cut.** Score each workflow on value (hours, cycle time, error cost, cash timing), feasibility (data availability, system access, process stability) and control risk (confidentiality, regulatory exposure, whether an error reaches a client or a filing). Be ruthless. Anything that needs clean data you do not have goes to the “later” column. Anything that would put an unreviewed answer in front of a client goes to “redesign”.
+**Audit days 4–7: baseline and score.** Use actual case volumes, hands-on time, exceptions and review effort where available. Score value, feasibility, control exposure and owner readiness. Separate candidates from processes that first need standardisation or better data.
 
-**Days 46–70: design one release.** Take the top one — occasionally two — and design the thin version: which team, which data classes the tool may see, where the human approval gate sits, what is logged, and the metric you will review weekly. Write the stop conditions now, while nobody is emotionally invested.
+**Audit days 8–10: decide and sequence.** Compare build, buy, improve-first and wait. Define one first-release boundary, human review points, success measures and stop conditions. Deliver the ranked roadmap and its assumptions for leadership review.
 
-**Days 71–90: run it beside the old process.** Two to four weeks with one team, reviewed weekly. The output of the audit is not the deck. It is a working release with evidence, or a clean “no” with reasons.
+**After the audit: implement only by separate decision.** The company may execute internally or scope a follow-on engagement. Measure outcomes against its own baseline; the audit score is not promised ROI or proof that automation is safe.
 
-### The plan on one page
+### Two-week diagnostic and handoff
 
-90-day AI opportunity audit: phases, outputs and decision gates
+The diagnostic is two weeks; its roadmap covers a separately approved 90-day implementation period
 
-| Days | Work | Output | Decision gate |
+| Stage | Work | Output | Decision gate |
 | --- | --- | --- | --- |
-| 1–20 | Map five to eight recurring workflows: input, decision, output, owner, today’s “good” | Workflow maps and a rough baseline | Do we have owners and data for at least three workflows? |
-| 21–45 | Score value, feasibility and control risk; cut weekly | Ranked shortlist, with a “later” and a “redesign” column | Which one workflow (occasionally two) goes forward? |
-| 46–70 | Design the thin release: team, data classes, human gate, logging, metric, stop conditions | Release design and pilot charter | Is the control design acceptable to the partner, CFO or risk owner? |
-| 71–90 | Run beside the old process with one team; weekly review of the exception log | Evidence against the baseline | Keep, change or stop, in writing |
+| Days 1–3 | Map workflows, owners, systems and intended outcomes | Workflow maps and scope | Are process and ownership clear? |
+| Days 4–7 | Baseline effort and exceptions; score value, feasibility and risk | Evidence-based shortlist | Which candidate is measurable and feasible? |
+| Days 8–10 | Compare options; set controls, measures and stop conditions | Prioritised 90-day roadmap | Does leadership approve a separate first release? |
+| After audit | Execute separately and measure against baseline | Evidence to keep, change or stop | Are outcomes and controls acceptable? |
 
 ### The scoring rubric
 
@@ -259,7 +271,7 @@ A time-boxed review that maps an organisation’s recurring workflows, scores ea
 
 ### How long does an AI opportunity audit take?
 
-About 90 days if it includes a real parallel run: roughly 20 days to map workflows, 25 to score and cut, 25 to design one release and 20 to run it beside the old process.
+The diagnostic takes two weeks. It produces a prioritised roadmap for the next 90 days; implementation and any parallel run are separate work that may be scoped after leadership reviews the findings.
 
 ### What should an AI audit report contain?
 
