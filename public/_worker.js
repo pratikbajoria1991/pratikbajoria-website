@@ -1069,7 +1069,8 @@ async function withAuthority(request, env, response, kind, key) {
   const ctype = response.headers.get('content-type') || '';
   if (request.method !== 'GET' || response.status !== 200 || !ctype.includes('text/html')) return response;
   const html = await response.text();
-  let out = kind === 'post' ? await applyPostAuthority(request, env, html, key) : await applyHubAuthority(request, env, html, key);\n  if (kind === 'post') out = addScorecardCallout(out);
+  let out = kind === 'post' ? await applyPostAuthority(request, env, html, key) : await applyHubAuthority(request, env, html, key);
+  if (kind === 'post') out = addScorecardCallout(out);
   const h = new Headers(response.headers);
   h.delete('content-length');
   h.delete('etag');
