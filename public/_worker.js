@@ -1052,11 +1052,24 @@ async function applyHubAuthority(request, env, html, pathname) {
   const end = html.lastIndexOf('</article>') > 0 ? html.lastIndexOf('</article>') : html.lastIndexOf('</main>');
   return end > 0 ? `${html.slice(0, end)}${block}\n      ${html.slice(end)}` : html;
 }
+function addScorecardCallout(html) {
+  if (html.includes('data-scorecard-cta="1"')) return html;
+  const end = html.lastIndexOf('</article>');
+  if (end < 0) return html;
+  const block = `<aside class="article-scorecard-cta" data-scorecard-cta="1" aria-label="Free AI Opportunity Scorecard" style="margin:36px 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+        <p class="eyebrow">A useful next step</p>
+        <h2>Score the workflow before you fund it.</h2>
+        <p>Use the free AI Opportunity Scorecard to check process readiness, value, risk and ownership with your own inputs. If you need a company-specific review, see the fixed-fee two-week AI Opportunity Audit.</p>
+        <p class="article-cta-actions"><a class="button button-dark" href="/scorecard">Get the free scorecard <span>↗</span></a><a class="text-link" href="/audit">Review the audit scope <span>→</span></a></p>
+      </aside>\n      `;
+  return `${html.slice(0, end)}${block}${html.slice(end)}`;
+}
+
 async function withAuthority(request, env, response, kind, key) {
   const ctype = response.headers.get('content-type') || '';
   if (request.method !== 'GET' || response.status !== 200 || !ctype.includes('text/html')) return response;
   const html = await response.text();
-  const out = kind === 'post' ? await applyPostAuthority(request, env, html, key) : await applyHubAuthority(request, env, html, key);
+  let out = kind === 'post' ? await applyPostAuthority(request, env, html, key) : await applyHubAuthority(request, env, html, key);\n  if (kind === 'post') out = addScorecardCallout(out);
   const h = new Headers(response.headers);
   h.delete('content-length');
   h.delete('etag');
@@ -1092,7 +1105,7 @@ async function serveBlogPost(request, env, slug) {
     const catalog = await loadJsonAsset(request, env, '/affiliate-links.json', {});
     const md = await mdRouteFor(request, env, `/blog/${slug}`);
     const c = await loadClusters(request, env);
-    const body = request.method === 'HEAD' ? null : await applyPostAuthority(request, env, renderPostHtml(post, catalog, md), slug);
+    const body = request.method === 'HEAD' ? null : addScorecardCallout(await applyPostAuthority(request, env, renderPostHtml(post, catalog, md), slug));
     return new Response(body, {
       status: 200,
       headers: {
