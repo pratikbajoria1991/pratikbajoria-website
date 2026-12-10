@@ -8,8 +8,6 @@ Now taking AI implementation engagements
 
 I'm a Chartered Accountant in Kolkata with more than nine years of post-qualification experience, including time at a Big 4 firm. I help startups, MSMEs and established companies automate workflows across sales, customer service, operations and finance, then ship a first release with human review and measurable outcomes. Most engagements start with a two-week AI opportunity audit.
 
-Alongside AI work, I make selective cross-border introductions — Indian businesses to international clients and buyers, overseas companies to vetted Indian partners. [Cross-border partnerships →](https://crossborder.pratikbajoria.com/)
-
 **CA** Chartered Accountant
 
 **9+** Years experience
@@ -19,6 +17,33 @@ Alongside AI work, I make selective cross-border introductions — Indian busine
 **Findost** Founder
 
 Last updated 17 November 2026 · [CA Pratik Bajoria](https://pratikbajoria.com/about), Kolkata
+
+A practical first engagement 2 WEEKS · FIXED FEE
+
+## A decision-ready AI roadmap *in two weeks.*
+
+The AI Opportunity Audit is a fixed-fee diagnostic across the workflows that matter to your business. We establish a baseline, rank opportunities by value, feasibility and risk, and identify what to automate, improve first or leave alone.
+
+[See the audit scope →](https://pratikbajoria.com/audit)
+
+What you leave with on Day 14
+
+- Workflow maps and a baseline using your own operating data
+- A ranked shortlist with build, buy, improve-first or wait decisions
+- Named owners, human review gates, measures and stop conditions
+- A prioritised 90-day roadmap; implementation is scoped separately
+
+Four measures agreed before a build
+
+**Hours / month** Hands-on effort in the current workflow
+
+**Rework / errors** Exceptions measured from your own records
+
+**Turnaround** Current end-to-end processing time
+
+**Time to first release** A target agreed after feasibility and controls are reviewed
+
+These are measurement fields, not claimed client results. Outcomes are compared with the baseline after an approved implementation.
 
 What I do 01 — 06
 
@@ -282,11 +307,11 @@ AI-powered blog 01 — 03
 
 ## Insights on AI *adoption.*
 
-Practical writing on implementing AI inside real businesses — what works, what wastes money, and what to do on Monday morning.
+Practical guidance for business owners and operators applying AI to sales, customer service, operations and finance — from workflow selection to controlled implementation.
 
-Guides: [How to start AI implementation](https://pratikbajoria.com/how-to-start-ai-implementation) · [AI for finance teams](https://pratikbajoria.com/ai-implementation-for-finance-teams) · [Workflow automation (mid-market)](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market) · [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms)
+Guides: [AI automation in India](https://pratikbajoria.com/ai-automation-in-india) · [How to start AI implementation](https://pratikbajoria.com/how-to-start-ai-implementation) · [Workflow automation for mid-market teams](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market) · [Finance workflows: one specialist use case](https://pratikbajoria.com/ai-implementation-for-finance-teams)
 
-[CA insights · 2026-09-25 **AI for Chartered Accountants in India** A practical hub for CA AI implementation in India: control rubric, thin releases, and links to tooling and pilots.](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india) [CA insights · 2026-10-04 **AI for Chartered Accountants: Practical Use Cases and Control Gates** Five bounded use cases, six control gates and a practical 90-day rollout for responsible CA-led AI adoption.](https://pratikbajoria.com/blog/ai-for-chartered-accountants-practical-use-cases-and-controls) [CA insights · 2026-10-16 **AI for CARO 2020 Reporting: Where It Helps and Where Judgement Stays** Clause by clause: what a tool can prepare and what the auditor must still decide.](https://pratikbajoria.com/blog/2026-10-16-ai-for-caro-2020-reporting-where-it-helps-and-where-judgement-stays) [CA insights · 2026-10-15 **AI and Articleship: How CA Firms Should Train Article Assistants** A two-year plan built on ICAI’s rules: review before preparation, fundamentals first.](https://pratikbajoria.com/blog/2026-10-15-ai-and-articleship-how-ca-firms-should-train-article-assistants-now) [CA insights · 2026-09-30 **AI for Audit Working Papers in India** What to automate, and what SA 230 still demands of the file.](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human) [AI Opportunity Audit **How the AI opportunity audit works: 2 weeks to a 90-day roadmap** Rank use cases by P&L and control risk, then fund one narrow release — not a catalogue of ideas.](https://pratikbajoria.com/audit) [Workflow automation · 2026-09-28 **WhatsApp Automation That Still Feels Like Customer Care** Automate intake and logging first; keep judgement and exceptions with a named human.](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care) [AI strategy · 2026-09-12 **Build vs Buy: A Practical Framework for AI Tooling** The decision should follow differentiation, data sensitivity, time to value and switching cost—not fashion or vendor pressure.](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling)
+[Business automation · Guide **AI Automation in India: A Practical Hub for Business Owners** Where automation can create value, how to govern it, and how to scope a first controlled project.](https://pratikbajoria.com/ai-automation-in-india) [Implementation · Guide **How to Start AI Implementation** Choose an owned workflow, map its hand-offs, score value and risk, then build a measurable roadmap.](https://pratikbajoria.com/how-to-start-ai-implementation) [Operations · Guide **Workflow Automation With AI for Mid-Market Firms** A practical playbook for COOs and operators focused on owned bottlenecks and production workflows.](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market) [Customer service · Workflow **WhatsApp Automation That Still Feels Like Customer Care** Automate intake and logging while keeping judgement and exceptions with a named person.](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care) [AI strategy · Decision framework **Build vs Buy: A Practical Framework for AI Tooling** Evaluate differentiation, data sensitivity, time to value and switching costs before choosing a tool.](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling) [Finance proof area · CA **AI for Chartered Accountants: Practical Use Cases and Control Gates** Bounded finance workflows, review controls and a practical rollout for responsible adoption.](https://pratikbajoria.com/blog/ai-for-chartered-accountants-practical-use-cases-and-controls) [Start here · Free scorecard **Find the right workflow to automate** Score opportunities across business functions, then decide what to automate, improve or leave human-led.](https://pratikbajoria.com/audit)
 
 **AI Blog Generator** Generate SEO-optimised thought leadership tailored to your topic, audience and tone of voice.
 
@@ -320,17 +345,15 @@ Architecture, retention and access controls are scoped to your policies. Sensiti
 
 Request a discovery call, message Pratik on WhatsApp, connect on LinkedIn, or email [hello@pratikbajoria.com](mailto:hello@pratikbajoria.com). He aims to reply within one business day.
 
-### What does an AI consultant for CA firms in India do?
+### Which business workflows can Pratik help automate?
 
-An AI consultant for CA firms in India helps a practice choose which workflows to automate, design the review gates around client data and signed opinions, and ship one controlled release. I do that work as a Chartered Accountant based in Kolkata, usually starting with an [AI opportunity audit](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+Pratik helps startups, MSMEs and established businesses identify and automate suitable workflows across sales and lead handling, customer service, operations, document processing and finance. The [AI Opportunity Audit](https://pratikbajoria.com/audit) ranks use cases by business value, effort, risk and measurable outcomes, with human review gates built into the plan.
 
 ### What is AI for business in India, as you practise it?
 
 AI for business in India, as I practise it, means putting a working system into one owned workflow, with a human review gate. Most engagements begin with the [AI Opportunity Audit](https://pratikbajoria.com/audit), a fixed-fee two-week sprint that leaves a prioritised 90-day roadmap. The business-owner hub is [AI automation in India](https://pratikbajoria.com/ai-automation-in-india).
 
-**AI Opportunity Scorecard** Free checklist for CFOs and operators — score process, data, ROI, risk and ownership before you fund another pilot.
-
-Also · India and the world **Cross-border deals & partnerships** Introductions between Indian businesses and international clients, buyers and partners — IT & software partnerships and export sourcing. Fees agreed per deal, paid only on a closed deal.
+Cross-border introductions for Indian and international businesses · [Explore cross-border partnerships ↗](https://crossborder.pratikbajoria.com/)
 
 Get in touch OPEN / 01
 
@@ -366,10 +389,10 @@ Corporate training and events.
 
 ## Related
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
-- [Audit](https://pratikbajoria.com/audit)
+- [See the audit scope](https://pratikbajoria.com/audit)
 - [workflow automation guide](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market)
+- [AI automation in India](https://pratikbajoria.com/ai-automation-in-india)
 - [How to start AI implementation](https://pratikbajoria.com/how-to-start-ai-implementation)
-- [AI for finance teams](https://pratikbajoria.com/ai-implementation-for-finance-teams)
-- [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms)
-- [CA insights · 2026-09-25 **AI for Chartered Accountants in India** A practical hub for CA AI implementation in India: control rubric, thin releases, and links to tooling and pilots.](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [CA insights · 2026-10-04 **AI for Chartered Accountants: Practical Use Cases and Control Gates** Five bounded use cases, six control gates and a practical 90-day rollout for responsible CA-led AI adoption.](https://pratikbajoria.com/blog/ai-for-chartered-accountants-practical-use-cases-and-controls)
+- [Finance workflows: one specialist use case](https://pratikbajoria.com/ai-implementation-for-finance-teams)
+- [Customer service · Workflow **WhatsApp Automation That Still Feels Like Customer Care** Automate intake and logging while keeping judgement and exceptions with a named person.](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care)
+- [AI strategy · Decision framework **Build vs Buy: A Practical Framework for AI Tooling** Evaluate differentiation, data sensitivity, time to value and switching costs before choosing a tool.](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling)

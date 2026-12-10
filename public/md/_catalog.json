@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-07",
-  "count": 82,
+  "generated": "2026-12-10",
+  "count": 83,
   "routes": [
     {
       "path": "/",
@@ -12,7 +12,7 @@
       "summary": "Homepage of Pratik Bajoria, a Chartered Accountant in Kolkata and AI consultant for CA firms and businesses in India: AI Opportunity Audit, workflow automation, finance and compliance AI, workshops, process, FAQ and contact details.",
       "section": "core",
       "lastModified": null,
-      "tokens": 4568
+      "tokens": 4627
     },
     {
       "path": "/audit",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 5400
+      "tokens": 5492
     },
     {
       "path": "/startup-operations",
@@ -615,6 +615,16 @@
       "tokens": 6477
     },
     {
+      "path": "/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
+      "url": "https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework.md",
+      "title": "AI Workflow Automation Across Business Functions: A Practical Selection Framework",
+      "summary": "A practical way to compare sales, customer service, operations and finance workflows before choosing an AI automation pilot, with measures and review gates.",
+      "section": "posts",
+      "lastModified": "2026-12-10",
+      "tokens": 2239
+    },
+    {
       "path": "/blog/2026-11-11-ai-for-virtual-cfo-services-mis-packs-clients-actually-read",
       "url": "https://pratikbajoria.com/blog/2026-11-11-ai-for-virtual-cfo-services-mis-packs-clients-actually-read",
       "markdown": "https://pratikbajoria.com/blog/2026-11-11-ai-for-virtual-cfo-services-mis-packs-clients-actually-read.md",
@@ -762,7 +772,7 @@
       "summary": "A CA’s step-by-step method for GSTR-2B reconciliation with Claude or ChatGPT: what to upload, the prompt structure, IMS actions and the checks before 3B.",
       "section": "posts",
       "lastModified": "2026-10-19",
-      "tokens": 1958
+      "tokens": 1996
     },
     {
       "path": "/blog/2026-10-16-ai-for-caro-2020-reporting-where-it-helps-and-where-judgement-stays",

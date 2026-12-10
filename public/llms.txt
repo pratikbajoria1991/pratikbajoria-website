@@ -104,6 +104,7 @@ Pratik works from India with business leaders in India, the United States, the U
 
 ## AI implementation, finance and operations
 
+- [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework.md): A practical way to compare sales, customer service, operations and finance workflows before choosing an AI automation pilot, with measures and review gates.
 - [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md): Where AI shortens the month-end close for Indian mid-market finance teams: reconciliations, accrual support and variance commentary, with the controller signing off.
 - [AI Prompts for Bank Reconciliation: What Works and What to Check](https://pratikbajoria.com/blog/2026-10-30-ai-prompts-for-bank-reconciliation-what-works-and-what-to-check.md): Prompts for bank reconciliation with Claude or ChatGPT, written by a CA: file preparation, matching rules, outputs to request and the checks before you post.
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose.md): Hiring help for AI automation in India? When an agency fits, when an independent consultant fits, and the questions to ask either before signing anything.
