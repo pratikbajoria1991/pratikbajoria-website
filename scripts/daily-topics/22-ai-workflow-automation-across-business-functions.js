@@ -16,7 +16,7 @@ module.exports = {
       heading: 'Start with the work, not the department',
       paragraphs: [
         'Write down the task as it happens today: what starts it, which records are used, what decision or output is produced, who checks it, and where exceptions go. “Automate customer service” is too broad. “Classify incoming order-status messages, retrieve the current order state, draft a response, and route exceptions to an agent” is testable.',
-        'The OECD’s overview of AI adoption by SMEs distinguishes functional use from wider cross-functional adoption.[1] That is a useful reminder: a practical first deployment usually improves one owned task before the company connects systems across departments.'
+        'The OECD’s overview of AI adoption by SMEs distinguishes functional use from wider cross-functional adoption.[AI adoption by SMEs][1] That is a useful reminder: a practical first deployment usually improves one owned task before the company connects systems across departments.'
       ]
     },
     {
@@ -30,7 +30,7 @@ module.exports = {
         'Ownership: who can maintain the process, monitor exceptions and stop it if performance degrades?'
       ],
       paragraphs: [
-        'Score each candidate against those questions using evidence from your own process. Do not give a workflow a high score just because the AI demonstration looks impressive. OECD’s SME-function examples cover applications such as customer work, administration and operational analysis; the appropriate first use still depends on the inputs, controls and capability a particular business has.[2]'
+        'Score each candidate against those questions using evidence from your own process. Do not give a workflow a high score just because the AI demonstration looks impressive. OECD’s SME-function examples cover applications such as customer work, administration and operational analysis; the appropriate first use still depends on the inputs, controls and capability a particular business has.[OECD SME digital transformation][2]'
       ]
     },
     {
@@ -44,7 +44,7 @@ module.exports = {
       heading: 'Set the baseline and stop rule before building',
       paragraphs: [
         'Choose one primary measure that represents the problem: median handling time, time to first response, rework per case, exception rate, backlog age or cost per completed item. Record a baseline from real work and specify the measurement window. Add a quality measure too; a faster process that increases incorrect replies or unresolved exceptions is not an improvement.',
-        'Write down the conditions for continuing, changing or stopping the pilot. For example: continue only if handling time improves without a material increase in errors, and every high-risk exception reaches the assigned reviewer. The NIST AI Risk Management Framework organises risk work around GOVERN, MAP, MEASURE and MANAGE, which supports treating oversight and monitoring as part of implementation rather than launch-day paperwork.[3]'
+        'Write down the conditions for continuing, changing or stopping the pilot. For example: continue only if handling time improves without a material increase in errors, and every high-risk exception reaches the assigned reviewer. The NIST AI Risk Management Framework organises risk work around GOVERN, MAP, MEASURE and MANAGE, which supports treating oversight and monitoring as part of implementation rather than launch-day paperwork.[NIST AI Risk Management Framework][3]'
       ]
     },
     {
@@ -57,7 +57,7 @@ module.exports = {
         'Assign a process owner who can pause the automation and review its performance.'
       ],
       paragraphs: [
-        'India’s AI Governance Guidelines describe a principles-based and risk-proportionate approach.[4] For an operating team, the practical translation is to match review depth to impact: a draft internal summary needs a different gate from a customer commitment or a finance instruction.'
+        'India’s AI Governance Guidelines describe a principles-based and risk-proportionate approach.[India AI Governance Guidelines][4] For an operating team, the practical translation is to match review depth to impact: a draft internal summary needs a different gate from a customer commitment or a finance instruction.'
       ]
     },
     {
@@ -86,3 +86,4 @@ module.exports = {
     L.AUDIT
   ]
 };
+
