@@ -5,12 +5,9 @@ permissions:
 
 on:
   schedule:
-    # Mon–Fri 08:00 UTC (13:30 IST) — weekday cadence to keep quality high
-    - cron: '0 8 * * 1-5'
-    # Backup Mon–Fri 11:45 UTC (17:15 IST): GitHub often skips or delays scheduled runs.
-    # The generator publishes at most one topic-bank post per IST date, so this is a no-op
-    # when the 13:30 run already published.
-    - cron: '45 11 * * 1-5'
+    # Monday 08:00 UTC (13:30 IST): one researched, substantial article per week.
+    # Use workflow_dispatch for a deliberate editorial exception or a missed run.
+    - cron: '0 8 * * 1'
   workflow_dispatch:
 
 concurrency:
