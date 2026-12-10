@@ -82,4 +82,6 @@ Only to a firm-approved business account with training on your data switched off
 - [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
 - [Drafting replies to GST and income tax notices with AI](https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control)
 - [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
+- [Free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
+- [AI Opportunity Audit: scoped 90-day roadmap](https://pratikbajoria.com/audit)
 - [All articles](https://pratikbajoria.com/blog)
