@@ -10,7 +10,7 @@ export const CLUSTERS = JSON.parse(fs.readFileSync(new URL('../../public/cluster
 export const SITE = {
   name: 'Pratik Bajoria',
   title: 'Pratik Bajoria — AI Implementation for Business',
-  organisationName: 'Pratik Bajoria — AI Implementation',
+  organisationName: 'Pratik Bajoria — AI Workflow Automation',
   url: 'https://pratikbajoria.com',
   description: 'Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact.',
   descriptionSuffix: 'Consulting entity is primary; Findost is product proof.',
