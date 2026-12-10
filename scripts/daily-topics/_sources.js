@@ -41,5 +41,7 @@ module.exports = {
   wefSkills: { title: 'World Economic Forum: Future of Jobs Report 2025 — Skills outlook', url: 'https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/' },
   rbiFreeAi: { title: 'RBI: Report of the Committee on the FREE-AI framework for the financial sector (press release, 13 August 2025)', url: 'https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61018' },
   meityAiGov: { title: 'PIB: MeitY unveils the India AI Governance Guidelines (5 November 2025)', url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639' },
+  oecdAiSME: { title: 'OECD: AI Adoption by Small and Medium-Sized Enterprises (2025)', url: 'https://www.oecd.org/en/publications/ai-adoption-by-small-and-medium-sized-enterprises_426399c1-en.html' },
+  oecdSmeDigital: { title: 'OECD: The Digital Transformation of SMEs — business applications of AI across SME functions', url: 'https://www.oecd.org/en/publications/the-digital-transformation-of-smes_bdb9256a-en/full-report/component-9.html' },
   nist: { title: 'NIST: AI Risk Management Framework', url: 'https://www.nist.gov/itl/ai-risk-management-framework' }
 };
