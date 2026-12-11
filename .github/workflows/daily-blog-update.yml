@@ -5,9 +5,9 @@ permissions:
 
 on:
   schedule:
-    # Monday 08:00 UTC (13:30 IST): one researched, substantial article per week.
-    # Use workflow_dispatch for a deliberate editorial exception or a missed run.
-    - cron: '0 8 * * 1'
+    # Two publication slots daily in IST: 13:30 and 19:30.
+    - cron: '0 8 * * *'
+    - cron: '0 14 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -33,8 +33,10 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Generate daily article from the sourced topic bank
-        run: node scripts/generate-daily-blog.js
+      - name: Generate article for the current India publication slot
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 8 * * *" ]; then slot=morning; else slot=evening; fi
+          node scripts/generate-daily-blog.js --slot "$slot"
 
       - name: Build markdown twins, llms.txt, llms-full.txt and ai.txt
         run: node scripts/build-md.mjs

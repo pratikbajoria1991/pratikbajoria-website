@@ -134,7 +134,7 @@ function validateTopic(t, existing = loadPosts()) {
 }
 
 /** Build the JSON entry the worker renders (structured sections + plain-text content for feeds/search). */
-function buildPost(t, date) {
+function buildPost(t, date, slot = null) {
   const slug = `${date}-${slugify(t.title)}`;
   const plain = [];
   for (const p of t.intro) plain.push(sim.stripInline(p));
@@ -167,6 +167,7 @@ function buildPost(t, date) {
     keywords: t.keywords.slice(0, 6),
     sources: t.sources.map((s) => ({ title: s.title, url: s.url })),
     generatedBy: 'topic-bank',
+    publicationSlot: slot,
     topicFile: t.file,
     affiliateTools: [],
     affiliate: { disclosure: DISCLOSURE }
@@ -196,11 +197,13 @@ function updateSitemap(post, date) {
 }
 
 function parseArgs(argv) {
-  const args = { dryRun: argv.includes('--dry-run'), validate: argv.includes('--validate'), force: argv.includes('--force'), topic: null, date: null };
+  const args = { dryRun: argv.includes('--dry-run'), validate: argv.includes('--validate'), force: argv.includes('--force'), topic: null, date: null, slot: null };
   const ti = argv.indexOf('--topic');
   if (ti >= 0) args.topic = Number(argv[ti + 1]);
   const di = argv.indexOf('--date');
   if (di >= 0) args.date = argv[di + 1];
+  const si = argv.indexOf('--slot');
+  if (si >= 0) args.slot = argv[si + 1];
   return args;
 }
 
@@ -246,11 +249,12 @@ function main() {
   }
   const date = args.date || kolkataDate();
   const existing = loadPosts();
-  // One daily post per IST date. The workflow has a backup cron (GitHub often skips/delays scheduled
-  // runs), so a second run on a day that already has its topic-bank post must be a no-op.
-  const todays = existing.find((p) => p.date === date && p.generatedBy === 'topic-bank');
-  if (todays && !args.dryRun && !args.force) {
-    console.log(`Already published today (${date}): ${todays.slug}. Skipping. Use --force to publish another.`);
+  // Two editorial slots per IST date. Legacy posts without a slot count as morning.
+  const todays = existing.filter((p) => p.date === date && p.generatedBy === 'topic-bank');
+  const slot = args.slot || (Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', hour12: false }).format(new Date())) < 16 ? 'morning' : 'evening');
+  if (!['morning', 'evening'].includes(slot)) throw new Error(`Invalid publication slot: ${slot}`);
+  if (!args.dryRun && (todays.length >= 2 || todays.some((p) => (p.publicationSlot || 'morning') === slot))) {
+    console.log(`Publication slot already filled (${date}, ${slot}); skipping.`);
     return;
   }
   const topics = loadTopics();
@@ -275,7 +279,7 @@ function main() {
     console.log(`Duplicate guard: "${topic.title}" already exists or was retired. Skipping today.`);
     return;
   }
-  const post = buildPost(topic, date);
+  const post = buildPost(topic, date, slot);
   const nearest = sim.mostSimilar(sim.jsonBodyText(post), sim.loadCorpus(root), post.slug);
   if (nearest.score > sim.MAX_SIMILARITY) {
     console.log(`Similarity guard: "${post.title}" shares ${Math.round(nearest.score * 100)}% of its body with ${nearest.slug}. Skipping today.`);
