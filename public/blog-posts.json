@@ -1,5 +1,269 @@
 [
   {
+    "id": "2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first",
+    "title": "AI Automation for Small Businesses: Five Workflows to Assess First",
+    "slug": "2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first",
+    "url": "/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first",
+    "date": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": "Pratik Bajoria",
+    "category": "MSME operations",
+    "readTime": 4,
+    "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=85",
+    "excerpt": "A practical guide to choosing a small-business workflow for AI automation, measuring the baseline, setting human review and deciding whether to scale.",
+    "content": "Small businesses do not need an AI strategy deck to begin. They need one recurring workflow that consumes staff attention, has clear inputs and outputs, and can be checked before a mistake reaches a customer or the ledger.\n\nRecent discussions among small-business owners repeatedly return to the same practical question: which task still works after the novelty wears off? That is useful market listening, not proof of ROI. The answer should come from your own workflow records and operating measures.\n\nStart with repeat work, not the most impressive demo\n\nThe OECD’s 2026 D4SME survey describes SME AI adoption and the unevenness of deeper integration; it is based on a non-representative sample of more than 2,000 SMEs in 12 OECD countries, so do not treat its percentages as an India-wide estimate. Its useful lesson for an operator is to assess where AI is actually embedded in the work, not just whether somebody has tried a public tool OECD’s survey.\n\nWrite down repeated tasks for two weeks before selecting software. Record how often each task happens, who touches it, how long it takes, what information is needed, what exceptions occur, and what a wrong output would cost. This basic log makes a vague complaint such as “our admin is slow” into a workflow you can assess.\n\n• Lead intake: capture a request, check required fields, route it to an owner, and prepare a response draft.\n\n• Customer service: classify routine questions and retrieve approved answers, with uncertain or sensitive cases routed to a person.\n\n• Document handling: extract fields from invoices, applications or forms, then match them to source records for review.\n\n• Order and service operations: send status updates from confirmed system events and flag missing information.\n\n• Internal reporting: assemble recurring operational data and explain changes for a manager to validate.\n\nScore each candidate against value, feasibility and downside\n\nUse a simple scorecard rather than choosing the process that sounds most innovative. Rate frequency and current effort, the cost of delay or rework, how consistent the inputs are, whether a person can review the result, and whether the existing systems can connect safely. The OECD SME AI Readiness Tool is a useful prompt for examining digital maturity, skills and how AI is currently used OECD readiness tool.\n\nDo not score benefits in isolation. A workflow that saves a few minutes but introduces a hard-to-detect error may be a poor candidate. A good first use case has a measurable baseline, a limited blast radius, a named business owner and a clear way to stop or roll back the automation.\n\nKeep the first release narrow and reviewable\n\nMap the actual hand-offs before building: the event that starts the process, the source of truth, the decisions, the systems updated, and the exceptions. Fix unnecessary rework in the process first. Automating a broken approval chain often makes the broken chain run faster.\n\nFor a first release, let the system prepare or classify work while a person approves consequential actions. Use an allow-list for permitted tools and records, limit access to the minimum required, record what the system read and changed, and make failures visible to an owner. NIST’s AI Risk Management Framework organises risk work around Govern, Map, Measure and Manage; those functions are a practical structure for assigning accountability and monitoring a deployment NIST AI RMF Core.\n\n• Begin in draft or recommendation mode for customer, financial or compliance actions.\n\n• Show the reviewer the source record and the reason for a suggested action.\n\n• Route low-confidence, missing-data and out-of-policy cases to a human queue.\n\n• Keep a manual fallback and test it before switching traffic.\n\nMeasure the workflow, not the number of AI calls\n\nAgree the baseline and success measure before launch. Depending on the process, track staff minutes per completed case, end-to-end turnaround, rework, error types, exception rate, customer response time or missed hand-offs. Also record the review time the automation creates. “Tasks processed” is a system count; it does not show whether the business got a better result.\n\nCompare like with like over a sensible operating period. Separate the effect of seasonality, staffing changes or a policy update from the effect of automation. If the workflow volume is small, report the actual counts and avoid implying statistical certainty.\n\nScale only after the owner can explain what changed\n\nAt the end of the trial, the owner should be able to explain what the workflow does, what it cannot do, which exceptions remain with people, how quality is checked, and what the measured result was against the baseline. If those answers are unclear, improve the process or keep the system in assistive mode.\n\nA useful sequence is map, baseline, redesign, controlled release, review, and only then expansion to another team or workflow. The free AI Opportunity Scorecard can help shortlist processes; the AI Opportunity Audit is the structured next step when the business needs a prioritised roadmap.\n\nFrequently asked questions\n\nWhat should a small business automate with AI first?\nStart with a frequent, bounded workflow such as lead intake, routine support triage, document extraction or recurring reporting. Confirm the inputs, owner, baseline, exceptions and human review before selecting a tool.\n\nDoes every automation need generative AI?\nNo. Rules, forms and integrations are often more predictable for structured tasks. Use a language model only where interpreting or producing language adds value, and keep deterministic checks around it.\n\nHow can an MSME measure AI automation ROI?\nCompare the pre-launch baseline with later results using measures such as staff effort, turnaround, rework and error rates. Include review and maintenance effort, and do not treat activity counts as financial return.\n\nCan AI send messages or approve payments without a person?\nThose actions need risk-based controls. Start with drafts or recommendations, require approval for material or irreversible actions, log the decision, and define a rollback or escalation path.",
+    "intro": [
+      "Small businesses do not need an AI strategy deck to begin. They need one recurring workflow that consumes staff attention, has clear inputs and outputs, and can be checked before a mistake reaches a customer or the ledger.",
+      "Recent discussions among small-business owners repeatedly return to the same practical question: which task still works after the novelty wears off? That is useful market listening, not proof of ROI. The answer should come from your own workflow records and operating measures."
+    ],
+    "takeaways": [],
+    "sections": [
+      {
+        "heading": "Start with repeat work, not the most impressive demo",
+        "paragraphs": [
+          "The OECD’s 2026 D4SME survey describes SME AI adoption and the unevenness of deeper integration; it is based on a non-representative sample of more than 2,000 SMEs in 12 OECD countries, so do not treat its percentages as an India-wide estimate. Its useful lesson for an operator is to assess where AI is actually embedded in the work, not just whether somebody has tried a public tool [OECD’s survey][1].",
+          "Write down repeated tasks for two weeks before selecting software. Record how often each task happens, who touches it, how long it takes, what information is needed, what exceptions occur, and what a wrong output would cost. This basic log makes a vague complaint such as “our admin is slow” into a workflow you can assess."
+        ],
+        "bullets": [
+          "Lead intake: capture a request, check required fields, route it to an owner, and prepare a response draft.",
+          "Customer service: classify routine questions and retrieve approved answers, with uncertain or sensitive cases routed to a person.",
+          "Document handling: extract fields from invoices, applications or forms, then match them to source records for review.",
+          "Order and service operations: send status updates from confirmed system events and flag missing information.",
+          "Internal reporting: assemble recurring operational data and explain changes for a manager to validate."
+        ]
+      },
+      {
+        "heading": "Score each candidate against value, feasibility and downside",
+        "paragraphs": [
+          "Use a simple scorecard rather than choosing the process that sounds most innovative. Rate frequency and current effort, the cost of delay or rework, how consistent the inputs are, whether a person can review the result, and whether the existing systems can connect safely. The OECD SME AI Readiness Tool is a useful prompt for examining digital maturity, skills and how AI is currently used [OECD readiness tool][2].",
+          "Do not score benefits in isolation. A workflow that saves a few minutes but introduces a hard-to-detect error may be a poor candidate. A good first use case has a measurable baseline, a limited blast radius, a named business owner and a clear way to stop or roll back the automation."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Keep the first release narrow and reviewable",
+        "paragraphs": [
+          "Map the actual hand-offs before building: the event that starts the process, the source of truth, the decisions, the systems updated, and the exceptions. Fix unnecessary rework in the process first. Automating a broken approval chain often makes the broken chain run faster.",
+          "For a first release, let the system prepare or classify work while a person approves consequential actions. Use an allow-list for permitted tools and records, limit access to the minimum required, record what the system read and changed, and make failures visible to an owner. NIST’s AI Risk Management Framework organises risk work around Govern, Map, Measure and Manage; those functions are a practical structure for assigning accountability and monitoring a deployment [NIST AI RMF Core][3]."
+        ],
+        "bullets": [
+          "Begin in draft or recommendation mode for customer, financial or compliance actions.",
+          "Show the reviewer the source record and the reason for a suggested action.",
+          "Route low-confidence, missing-data and out-of-policy cases to a human queue.",
+          "Keep a manual fallback and test it before switching traffic."
+        ]
+      },
+      {
+        "heading": "Measure the workflow, not the number of AI calls",
+        "paragraphs": [
+          "Agree the baseline and success measure before launch. Depending on the process, track staff minutes per completed case, end-to-end turnaround, rework, error types, exception rate, customer response time or missed hand-offs. Also record the review time the automation creates. “Tasks processed” is a system count; it does not show whether the business got a better result.",
+          "Compare like with like over a sensible operating period. Separate the effect of seasonality, staffing changes or a policy update from the effect of automation. If the workflow volume is small, report the actual counts and avoid implying statistical certainty."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Scale only after the owner can explain what changed",
+        "paragraphs": [
+          "At the end of the trial, the owner should be able to explain what the workflow does, what it cannot do, which exceptions remain with people, how quality is checked, and what the measured result was against the baseline. If those answers are unclear, improve the process or keep the system in assistive mode.",
+          "A useful sequence is map, baseline, redesign, controlled release, review, and only then expansion to another team or workflow. The free [AI Opportunity Scorecard](/scorecard) can help shortlist processes; the [AI Opportunity Audit](/audit) is the structured next step when the business needs a prioritised roadmap."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should a small business automate with AI first?",
+        "a": "Start with a frequent, bounded workflow such as lead intake, routine support triage, document extraction or recurring reporting. Confirm the inputs, owner, baseline, exceptions and human review before selecting a tool."
+      },
+      {
+        "q": "Does every automation need generative AI?",
+        "a": "No. Rules, forms and integrations are often more predictable for structured tasks. Use a language model only where interpreting or producing language adds value, and keep deterministic checks around it."
+      },
+      {
+        "q": "How can an MSME measure AI automation ROI?",
+        "a": "Compare the pre-launch baseline with later results using measures such as staff effort, turnaround, rework and error rates. Include review and maintenance effort, and do not treat activity counts as financial return."
+      },
+      {
+        "q": "Can AI send messages or approve payments without a person?",
+        "a": "Those actions need risk-based controls. Start with drafts or recommendations, require approval for material or irreversible actions, log the decision, and define a rollback or escalation path."
+      }
+    ],
+    "related": [
+      {
+        "title": "AI automation in India: a practical hub for business owners",
+        "url": "/ai-automation-in-india"
+      },
+      {
+        "title": "Find the right workflow to automate",
+        "url": "/scorecard"
+      },
+      {
+        "title": "The AI Opportunity Audit",
+        "url": "/audit"
+      }
+    ],
+    "keywords": [
+      "AI automation for small business",
+      "small business workflow automation India",
+      "MSME AI use cases",
+      "business process automation",
+      "AI implementation checklist"
+    ],
+    "sources": [
+      {
+        "title": "OECD, Empowering SMEs in the Age of AI: 2026 D4SME Survey",
+        "url": "https://www.oecd.org/en/publications/empowering-smes-in-the-age-of-ai_bf5a9816-en.html"
+      },
+      {
+        "title": "OECD SME AI Readiness Tool",
+        "url": "https://sme.oecd.ai/"
+      },
+      {
+        "title": "NIST AI Risk Management Framework Core",
+        "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      }
+    ],
+    "generatedBy": "topic-bank",
+    "publicationSlot": "morning",
+    "topicFile": "scripts/daily-topics/23-small-business-ai-automation-first-workflows.js",
+    "affiliateTools": [],
+    "affiliate": {
+      "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
+    }
+  },
+  {
+    "id": "2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
+    "title": "AI Agents for Startups: A Workflow Readiness Checklist for Founders",
+    "slug": "2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
+    "url": "/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
+    "date": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": "Pratik Bajoria",
+    "category": "Startup operations",
+    "readTime": 4,
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=85",
+    "excerpt": "A founder’s checklist for deciding whether a startup workflow is ready for an AI agent, with clear permissions, human approval, monitoring and stop rules.",
+    "content": "For a startup, an AI agent is attractive because it can connect several steps that would otherwise need a person to move information between tools. That same access creates a product and operations risk: a wrong action can travel across systems before anyone notices.\n\nThe useful founder question is not whether an agent can perform a task in a demo. It is whether the workflow has an accountable owner, bounded permissions, testable outcomes and a safe path for exceptions when the agent is uncertain or a connected service fails.\n\nChoose a workflow with a defined finish line\n\nStart with one internal workflow that happens often enough to evaluate and has a clear beginning and end. Examples include collecting support context and drafting a reply, preparing a CRM record from a discovery call, or assembling a first-pass operations report. Do not begin with “run customer success” or “manage sales”; those phrases hide many different decisions and permission levels.\n\nDraw the workflow as events, data sources, decisions, tools and outcomes. Mark every point where a person currently makes a judgement. Then identify which step is repetitive, what evidence the agent may use, and what successful completion means to the business.\n\nCheck the data and system boundaries\n\nBefore connecting an agent, list the systems it can access, the data categories involved, the credentials used, and the records it may create or change. Separate read, draft and write permissions. Use a dedicated service identity where supported, restrict it to the required resources, and ensure credentials can be rotated or revoked.\n\nThe OECD’s 2026 analysis notes that firms face practical barriers including skills, data and compute access, implementation cost, integration with existing infrastructure, data protection and uncertainty about legal obligations. These are product-readiness questions, not reasons to skip experimentation OECD analysis. Decide which data may leave your environment, what the provider retains, and who reviews vendor and legal terms before a production connection.\n\n• Use synthetic or redacted data while testing, where it preserves the behaviour being evaluated.\n\n• Do not place secrets, payment credentials or unrestricted customer records in prompts.\n\n• Define retention, deletion, logging and incident escalation before launch.\n\n• Document which external services receive data and what happens if a service is unavailable.\n\nKeep decisions and actions proportionate to risk\n\nAn agent that drafts a response has a different risk profile from one that sends it, changes a subscription, issues a refund or updates a production record. Classify each action by impact, reversibility and the difficulty of detecting an error. Require explicit human approval for actions that are material, externally visible or hard to reverse until evidence supports a narrower exception.\n\nNIST’s AI RMF provides a practical operating structure: Govern assigns accountability, Map documents context and impacts, Measure evaluates performance and risk, and Manage prioritises response and monitoring NIST framework core. Its companion framework describes these functions as a way to organise AI risk management across the system lifecycle NIST AI RMF.\n\nEvaluate it with cases that resemble real work\n\nBuild a small evaluation set from representative historical examples, removing or protecting personal and confidential information as appropriate. Include routine cases, incomplete inputs, contradictory records, out-of-policy requests, prompt injection attempts and tool failures. Record expected outcomes and what the agent must refuse or escalate.\n\nMeasure task completion, factual or extraction accuracy where relevant, escalation quality, review time, failure recovery and cost per completed case. Test changes against the same cases so a prompt, model or integration update does not quietly reduce performance. A confident tone is not evidence of a correct action.\n\n• Test normal, boundary and adversarial examples.\n\n• Check that citations or source records are available for important claims.\n\n• Record tool calls and the identity that authorised each consequential update.\n\n• Set a stop threshold and name who can disable the workflow.\n\nLaunch in stages and make failure observable\n\nA sensible progression is offline evaluation, internal shadow mode, limited users, then a carefully monitored release. Keep the existing process available until the replacement meets the agreed quality and reliability threshold. Assign an owner for alerts, failed jobs, credential expiry, provider changes and user feedback.\n\nTrack business outcomes alongside system health. A workflow can show a high technical success rate while creating extra review work or missing customer deadlines. Review real exceptions regularly, update the evaluation set, and publish a change log so the team knows what the agent is allowed to do.\n\nFounders who need help mapping processes across teams can start with the free AI Opportunity Scorecard or request a scoped AI Opportunity Audit. For broader startup operations planning, see the Startup Operations page.\n\nFrequently asked questions\n\nShould an early-stage startup use AI agents in production?\nOnly when the workflow, data, permissions, owner and failure handling are understood. Begin with a narrow internal or draft-only use case and expand after evaluation shows it is reliable enough for the intended impact.\n\nWhat should a startup test before connecting an AI agent to its CRM?\nTest representative records, missing and conflicting fields, duplicate detection, permission boundaries, write behaviour, logging and rollback. Confirm the agent can escalate rather than inventing data when context is absent.\n\nHow do founders measure an AI agent?\nMeasure completion quality, exceptions, human review time, failure recovery, latency and cost per completed workflow, then connect those measures to a business outcome such as response time or rework.\n\nCan an AI agent make payments or send customer commitments?\nTreat those as higher-impact actions. Keep approval with an authorised person until controls, monitoring and the consequences of error are explicitly assessed and tested.",
+    "intro": [
+      "For a startup, an AI agent is attractive because it can connect several steps that would otherwise need a person to move information between tools. That same access creates a product and operations risk: a wrong action can travel across systems before anyone notices.",
+      "The useful founder question is not whether an agent can perform a task in a demo. It is whether the workflow has an accountable owner, bounded permissions, testable outcomes and a safe path for exceptions when the agent is uncertain or a connected service fails."
+    ],
+    "takeaways": [],
+    "sections": [
+      {
+        "heading": "Choose a workflow with a defined finish line",
+        "paragraphs": [
+          "Start with one internal workflow that happens often enough to evaluate and has a clear beginning and end. Examples include collecting support context and drafting a reply, preparing a CRM record from a discovery call, or assembling a first-pass operations report. Do not begin with “run customer success” or “manage sales”; those phrases hide many different decisions and permission levels.",
+          "Draw the workflow as events, data sources, decisions, tools and outcomes. Mark every point where a person currently makes a judgement. Then identify which step is repetitive, what evidence the agent may use, and what successful completion means to the business."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Check the data and system boundaries",
+        "paragraphs": [
+          "Before connecting an agent, list the systems it can access, the data categories involved, the credentials used, and the records it may create or change. Separate read, draft and write permissions. Use a dedicated service identity where supported, restrict it to the required resources, and ensure credentials can be rotated or revoked.",
+          "The OECD’s 2026 analysis notes that firms face practical barriers including skills, data and compute access, implementation cost, integration with existing infrastructure, data protection and uncertainty about legal obligations. These are product-readiness questions, not reasons to skip experimentation [OECD analysis][1]. Decide which data may leave your environment, what the provider retains, and who reviews vendor and legal terms before a production connection."
+        ],
+        "bullets": [
+          "Use synthetic or redacted data while testing, where it preserves the behaviour being evaluated.",
+          "Do not place secrets, payment credentials or unrestricted customer records in prompts.",
+          "Define retention, deletion, logging and incident escalation before launch.",
+          "Document which external services receive data and what happens if a service is unavailable."
+        ]
+      },
+      {
+        "heading": "Keep decisions and actions proportionate to risk",
+        "paragraphs": [
+          "An agent that drafts a response has a different risk profile from one that sends it, changes a subscription, issues a refund or updates a production record. Classify each action by impact, reversibility and the difficulty of detecting an error. Require explicit human approval for actions that are material, externally visible or hard to reverse until evidence supports a narrower exception.",
+          "NIST’s AI RMF provides a practical operating structure: Govern assigns accountability, Map documents context and impacts, Measure evaluates performance and risk, and Manage prioritises response and monitoring [NIST framework core][2]. Its companion framework describes these functions as a way to organise AI risk management across the system lifecycle [NIST AI RMF][3]."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Evaluate it with cases that resemble real work",
+        "paragraphs": [
+          "Build a small evaluation set from representative historical examples, removing or protecting personal and confidential information as appropriate. Include routine cases, incomplete inputs, contradictory records, out-of-policy requests, prompt injection attempts and tool failures. Record expected outcomes and what the agent must refuse or escalate.",
+          "Measure task completion, factual or extraction accuracy where relevant, escalation quality, review time, failure recovery and cost per completed case. Test changes against the same cases so a prompt, model or integration update does not quietly reduce performance. A confident tone is not evidence of a correct action."
+        ],
+        "bullets": [
+          "Test normal, boundary and adversarial examples.",
+          "Check that citations or source records are available for important claims.",
+          "Record tool calls and the identity that authorised each consequential update.",
+          "Set a stop threshold and name who can disable the workflow."
+        ]
+      },
+      {
+        "heading": "Launch in stages and make failure observable",
+        "paragraphs": [
+          "A sensible progression is offline evaluation, internal shadow mode, limited users, then a carefully monitored release. Keep the existing process available until the replacement meets the agreed quality and reliability threshold. Assign an owner for alerts, failed jobs, credential expiry, provider changes and user feedback.",
+          "Track business outcomes alongside system health. A workflow can show a high technical success rate while creating extra review work or missing customer deadlines. Review real exceptions regularly, update the evaluation set, and publish a change log so the team knows what the agent is allowed to do.",
+          "Founders who need help mapping processes across teams can start with the [free AI Opportunity Scorecard](/scorecard) or request a scoped [AI Opportunity Audit](/audit). For broader startup operations planning, see the [Startup Operations page](/startup-operations)."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should an early-stage startup use AI agents in production?",
+        "a": "Only when the workflow, data, permissions, owner and failure handling are understood. Begin with a narrow internal or draft-only use case and expand after evaluation shows it is reliable enough for the intended impact."
+      },
+      {
+        "q": "What should a startup test before connecting an AI agent to its CRM?",
+        "a": "Test representative records, missing and conflicting fields, duplicate detection, permission boundaries, write behaviour, logging and rollback. Confirm the agent can escalate rather than inventing data when context is absent."
+      },
+      {
+        "q": "How do founders measure an AI agent?",
+        "a": "Measure completion quality, exceptions, human review time, failure recovery, latency and cost per completed workflow, then connect those measures to a business outcome such as response time or rework."
+      },
+      {
+        "q": "Can an AI agent make payments or send customer commitments?",
+        "a": "Treat those as higher-impact actions. Keep approval with an authorised person until controls, monitoring and the consequences of error are explicitly assessed and tested."
+      }
+    ],
+    "related": [
+      {
+        "title": "Startup Operations",
+        "url": "/startup-operations"
+      },
+      {
+        "title": "AI automation in India: a practical hub for business owners",
+        "url": "/ai-automation-in-india"
+      },
+      {
+        "title": "The AI Opportunity Audit",
+        "url": "/audit"
+      }
+    ],
+    "keywords": [
+      "AI agents for startups",
+      "startup workflow automation",
+      "AI agent readiness checklist",
+      "AI implementation for founders",
+      "AI governance startup"
+    ],
+    "sources": [
+      {
+        "title": "OECD Economic Outlook 2026: Adopting Artificial Intelligence",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+      },
+      {
+        "title": "NIST AI Risk Management Framework Core",
+        "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+      }
+    ],
+    "generatedBy": "topic-bank",
+    "publicationSlot": "evening",
+    "topicFile": "scripts/daily-topics/24-startup-ai-agents-workflow-readiness.js",
+    "affiliateTools": [],
+    "affiliate": {
+      "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
+    }
+  },
+  {
     "id": "2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
     "title": "AI Workflow Automation Across Business Functions: A Practical Selection Framework",
     "slug": "2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
