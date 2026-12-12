@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-10",
-  "count": 83,
+  "generated": "2026-12-11",
+  "count": 85,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 5492
+      "tokens": 5660
     },
     {
       "path": "/startup-operations",
@@ -613,6 +613,26 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first",
+      "url": "https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first.md",
+      "title": "AI Automation for Small Businesses: Five Workflows to Assess First",
+      "summary": "A practical guide to choosing a small-business workflow for AI automation, measuring the baseline, setting human review and deciding whether to scale.",
+      "section": "posts",
+      "lastModified": "2026-12-11",
+      "tokens": 1958
+    },
+    {
+      "path": "/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
+      "url": "https://pratikbajoria.com/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders.md",
+      "title": "AI Agents for Startups: A Workflow Readiness Checklist for Founders",
+      "summary": "A founder’s checklist for deciding whether a startup workflow is ready for an AI agent, with clear permissions, human approval, monitoring and stop rules.",
+      "section": "posts",
+      "lastModified": "2026-12-11",
+      "tokens": 2058
     },
     {
       "path": "/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
