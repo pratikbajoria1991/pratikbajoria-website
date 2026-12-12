@@ -250,7 +250,7 @@ function main() {
   const date = args.date || kolkataDate();
   const existing = loadPosts();
   // Two editorial slots per IST date. Legacy posts without a slot count as morning.
-  const todays = existing.filter((p) => p.date === date && p.generatedBy === 'topic-bank');
+  const todays = existing.filter((p) => p.date === date);
   const slot = args.slot || (Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', hour12: false }).format(new Date())) < 16 ? 'morning' : 'evening');
   if (!['morning', 'evening'].includes(slot)) throw new Error(`Invalid publication slot: ${slot}`);
   if (!args.dryRun && (todays.length >= 2 || todays.some((p) => (p.publicationSlot || 'morning') === slot))) {
