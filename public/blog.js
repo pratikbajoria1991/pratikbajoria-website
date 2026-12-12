@@ -84,7 +84,7 @@ async function refreshBlogIndexDate() {
     const response = await fetch('/blog-posts.json', { cache: 'no-store' });
     if (!response.ok) return;
     const posts = await response.json();
-    const latest = posts.map((post) => post.date).filter((date) => /^\\d{4}-\\d{2}-\\d{2}$/.test(date || '')).sort().at(-1);
+    const latest = posts.map((post) => post.date).filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date || '')).sort().at(-1);
     if (!latest) return;
     dateNode.dateTime = latest;
     dateNode.textContent = new Intl.DateTimeFormat('en-GB', {
