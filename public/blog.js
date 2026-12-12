@@ -77,4 +77,23 @@ async function loadArticle() {
   }
 }
 
+async function refreshBlogIndexDate() {
+  const dateNode = document.querySelector('#blog-index-updated');
+  if (!dateNode) return;
+  try {
+    const response = await fetch('/blog-posts.json', { cache: 'no-store' });
+    if (!response.ok) return;
+    const posts = await response.json();
+    const latest = posts.map((post) => post.date).filter((date) => /^\\d{4}-\\d{2}-\\d{2}$/.test(date || '')).sort().at(-1);
+    if (!latest) return;
+    dateNode.dateTime = latest;
+    dateNode.textContent = new Intl.DateTimeFormat('en-GB', {
+      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+    }).format(new Date(`${latest}T00:00:00Z`));
+  } catch {
+    // Keep the server-rendered date if the feed cannot be read.
+  }
+}
+
 loadArticle();
+refreshBlogIndexDate();
