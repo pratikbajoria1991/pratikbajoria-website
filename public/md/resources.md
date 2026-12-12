@@ -1,6 +1,6 @@
 # Practical resources for the work ahead.
 
-> Free business workflow automation, MSME operations, cross-border and startup resources. Download the MSME evidence readiness checklist free.
+> Free workflow automation, MSME operations, cross-border and startup templates. Submit your email to unlock instant downloads.
 
 Canonical: https://pratikbajoria.com/resources
 
@@ -8,7 +8,7 @@ Free practical tools
 
 Free, practical materials for teams improving workflows, MSMEs building reliable operations, cross-border businesses, and startups setting up to grow.
 
-**Direct answer.** Choose a resource area below. The MSME Evidence Readiness Checklist is ready to download free; join the list for updates on other packs.
+**Direct answer.** Choose one of four free templates. Enter your email and consent below; after signup, the selected file is available immediately on this page. No download email is sent automatically yet.
 
 Free resources 01 — 04
 
@@ -50,11 +50,11 @@ A practical set of SOP, project and KPI tools to help founders assign owners and
 
 High-ticket implementation starts with clarity. If you need a scored, fixed-fee diagnostic and 90-day roadmap, begin with the [AI Opportunity Audit](https://pratikbajoria.com/audit) — or try the free [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard).
 
-Notify me LIST
+Instant access FREE
 
-## Get launch *notes.*
+## Unlock your *download.*
 
-The MSME checklist downloads directly without a form. Use the email form to opt in for updates about the other free resource packs; it records your interest and does not send downloads automatically.
+Choose a free resource above, submit your email and consent, then use the download link that appears here. The file is provided immediately on this page; an automatic download email is not configured.
 
 FAQ FAQ
 
@@ -62,7 +62,7 @@ FAQ FAQ
 
 ### Are the free resources ready to download?
 
-The MSME Evidence Readiness Checklist is available as a free CSV download. Other packs are being prepared; join the email list for updates.
+All four free resources are available as CSV downloads. Submit the form with a valid email and consent; the selected download link appears immediately after signup.
 
 ### How is this different from the Audit?
 
