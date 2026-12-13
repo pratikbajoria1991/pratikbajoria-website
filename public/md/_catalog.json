@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-13",
-  "count": 88,
+  "count": 89,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 5930
+      "tokens": 6016
     },
     {
       "path": "/startup-operations",
@@ -613,6 +613,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide",
+      "url": "https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide.md",
+      "title": "AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide",
+      "summary": "Map an AI-assisted sales workflow from enquiry to meeting with clean CRM data, transparent qualification, approved follow-up and human ownership.",
+      "section": "posts",
+      "lastModified": "2026-12-13",
+      "tokens": 1860
     },
     {
       "path": "/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook",

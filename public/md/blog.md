@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide](https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide) - Map an AI-assisted sales workflow from enquiry to meeting with clean CRM data, transparent qualification, approved follow-up and human ownership.
 - [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook) - Design an AI-assisted e-commerce support workflow for order questions, returns and complaints, with approved answers, privacy checks and clear human escalation.
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections) - A receivables workflow for Indian micro and small suppliers: prevent invoice queries, track commitments and use careful automation to keep a complete evidence trail.
 - [India Export Operations in 2026: Update Your Workflow for RBI’s New Rules](https://pratikbajoria.com/blog/2026-12-12-india-export-operations-in-2026-update-your-workflow-for-rbi-s-new-rules) - A checklist for Indian exporters reviewing transaction dates, invoices, delivery evidence, authorised-dealer coordination and exceptions under RBI’s 2026 trade rules.
