@@ -56,6 +56,7 @@ This guide is part of [AI implementation for finance teams: the CFO and controll
 - [When a Finance Team Should Say No to an AI Pilot](https://pratikbajoria.com/blog/2026-09-24-when-a-finance-team-should-say-no-to-an-ai-pilot)
 - [How Do You Know Finance AI Will Pay for Itself Before You Buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy)
 - [AI Finance Automation Roadmap: A 90-Day Plan for CFOs and Controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
+- [AI for Budgeting and Rolling Forecasts: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 
 Also useful: [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india).
 
@@ -79,6 +80,7 @@ This article is educational and does not constitute accounting, tax, legal, inve
 - [When a Finance Team Should Say No to an AI Pilot](https://pratikbajoria.com/blog/2026-09-24-when-a-finance-team-should-say-no-to-an-ai-pilot)
 - [How Do You Know Finance AI Will Pay for Itself Before You Buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy)
 - [AI Finance Automation Roadmap: A 90-Day Plan for CFOs and Controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
+- [AI for Budgeting and Rolling Forecasts: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [See the AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [All articles](https://pratikbajoria.com/blog)

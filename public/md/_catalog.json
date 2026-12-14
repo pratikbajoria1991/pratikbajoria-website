@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-13",
-  "count": 89,
+  "generated": "2026-12-14",
+  "count": 90,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6016
+      "tokens": 6118
     },
     {
       "path": "/startup-operations",
@@ -172,7 +172,7 @@
       "summary": "Budget for AI as an operating programme with discovery, tooling, controls and adoption — not as a single software line item or a vanity pilot.",
       "section": "posts",
       "lastModified": "2026-10-07",
-      "tokens": 2315
+      "tokens": 2424
     },
     {
       "path": "/blog/2026-09-17-the-finance-function-is-ai-s-highest-roi-starting-point",
@@ -222,7 +222,7 @@
       "summary": "When a finance team should say no to an AI pilot: refuse pilots with no owner, metric or baseline, write stop conditions, and fund a thin release instead.",
       "section": "posts",
       "lastModified": "2026-09-25",
-      "tokens": 1676
+      "tokens": 1784
     },
     {
       "path": "/blog/2026-09-28-how-indian-ca-firms-can-use-ai-for-gst-reconciliation-without-risking-client-data",
@@ -352,7 +352,7 @@
       "summary": "How to measure AI ROI for finance teams in India: a CA’s decision rubric for mid-market CFOs covering baseline, cost, payback, controls and a Monday checklist.",
       "section": "posts",
       "lastModified": "2026-10-12",
-      "tokens": 3471
+      "tokens": 3526
     },
     {
       "path": "/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric",
@@ -445,6 +445,16 @@
       "tokens": 4740
     },
     {
+      "path": "/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric",
+      "url": "https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric.md",
+      "title": "AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28",
+      "summary": "How Indian mid-market finance teams can use AI for the FY 2027-28 budget and rolling forecasts: what to automate, what stays human, and a CA’s decision rubric.",
+      "section": "posts",
+      "lastModified": "2026-12-14",
+      "tokens": 4159
+    },
+    {
       "path": "/blog/ai-controls-checklist-ca-firms-india",
       "url": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india",
       "markdown": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india.md",
@@ -461,8 +471,8 @@
       "title": "AI for Chartered Accountants in India: A Practical Implementation Hub",
       "summary": "Hub on AI for chartered accountants in India: which workflows to start with, client-data controls, human review, and how an AI consultant for CA firms works.",
       "section": "posts",
-      "lastModified": "2026-11-30",
-      "tokens": 8976
+      "lastModified": "2026-12-14",
+      "tokens": 9191
     },
     {
       "path": "/blog/ai-for-chartered-accountants-practical-use-cases-and-controls",

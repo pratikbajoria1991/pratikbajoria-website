@@ -129,5 +129,12 @@
     "Test the human review around the tool and re-perform a sample of its outputs; NIST’s Generative AI Profile names automation bias as a risk.",
     "Rule 11(g) audit trail reporting still applies to private companies exempt from IFC reporting; shared integration users and imported journals are the usual gaps.",
     "For listed companies, the CEO and CFO must tell the auditors and audit committee about significant changes in internal control over financial reporting under SEBI’s Listing Regulations."
+  ],
+  "2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric": [
+    "AI can take over most of the arithmetic and drafting in a budget cycle, but targets, pricing, hiring and capex decisions stay with named people.",
+    "Keep statistical forecasts and generative AI apart: Excel’s FORECAST.ETS is reproducible; a number typed by a chat assistant is not a budget line.",
+    "Excel cannot detect seasonality with less than two cycles of history, so export at least twenty-four months of monthly data before building a baseline.",
+    "Run the rolling forecast as a separate version with an assumption register; never overwrite the board-approved budget.",
+    "For listed companies, SEBI’s Listing Regulations list budgets, capital budgets and their updates in the minimum information placed before the board."
   ]
 }

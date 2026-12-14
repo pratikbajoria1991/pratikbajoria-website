@@ -54,6 +54,7 @@ This guide is part of [AI implementation for finance teams: the CFO and controll
 - [AI Finance Automation Roadmap: A 90-Day Plan for CFOs and Controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [How Much Should a Mid-Market Finance Team Budget for AI?](https://pratikbajoria.com/blog/2026-09-14-how-much-should-a-mid-market-finance-team-budget-for-ai)
 - [AI Tools for Financial Analysis: Practical Use Cases and Limitations](https://pratikbajoria.com/blog/ai-tools-financial-analysis-practical-use-cases)
+- [AI for Budgeting and Rolling Forecasts: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 
 Also useful: [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india).
 
@@ -78,5 +79,6 @@ Tool links go to the vendor’s official site. No affiliate tracking is active o
 - [AI Finance Automation Roadmap: A 90-Day Plan for CFOs and Controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [How Much Should a Mid-Market Finance Team Budget for AI?](https://pratikbajoria.com/blog/2026-09-14-how-much-should-a-mid-market-finance-team-budget-for-ai)
 - [AI Tools for Financial Analysis: Practical Use Cases and Limitations](https://pratikbajoria.com/blog/ai-tools-financial-analysis-practical-use-cases)
+- [AI for Budgeting and Rolling Forecasts: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [All articles](https://pratikbajoria.com/blog)

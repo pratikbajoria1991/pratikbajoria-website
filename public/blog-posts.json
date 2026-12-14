@@ -1,5 +1,68 @@
 [
   {
+    "id": "2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric",
+    "title": "AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28",
+    "slug": "2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric",
+    "url": "/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric",
+    "date": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": "Pratik Bajoria",
+    "category": "CA insights",
+    "readTime": "8",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=85",
+    "excerpt": "How Indian mid-market finance teams can use AI for the FY 2027-28 budget and rolling forecasts: what to automate, what stays human, and a CA’s decision rubric.",
+    "content": "For companies on a 31 March year-end, the FY 2027-28 budget gets built between January and March 2027. This season I expect the same question from almost every finance head I speak to: can AI build the budget and keep a rolling forecast up to date, so the team stops rebuilding spreadsheets every quarter? My short answer is that AI can take over most of the arithmetic and drafting in a budget cycle, but none of the commitments. A budget is a set of promises that management makes to the board and that the board holds management to. The numbers can be produced faster; the decisions behind them cannot be delegated to a tool. Here is how I would split the work, with a rubric you can take into your January planning meeting. What AI is actually good at in a budget cycle Most budget time goes on mechanical work: pulling ledger history, mapping GL codes to budget lines, rolling forward payroll, rebuilding capex and loan schedules, and writing monthly variance commentary. That is where AI earns its place. Data preparation. Classifying last year’s ledger into budget lines, flagging one-off items and building the mapping table a reviewer signs off. Baselines. Producing a statistical starting point for revenue and run-rate costs from monthly history. Scenario plumbing. Rebuilding the model when a driver changes, so the team can compare a base case with a downside quickly. Commentary drafts. First drafts of variance explanations above a threshold you set, for a person to correct and approve. What it is bad at is anything that needs accountability: targets, pricing, hiring, capex choices and what the board is told. Two kinds of “AI forecast”, and why you should keep them apart “AI forecast” usually means one of two very different things, with different controls. The first is a statistical forecast. Excel’s forecast sheet and the FORECAST.ETS function are a good example. Microsoft’s documentation says the forecast uses the AAA version of the Exponential Smoothing (ETS) algorithm, can output error metrics such as MASE, SMAPE, MAE and RMSE, and cannot identify seasonal components with less than two cycles of history. The function also needs a timeline with a consistent step between dates, and returns an error if it cannot find one. The same data and settings give the same answer, so a reviewer can re-perform it. The second is a generative assistant asked to “forecast next year’s sales”. NIST’s Generative AI Profile (NIST AI 600-1) names confabulation, the confident production of false content, as a core risk, and describes automation bias, the tendency to defer too much to automated output. A number from a chat window, with no data file and no method you can repeat, should never become a budget line. My working rule: use statistical methods for the baseline, use generative AI to prepare data and draft words around the numbers, and let people make the calls in between. The decision rubric Agree this before the cycle starts: what the tools may do, who owns the judgement, and what evidence the reviewer sees. Decision rubric for AI in budgeting and rolling forecasts. Evaluation framework only; adapt it to your company. Not benchmark data. Budget area Let AI do Keep with a named person Evidence to keep Red flag Revenue baseline Statistical baseline from monthly history; flag seasonality and gaps Growth targets, new products, pricing Data extract, method settings, error metrics Fewer than two seasonal cycles, or a number from a chat prompt Volume and price drivers Pull drivers from sales MIS and contracts; draft the driver tree Price increases, customer wins and losses, capacity Assumption register with owner and source Driver values with no owner or source Payroll and headcount Roll forward the register using increments HR supplies Increment policy and hiring plan HR-approved inputs; tool access log Salary registers in an unapproved tool Operating expenses Classify last year’s ledger; propose run-rate; flag one-offs Cost decisions and contract renewals Signed-off GL-to-budget mapping One-off items rolled into the run-rate Capex and borrowing cost Build schedules from the approved project list and given rates Which projects proceed; funding and rate assumptions Board approval; sanction letters; RBI policy reference Rate or project list chosen by the tool Working capital and cash Compute receivable, payable and inventory days; draft the cash bridge Collection targets and credit terms Ageing reports used; days workings Cash forecast that does not tie to P&L and balance sheet Tax line Lay out the computation in the firm’s own template Tax positions, provisions, section references Reviewed computation under the 2025 Act Unverified section numbers from a model Variance commentary and board pack Draft commentary above a set threshold What the board is told; final numbers Version history; named reviewer Commentary on a number nobody checked Two rows deserve a note. On payroll, salary-level data is personal data; check your tool’s data terms and the approach in my DPDP client-data rubric before anyone uploads a salary register. On tax, FY 2027-28 falls under the Income-tax Act, 2025, which came into force on 1 April 2026 , so last year’s computation templates may carry 1961 Act references. My note on remapping templates to the new Act covers why model-produced section numbers need checking. From annual budget to rolling forecast without losing control A rolling forecast keeps a forward view, typically the next twelve months, refreshed on a fixed cadence instead of once a year. AI makes the refresh cheap, so it needs rules. Keep the approved budget frozen. The rolling forecast is a separate version. Actuals are compared with both, and nobody overwrites the board-approved numbers. Run an assumption register. Every driver, from price increases to collection days, has an owner, a source and a date last changed. The tool can update the arithmetic; only the owner changes the assumption. Take external rates from the source. The borrowing-cost assumption should come from your sanction letters and the Reserve Bank’s published policy. The RBI monetary policy page lists the resolution of the Monetary Policy Committee meeting of 2 to 4 December 2026. A model’s view of where rates are going is not a source. Tell the board when the plan moves. For listed companies, regulation 17(7) and Part A of Schedule II of the SEBI Listing Regulations list annual operating plans and budgets and any updates, and capital budgets and any updates, in the minimum information to be placed before the board. In my view, a re-forecast that changes the plan materially is the kind of update the board should see, and the same discipline is good practice in unlisted companies. For governance, I keep it light. The NIST AI Risk Management Framework organises the work into four functions, Govern, Map, Measure and Manage. For a finance team that means a named owner for the tools, a list of where AI touches the budget, a monthly forecast-versus-actual check, and a rule for pulling a tool’s output from the pack. If the same tools also feed the monthly close, my month-end close guide sets out the review gates I would reuse. Monday-morning checklist Fix the budget calendar: who submits what, by when, and the date the board approves FY 2027-28 numbers. Export at least twenty-four months of monthly ledger history on a consistent timeline, so a seasonal baseline is possible. Agree the GL-to-budget-line mapping once and have a person sign it off before any tool uses it. Open an assumption register with an owner and source column, and ban unsourced drivers. Decide which rubric rows the team may automate this cycle; start with baselines and commentary drafts. Confirm which tools are approved for payroll and customer data, and keep personal data out of everything else. Set the rolling forecast cadence and the variance threshold that triggers commentary. Book a monthly forecast-versus-actual review, and record the error for each major line. Where to start If you are deciding where AI should sit in your finance team’s planning cycle, take the free AI Opportunity Scorecard first, look at the AI Opportunity Audit if you want a workflow-by-workflow review, or book a discovery call to talk through your FY 2027-28 budget process. For the wider picture, see the AI for Chartered Accountants in India hub and my finance AI ROI rubric . Frequently asked questions Can AI build our annual budget? It can build most of the scaffolding: ledger history, GL-to-budget mapping, a statistical baseline, payroll and capex schedules, and draft commentary. It should not set growth targets, pricing, the hiring plan or which projects go ahead. Those are management commitments the board approves and holds people to. Is Excel’s forecast function the same as asking ChatGPT for a forecast? No. Microsoft documents that Excel’s forecast uses the AAA version of the Exponential Smoothing (ETS) algorithm and can report error metrics, so the same data and settings give a result a reviewer can re-perform. A generative assistant can confabulate, which NIST’s Generative AI Profile names as a core risk. Use the statistical method for the baseline and generative AI for preparation and drafting. How much history do we need for an AI baseline forecast? Microsoft’s documentation says Excel cannot identify seasonal components with less than two cycles of history, so for a yearly pattern in monthly data that means at least twenty-four months. FORECAST.ETS also needs a timeline with a consistent step between dates. Do listed companies have to show budget updates to the board? Regulation 17(7) and Part A of Schedule II of the SEBI Listing Regulations include annual operating plans and budgets and any updates, and capital budgets and any updates, in the minimum information to be placed before the board of directors. Check the current text of the regulations for your company.",
+    "keywords": [
+      "AI for budgeting India",
+      "AI rolling forecast",
+      "AI budgeting mid-market companies India",
+      "FY 2027-28 budget AI",
+      "Excel FORECAST.ETS budgeting",
+      "AI financial planning and analysis India",
+      "chartered accountant AI"
+    ],
+    "sources": [
+      {
+        "title": "SEBI — Listing Obligations and Disclosure Requirements Regulations, 2015 (amended up to 22 January 2026), regulation 17(7) and Schedule II Part A",
+        "url": "https://www.sebi.gov.in/sebi%5Fdata/attachdocs/jun-2026/1780915347745.pdf"
+      },
+      {
+        "title": "NIST — AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      },
+      {
+        "title": "NIST — AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+      },
+      {
+        "title": "NIST — AI Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      {
+        "title": "Microsoft Support — FORECAST.ETS function",
+        "url": "https://support.microsoft.com/en-us/office/forecast-ets-function-15389b8b-677e-4fbd-bd95-21d464333f41"
+      },
+      {
+        "title": "Microsoft Support — Create a forecast in Excel for Windows",
+        "url": "https://support.microsoft.com/en-us/office/create-a-forecast-in-excel-for-windows-22c500da-6da7-45e5-bfdc-60a7062329fd"
+      },
+      {
+        "title": "Reserve Bank of India — Monetary policy",
+        "url": "https://website.rbi.org.in/web/rbi/monetary-policy"
+      },
+      {
+        "title": "PIB (Ministry of Finance) — Income-tax Act, 2025 comes into force from today (1 April 2026)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005&lang=1&reg=3"
+      }
+    ],
+    "generatedBy": "editorial-ca-cluster",
+    "affiliateTools": [],
+    "affiliate": {
+      "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
+    },
+    "seoTitle": "AI Budgeting and Rolling Forecasts in India: A CA’s Rubric"
+  },
+  {
     "id": "2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide",
     "title": "AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide",
     "slug": "2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide",
@@ -5416,7 +5479,7 @@
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
     "seoTitle": "AI for Chartered Accountants in India: Practical Hub",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-14"
   },
   {
     "id": "2026-09-24-when-a-finance-team-should-say-no-to-an-ai-pilot",

@@ -96,6 +96,7 @@ This guide is part of [AI implementation for finance teams: the CFO and controll
 - [The Finance Function Is AI’s Highest-ROI Starting Point](https://pratikbajoria.com/blog/2026-09-17-the-finance-function-is-ai-s-highest-roi-starting-point)
 - [Best Business Planning Software: A CA's Review](https://pratikbajoria.com/blog/best-business-planning-software-ca-review)
 - [How Do You Know Finance AI Will Pay for Itself Before You Buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy)
+- [AI for Budgeting and Rolling Forecasts: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 
 Also useful: [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india).
 
