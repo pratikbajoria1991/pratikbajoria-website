@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-14",
-  "count": 90,
+  "generated": "2026-12-16",
+  "count": 91,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6118
+      "tokens": 6200
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint",
+      "url": "https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint.md",
+      "title": "India Startup Operations: A Practical 90-Day Setup Blueprint",
+      "summary": "A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.",
+      "section": "posts",
+      "lastModified": "2026-12-16",
+      "tokens": 2200
     },
     {
       "path": "/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide",

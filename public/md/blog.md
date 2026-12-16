@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint) - A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.
 - [AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric) - How Indian mid-market finance teams can use AI for the FY 2027-28 budget and rolling forecasts: what to automate, what stays human, and a CA’s decision rubric.
 - [AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide](https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide) - Map an AI-assisted sales workflow from enquiry to meeting with clean CRM data, transparent qualification, approved follow-up and human ownership.
 - [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook) - Design an AI-assisted e-commerce support workflow for order questions, returns and complaints, with approved answers, privacy checks and clear human escalation.

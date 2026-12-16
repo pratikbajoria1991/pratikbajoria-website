@@ -105,6 +105,7 @@ Pratik works from India with business leaders in India, the United States, the U
 
 ## AI implementation, finance and operations
 
+- [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint.md): A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.
 - [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook.md): Design an AI-assisted e-commerce support workflow for order questions, returns and complaints, with approved answers, privacy checks and clear human escalation.
 - [AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide](https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide.md): Map an AI-assisted sales workflow from enquiry to meeting with clean CRM data, transparent qualification, approved follow-up and human ownership.
 - [India Export Operations in 2026: Update Your Workflow for RBI’s New Rules](https://pratikbajoria.com/blog/2026-12-12-india-export-operations-in-2026-update-your-workflow-for-rbi-s-new-rules.md): A checklist for Indian exporters reviewing transaction dates, invoices, delivery evidence, authorised-dealer coordination and exceptions under RBI’s 2026 trade rules.
