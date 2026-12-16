@@ -1165,6 +1165,8 @@ async function injectLatestOnHome(request, env, response) {
   return new Response(html, { status: 200, statusText: response.statusText, headers: h });
 }
 
+const SOFT_SERVED_BLOG_ALIASES = new Set(['/blog/finance-highest-roi']);
+
 // sitemap.xml = static file + any JSON posts not yet listed (e.g. JSON-only daily posts).
 // Drop off-property hosts, clusters.json noindex slugs, and aliased/consolidated posts.
 async function serveSitemap(request, env) {
@@ -1424,6 +1426,11 @@ const site = {
 
     const blogAlias = isRead ? blogAliasFor(url.pathname) : null;
     if (blogAlias) {
+      // GSC reported "Redirect error" on these legacy short URLs (crawl of 1 Dec 2026) even though
+      // they answer one absolute 301. Soft-serve them (200 + canonical), as for /topics.html.
+      if (SOFT_SERVED_BLOG_ALIASES.has(url.pathname.replace(/\/+$/, ''))) {
+        return serveCanonicalPage(request, env, blogAlias, await mdRouteFor(request, env, blogAlias));
+      }
       return absoluteRedirect(url, blogAlias);
     }
 
