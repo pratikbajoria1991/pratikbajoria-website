@@ -120,7 +120,7 @@ const env = {
       return new Response(readFileSync(join(pub, p.slice(1)), 'utf8'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
     }
     // Serve real HTML assets when present (soft-canonical + blog SSR paths).
-    const file = p.endsWith('.html') ? join(pub, p.slice(1)) : (p === '/blog' ? join(pub, 'blog.html') : null);
+    const file = p.endsWith('.html') ? join(pub, p.slice(1)) : (p === '/blog' ? join(pub, 'blog.html') : (p === '/' ? join(pub, 'index.html') : null));
     if (file) {
       try {
         const html = readFileSync(file, 'utf8');
@@ -254,6 +254,17 @@ for (const [path, can] of [
 await check('GET /guides.html -> 404 (no redirect to missing clean path)', async () => {
   const r = await hit('https://pratikbajoria.com/guides.html');
   assert.equal(r.status, 404);
+});
+await check('GET / -> server-rendered Latest articles links the newest post', async () => {
+  const r = await hit('https://pratikbajoria.com/');
+  assert.equal(r.status, 200);
+  const html = await r.text();
+  const posts = JSON.parse(readFileSync(join(pub, 'blog-posts.json'), 'utf8'));
+  const newest = posts.map((x) => x.date || '').sort().at(-1);
+  const slug = posts.find((x) => x.date === newest).slug;
+  assert.ok(html.includes('data-latest="1"'), 'latest block missing');
+  assert.ok(html.includes(`href="/blog/${slug}"`), `newest post ${slug} not linked from homepage`);
+  assert.ok(!html.includes('href="/blog/semrush-review-business-owners"'), 'noindex slug linked from homepage');
 });
 await check('GET /sitemap.xml -> X-Robots-Tag noindex and no msme/semrush locs', async () => {
   const r = await hit('https://pratikbajoria.com/sitemap.xml');

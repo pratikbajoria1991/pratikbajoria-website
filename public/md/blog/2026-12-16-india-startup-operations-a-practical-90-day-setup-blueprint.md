@@ -9,7 +9,7 @@ Startup operations · 2026-12-16 · 5 min read
 
 A new venture can lose its first quarter to fragmented decisions: one founder owns sales, another handles finance, a spreadsheet tracks hiring, and important customer requests sit in personal inboxes. The answer is not to buy a large software stack on day one. It is to make the few recurring workflows visible, assign owners and create a reliable record of what happened.
 
-This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. MCA describes SPICe+ as an integrated incorporation form with linked services, while Startup India sets separate criteria for DPIIT recognition; founders should verify current requirements for their own facts before filing [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html).
+This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. MCA describes SPICe+ as an integrated incorporation form with linked services, while Startup India sets separate criteria for DPIIT recognition; founders should verify current requirements for their own facts before filing [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html).
 
 ## Days 1–30: define the operating baseline
 
@@ -70,7 +70,7 @@ Usually not by default. Choose the simplest tool that reliably supports the curr
 ## Sources
 
 - [MCA: SPICe+ incorporation services](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html)
-- [Startup India: Recognition and eligibility](https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html)
+- [Startup India: Recognition and eligibility](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html)
 - [MCA: Incorporation services and SPICe+ forms](https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*

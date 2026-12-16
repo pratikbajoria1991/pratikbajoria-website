@@ -1137,6 +1137,34 @@ async function appendMissingLlmsPosts(request, env, body) {
   return `${body.replace(/\s*$/, '\n')}\n## Newest posts (not yet in the curated list above)\n\n${lines.join('\n')}\n`;
 }
 
+// Homepage: server-render links to the newest posts so fresh daily articles get a link from
+// the most-crawled page on the site (they otherwise only sit in the sitemap and on /blog).
+// Skips aliased/consolidated and clusters.json noindex slugs. Idempotent (data-latest marker).
+async function injectLatestOnHome(request, env, response) {
+  const ctype = response.headers.get('content-type') || '';
+  if (response.status !== 200 || !ctype.includes('text/html')) return response;
+  let html = await response.text();
+  const marker = '<div class="generator-strip">';
+  if (!html.includes('data-latest="1"') && html.includes(marker)) {
+    const [posts, c] = await Promise.all([loadAllPosts(request, env), loadClusters(request, env)]);
+    const seen = new Set();
+    const latest = posts
+      .filter((p) => p && p.slug && isBlogSlug(p.slug) && !blogPathAliases[`/blog/${p.slug}`] && !isNoindexSlug(c, p.slug))
+      .filter((p) => { if (seen.has(p.slug)) return false; seen.add(p.slug); return true; })
+      .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))
+      .slice(0, 6);
+    if (latest.length) {
+      const items = latest.map((p) => `<li style="margin:6px 0"><a href="/blog/${escHtml(p.slug)}">${escHtml(p.title || p.slug)}</a>${p.date ? ` <span style="color:#6f746d;font-size:0.9rem">· ${escHtml(p.date)}</span>` : ''}</li>`).join('');
+      const block = `<div class="latest-posts" data-latest="1" style="margin:28px 0 8px"><h3 style="font-size:1.1rem;margin:0 0 8px">Latest articles</h3><ul style="margin:0;padding-left:18px">${items}</ul><p style="margin:10px 0 0"><a class="text-link" href="/blog">All insights <span>→</span></a></p></div>\n        `;
+      html = html.replace(marker, block + marker);
+    }
+  }
+  const h = new Headers(response.headers);
+  h.delete('content-length');
+  h.delete('etag');
+  return new Response(html, { status: 200, statusText: response.statusText, headers: h });
+}
+
 // sitemap.xml = static file + any JSON posts not yet listed (e.g. JSON-only daily posts).
 // Drop off-property hosts, clusters.json noindex slugs, and aliased/consolidated posts.
 async function serveSitemap(request, env) {
@@ -1450,6 +1478,7 @@ const site = {
     }
 
     const asset = await env.ASSETS.fetch(request);
+    if (request.method === 'GET' && url.pathname === '/') return injectGa4(await injectLatestOnHome(request, env, asset), mdRoute);
     if (request.method === 'GET' && HUB_PATHS.has(url.pathname)) return injectGa4(await withAuthority(request, env, asset, 'hub', url.pathname), mdRoute);
     return injectGa4(asset, mdRoute);
   }
