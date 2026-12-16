@@ -34,6 +34,12 @@ async function loadArticle() {
     return;
   }
   if (!slug) return;
+  // Server already rendered the full article (sections, FAQ, related links): never replace it
+  // with the thin client render, which search engines would then see after JavaScript runs.
+  if (article && article.querySelector('h1') && article.querySelector('h2')) {
+    if (window.location.search.includes('slug=')) history.replaceState(null, '', `/blog/${encodeURIComponent(slug)}`);
+    return;
+  }
   if (window.location.search.includes('slug=') && (window.location.pathname === '/blog' || window.location.pathname === '/blog.html' || window.location.pathname === '/blog/')) {
     window.location.replace(`/blog/${encodeURIComponent(slug)}`);
     return;
