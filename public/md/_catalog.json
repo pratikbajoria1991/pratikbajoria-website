@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-16",
-  "count": 91,
+  "count": 92,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6200
+      "tokens": 6286
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project",
+      "url": "https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project.md",
+      "title": "Managed AI Transformation: When Is It Better Than a One-Off AI Project?",
+      "summary": "A plain guide for Indian business owners: what managed AI transformation means, when a one-off AI project is enough, and how to decide which one fits.",
+      "section": "posts",
+      "lastModified": "2026-12-16",
+      "tokens": 2285
     },
     {
       "path": "/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint",
