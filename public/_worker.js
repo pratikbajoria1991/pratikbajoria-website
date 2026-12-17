@@ -722,6 +722,7 @@ function renderPostHtml(post, catalog, md = null) {
   // <title> stays under 60 chars: brand suffix only when it fits; optional post.seoTitle override.
   const titleTag = post.seoTitle || (`${title} — Pratik Bajoria`.length <= 60 ? `${title} — Pratik Bajoria` : title);
   const excerpt = post.excerpt || '';
+  const metaDesc = post.metaDescription || excerpt;
   const image = post.image || 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=85';
   const allSources = Array.isArray(post.sources) ? post.sources : [];
   const sources = allSources.filter((s) => s && /^https?:\/\//.test(s.url || ''));
@@ -751,7 +752,7 @@ function renderPostHtml(post, catalog, md = null) {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: title,
-    description: excerpt,
+    description: metaDesc,
     datePublished: post.date || undefined,
     dateModified: post.dateModified || post.date || undefined,
     author: AUTHOR_PERSON,
@@ -780,17 +781,17 @@ function renderPostHtml(post, catalog, md = null) {
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
     <meta name="author" content="Pratik Bajoria" />
     <title>${escHtml(titleTag)}</title>
-    <meta name="description" content="${escHtml(excerpt)}" />
+    <meta name="description" content="${escHtml(metaDesc)}" />
     <link rel="canonical" href="${escHtml(canonical)}" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="${escHtml(title)}" />
-    <meta property="og:description" content="${escHtml(excerpt)}" />
+    <meta property="og:description" content="${escHtml(metaDesc)}" />
     <meta property="og:url" content="${escHtml(canonical)}" />
     <meta property="og:image" content="${escHtml(image)}" />
     <meta property="og:site_name" content="Pratik Bajoria" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escHtml(title)}" />
-    <meta name="twitter:description" content="${escHtml(excerpt)}" />
+    <meta name="twitter:description" content="${escHtml(metaDesc)}" />
     <meta name="twitter:image" content="${escHtml(image)}" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" href="/favicon.png" />

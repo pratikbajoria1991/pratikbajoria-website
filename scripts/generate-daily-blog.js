@@ -158,6 +158,8 @@ function buildPost(t, date, slot = null) {
     readTime: Math.max(4, Math.round(words(content) / 220)),
     image: t.image,
     excerpt: t.excerpt,
+    ...(t.seoTitle ? { seoTitle: String(t.seoTitle) } : {}),
+    ...(t.metaDescription ? { metaDescription: String(t.metaDescription) } : {}),
     content,
     intro: t.intro,
     ...(Array.isArray(t.takeaways) && t.takeaways.length ? { takeaways: t.takeaways.map(String) } : {}),

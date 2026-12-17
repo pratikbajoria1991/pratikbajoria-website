@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-16",
-  "count": 92,
+  "generated": "2026-12-17",
+  "count": 93,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6286
+      "tokens": 6373
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it",
+      "url": "https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it.md",
+      "title": "What Should an AI Automation Proposal Include Before You Sign It?",
+      "summary": "A plain checklist for Indian business owners: the nine things an AI automation proposal should spell out before you sign, and the red flags that mean you should wait.",
+      "section": "posts",
+      "lastModified": "2026-12-17",
+      "tokens": 2291
     },
     {
       "path": "/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project",
