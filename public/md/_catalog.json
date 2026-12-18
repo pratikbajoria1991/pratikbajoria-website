@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-17",
-  "count": 93,
+  "generated": "2026-12-18",
+  "count": 94,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6373
+      "tokens": 6471
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control",
+      "url": "https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control.md",
+      "title": "How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?",
+      "summary": "Collecting vendor invoices by email and WhatsApp is slow and error-prone. Here is how an MSME can automate intake while keeping control of input tax credit and payments.",
+      "section": "posts",
+      "lastModified": "2026-12-18",
+      "tokens": 2401
     },
     {
       "path": "/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it",
