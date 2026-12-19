@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence) - Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
 - [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control) - Collecting vendor invoices by email and WhatsApp is slow and error-prone. Here is how an MSME can automate intake while keeping control of input tax credit and payments.
 - [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it) - A plain checklist for Indian business owners: the nine things an AI automation proposal should spell out before you sign, and the red flags that mean you should wait.
 - [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project) - A plain guide for Indian business owners: what managed AI transformation means, when a one-off AI project is enough, and how to decide which one fits.

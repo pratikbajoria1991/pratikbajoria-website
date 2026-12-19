@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-18
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-19
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence) - Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
 - [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control) - Collecting vendor invoices by email and WhatsApp is slow and error-prone. Here is how an MSME can automate intake while keeping control of input tax credit and payments.
 - [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it) - A plain checklist for Indian business owners: the nine things an AI automation proposal should spell out before you sign, and the red flags that mean you should wait.
 - [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project) - A plain guide for Indian business owners: what managed AI transformation means, when a one-off AI project is enough, and how to decide which one fits.
@@ -2322,6 +2323,131 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# What Does a Startup Need Ready Before Investor Due Diligence?
+
+> Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence
+Last updated: 2026-12-19
+
+Startup operations · 2026-12-19 · 6 min read
+
+Before investor due diligence, a startup should have five sets of records ready and consistent with each other: corporate records (incorporation documents, board and shareholder approvals, an up-to-date cap table and register of members), financial records (closed books, reconciled bank accounts and a monthly MIS pack), tax and regulatory filings (GST, TDS, income tax and ROC returns, plus any foreign investment reports), people records (employment contracts, IP assignment and ESOP documents) and commercial records (key customer and vendor contracts and how you handle personal data).
+
+Put them in a simple, indexed data room before the term sheet, not after it.
+
+## Why preparation matters more than the deal size
+
+Due diligence is the investor checking that what you said in the pitch is true and that nothing in the company’s history will cause trouble later. In the founder rounds I have seen, the problem is rarely a hidden scandal. It is ordinary gaps: a share allotment that was never filed, a cap table that does not match the register of members, a consultant who wrote core code without signing an IP assignment, or revenue in the deck that does not tie to the books.
+
+Each gap means questions, follow-up requests and sometimes a condition in the term sheet that you must fix before money arrives. Fixing records under deadline pressure costs more time and fees than keeping them clean as you go. Being ready also changes how investors see the team: clean records signal a founder who runs the business with care.
+
+## 1. Corporate and shareholding records
+
+- Certificate of incorporation, MOA and AOA, with every amendment.
+- Minutes of board and shareholder meetings, and the resolutions behind every share issue, ESOP pool and director change.
+- A register of members kept under [Section 88 of the Companies Act, 2013](https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf), and a cap table that matches it exactly, including convertible notes, CCPS and ESOP grants.
+- Past funding documents: shareholders’ agreements, share subscription agreements, side letters and any SAFE or convertible note.
+- For each past allotment, the return of allotment in Form PAS-3. For a private placement under Section 42 it is due within 15 days of allotment.
+
+If you have raised money from a foreign investor, keep the FC-GPR filing for each allotment. [FEMA rules](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200) require it within 30 days of issuing the shares, along with the valuation report used for pricing. Late or missing FEMA filings are among the most common findings in Indian startup diligence, and fixing them can involve compounding with the RBI, so check them first.
+
+## 2. Financial records
+
+- Books closed and reconciled at least up to the last completed month, with bank, payment gateway and marketplace balances matched.
+- Audited financial statements for past years, and the auditor’s report with any qualifications explained.
+- A monthly MIS pack that shows revenue, gross margin, burn and runway, using the same definitions as your pitch deck.
+- A revenue bridge from the deck to the books: if the deck says ARR or GMV, show how that figure is built from invoices or orders.
+- A list of related-party transactions, loans from founders and any personal expenses run through the company.
+
+Investors will compare your deck, your MIS and your audited numbers. Differences are normal when definitions differ. Unexplained differences are what cause trouble, so write a one-page note that reconciles them before anyone asks.
+
+## 3. Tax and regulatory filings
+
+- GST registrations, returns and a reconciliation of input tax credit with GSTR-2B.
+- TDS returns and challans, with any default notices and how they were resolved.
+- Income tax returns and any assessment, notice or appeal.
+- Annual ROC filings, AOC-4 and MGT-7, for every year since incorporation.
+- Licences specific to your business, such as FSSAI, drug, trade or payment-related approvals.
+- DPIIT startup recognition and any tax exemption certificates, if you rely on them.
+
+Keep a single tracker that lists each filing, its due date, the date filed and where the acknowledgement sits. It answers half the diligence questionnaire on its own.
+
+## 4. People and intellectual property
+
+- Employment contracts and offer letters for every employee, and agreements for consultants and contractors.
+- IP assignment clauses or deeds from founders, employees and freelancers who built your product, brand or content.
+- Trademark applications or registrations for your name and logo, and ownership of your domain and app store accounts in the company’s name.
+- The ESOP scheme, board and shareholder approvals, grant letters and a vesting schedule that ties to the cap table.
+- PF, ESI and professional tax registrations and payments, where they apply.
+
+The most expensive gap here is code or design created before incorporation or by a freelancer without a written assignment. If that applies to you, get the assignment signed now, while relationships are good.
+
+## 5. Commercial contracts and data
+
+- Your top customer and vendor contracts, with any exclusivity, change-of-control or assignment clauses flagged.
+- Loan agreements, guarantees and any charges registered with the ROC.
+- Pending or threatened disputes, legal notices and consumer complaints.
+- A short note on what personal data you collect, where it is stored, which tools process it and who can access it.
+
+The [Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655) are being phased in, and investors increasingly ask how a startup handles customer data. You do not need a perfect programme, but you should be able to explain your data flows and show basic safeguards. This is general information, not legal advice.
+
+## How to set up a data room in a week
+
+- Create one shared folder with a numbered structure that follows the five sections above.
+- Add an index sheet listing every document, its date and its folder.
+- Name files clearly, such as “2025-08 Board resolution - Seed allotment”.
+- Mark what is missing and who is fixing it, instead of hiding gaps.
+- Give investors view-only access and keep a log of what was shared and when.
+
+AI tools can help here, carefully. They are useful for building the index, checking that your cap table matches allotment filings, and flagging contracts with change-of-control clauses. They should not decide what is material or draft disclosures without a person reviewing every line.
+
+## Where to start if you are behind
+
+Fix shareholding first, then filings, then finance, then people and contracts. Shareholding and FEMA errors affect who owns the company, so they take priority. If you need a structure for the rest of your setup, the [India startup operations 90-day blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint) covers the operating basics, and the [guide on AI for AOC-4 and MGT-7 filings](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline) explains the annual ROC returns. To see which of your workflows are worth automating first, try the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard).
+
+This article is general information, not legal, tax or investment advice. Confirm your position with your own advisers.
+
+## Frequently asked questions
+
+### What documents do investors ask for in startup due diligence in India?
+
+Usually corporate records and the cap table, past funding documents, financial statements and MIS, tax and ROC filings, foreign investment filings if any, employment and IP assignment documents, ESOP records, key contracts and a note on personal data handling.
+
+### When should a founder start preparing for due diligence?
+
+Before you sign a term sheet. Many gaps, such as a missing filing or an unsigned IP assignment, take weeks to fix, and fixing them during diligence slows the deal.
+
+### What is the most common problem found in Indian startup due diligence?
+
+Shareholding and compliance gaps are common: cap tables that do not match the register of members, late PAS-3 returns, and late or missing FC-GPR filings for foreign investment.
+
+### Does a startup need audited accounts before raising money?
+
+Every company must have its annual accounts audited under the Companies Act. Investors will also look at recent unaudited months, so keep books closed and reconciled each month.
+
+### Can AI prepare a due diligence data room?
+
+AI can help index documents, cross-check the cap table against filings and flag contract clauses. A person should still review every finding and decide what to disclose.
+
+## Sources
+
+- [Companies Act, 2013: Section 42 (private placement and return of allotment) and Section 88 (register of members)](https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf)
+- [RBI Master Direction: Foreign Investment in India (FC-GPR reporting under FEMA)](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200)
+- [PIB Backgrounder: Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint)
+- [AI for AOC-4 and MGT-7 Filings: What a CA Can Automate Before the ROC Deadline](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline)
+- [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5194,167 +5320,12 @@ Allow read-only and reversible preparation, put a human gate on actions that cha
 
 ---
 
-# AI for MSMEs in India: Three First Automations That Pay Back
-
-> Where an Indian MSME should start with AI: three first automations in collections, bills and customer replies, with sourced context and the controls to keep.
-
-Canonical: https://pratikbajoria.com/blog/2026-10-26-ai-for-msmes-in-india-three-first-automations-that-pay-back
-Last updated: 2026-10-26
-
-AI automation · 2026-10-26 · 4 min read
-
-Most advice on “AI for MSMEs in India” is either a list of 20 tools or a national-level report about trillions of dollars of potential. Neither helps the owner of a ₹30 crore manufacturing unit or a 15-person distributor decide what to do on Monday.
-
-I work with finance teams and business owners on exactly this question. My answer is to start with three automations that touch cash and customer time, measure them for a month, and only then think about anything bigger.
-
-## First, be clear what kind of MSME you are
-
-The category matters because readiness differs. The [RBI’s MSME FAQs](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/MICRO30072025E.pdf) set out the current definitions: micro up to ₹2.5 crore investment and ₹10 crore turnover, small up to ₹25 crore and ₹100 crore, and medium up to ₹125 crore and ₹500 crore. The [AI playbook for India’s SMEs](https://www.psa.gov.in/CMS/web/sites/default/files/publication/WEF_Transforming_Small_Businesses_2025.pdf) from the World Economic Forum, IndiaAI and the Office of the Principal Scientific Adviser notes that microenterprises are more than 99% of MSMEs, often with paper records, and recommends they start with free or low-cost tools, mobile-based apps and AI-as-a-service rather than building anything.
-
-Small and medium firms usually have an accounting system, a bank feed and a sales team. That is enough for the three automations below.
-
-## Automation 1: collections follow-up
-
-Pull the receivables ageing from the accounting system every week, have AI draft polite, specific reminders for each overdue customer, and let the owner or accounts head approve and send them. The draft includes invoice numbers, amounts and due dates, so the customer cannot claim confusion.
-
-If your customers include larger companies buying from you as a micro or small enterprise, remember the law is on your side. [Section 15 of the MSMED Act, 2006](https://www.dcmsme.gov.in/msmed2006.pdf) caps the agreed payment period at 45 days from acceptance or deemed acceptance, and section 16 provides for compound interest on late payment. A reminder that cites the invoice date is often enough.
-
-## Automation 2: supplier bills into the books
-
-Bills arrive by email, WhatsApp and courier. AI tools can now read them, including photos and handwritten bills, and draft entries in the accounting system for review. The goal is not to remove the accountant; it is to have every bill entered within a day or two, so payables, GST credit and cash forecasts are current. The [AI automation in India hub](https://pratikbajoria.com/ai-automation-in-india) covers the review controls I would keep.
-
-## Automation 3: first replies to customer enquiries
-
-For many MSMEs the biggest leak is slow replies to enquiries on WhatsApp, email and the website. An AI assistant that drafts a first reply from your price list, product sheets and FAQs, for a person to approve, can cut response time without risking a wrong quote. Keep pricing, discounts and delivery commitments for a person to confirm.
-
-## Get the data plumbing right
-
-- Use one accounting system as the source of truth for customers, suppliers and balances.
-- Prefer structured bank data to PDFs. Consent-based Account Aggregator feeds are maturing; [Sahamati](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/) reports more than 500 million consents on the network.
-- Keep a simple log of what each automation did each week and what a person changed.
-- Use business accounts for AI tools, not staff members’ personal logins.
-
-## How to tell if it is working
-
-Pick one number per automation before you start: debtor days or cash collected within terms for collections, days from bill receipt to entry for payables, and median first-reply time for enquiries. Measure for four weeks before and four weeks after. If the number does not move, change the process or stop. If it does, you have earned the right to look at bigger projects such as forecasting or inventory planning.
-
-## Frequently asked questions
-
-### Where should a small business in India start with AI?
-
-With one or two automations that touch cash and customer time, such as collections reminders, supplier bill entry and first replies to enquiries, each measured against a single number for a month.
-
-### Do microenterprises need expensive AI tools?
-
-No. The WEF, IndiaAI and PSA playbook for India’s SMEs recommends microenterprises start with free or low-cost tools, mobile apps and AI-as-a-service models.
-
-### What are the current MSME limits in India?
-
-According to the RBI’s MSME FAQs, micro is up to ₹2.5 crore investment and ₹10 crore turnover, small up to ₹25 crore and ₹100 crore, and medium up to ₹125 crore and ₹500 crore.
-
-### Can AI help MSMEs get paid faster?
-
-It can draft specific, timely reminders from the ageing report for a person to approve. Micro and small suppliers can also cite the 45-day limit in section 15 of the MSMED Act, 2006.
-
-## Sources
-
-- [World Economic Forum with IndiaAI (MeitY) and the Office of the PSA: Transforming Small Businesses — An AI Playbook for India’s SMEs (August 2025)](https://www.psa.gov.in/CMS/web/sites/default/files/publication/WEF_Transforming_Small_Businesses_2025.pdf)
-- [RBI: FAQs on Micro, Small and Medium Enterprises (updated 29 July 2025)](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/MICRO30072025E.pdf)
-- [Micro, Small and Medium Enterprises Development Act, 2006 (Gazette text, DC-MSME)](https://www.dcmsme.gov.in/msmed2006.pdf)
-- [Sahamati: Account Aggregator crosses 500 million consents (2 September 2026)](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
-- [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# Ecommerce Reconciliation: Where Automation Helps and Where It Lies
-
-> Automate mapping and matching; never automate away the settlement exception review.
-
-Canonical: https://pratikbajoria.com/blog/2026-09-20-ecommerce-reconciliation-where-automation-helps-and-where-it-lies
-Last updated: 2026-09-25
-
-Business systems · 2026-09-20 · 6 min read
-
-Automate mapping and matching; never automate away the settlement exception review.
-
-Ecommerce reconciliation is where automation looks magical in a demo and quietly dangerous in month-end. Marketplaces, payment gateways, wallets, ads credits and returns create a tangle of settlements. Mapping and matching can be automated. The settlement exception review cannot be automated away without inviting cash and tax surprises.
-
-Automate mapping and matching; never automate away the settlement exception review. That is the practical cut. If your team treats “synced” as “correct”, you will discover the gap when a platform changes a fee code, a chargeback arrives late, or a return is booked in the channel but not in the ledger.
-
-Write the current flow on one page before you buy another connector. Inputs: order exports, payout reports, gateway settlements, ads invoices, inventory adjustments. Decisions: which lines map to which accounts, which differences are timing versus true breaks, who investigates. Outputs: journals, exception list, evidence pack for the close. Owner: usually a finance lead with ecommerce ops as a partner. “Good” today: aged exceptions under a threshold you can defend to your auditor, and a close you can explain.
-
-Where automation helps most is repetitive structure. Normalising SKUs and fee types, matching payout batches to banks, flagging duplicates, and producing a first-pass exception list. Tools in this category — including accounting automation products such as Synder for marketplace and gateway sync — are worth evaluating when volume is high and mapping rules are stable. They are scaffolding, not a substitute for judgement on breaks.
-
-Where automation lies is the promise of “hands-free close”. Settlement logic changes. Platforms introduce new fee lines. Partial refunds and multi-currency FX create timing differences that look like errors. A model or rule set that auto-posts everything will bury the items a senior person should see. Design the human gate first: which exception classes require review, what evidence must attach, and who signs off before the books lock.
-
-Baseline without inventing precision you do not have. Count weekly exception volume by type, hours spent chasing platform portals, and how often senior people re-open “closed” packs. That sketch is enough to judge whether a connector and a clearer exception queue will pay for themselves. Avoid buying three tools because each demo solved a different slide. Narrow beats clever.
-
-A sensible sequence looks like this. Stabilise chart-of-accounts mapping for your top channels. Put payout-to-bank matching on a controlled connector. Stand up an exception queue with owners and ageing. Only then consider richer automation on returns or ads allocation. Each step should move a metric you already manage — aged items, first-pass match rate, or close calendar days — not a vanity “automation percentage”.
-
-Keep evidence trails exportable. If you leave a vendor, you still need to reconstruct how a month’s settlements were booked. Prefer tools that show mappings, logs and exception history. Pair the connector with a simple workspace checklist for month-end (owners, evidence links, sign-offs) so the process survives staff turnover.
-
-When vendors pitch, ask finance questions. Which of our channels and fee types do you map today? How do chargebacks and delayed settlements appear in the exception list? Can we restrict who can post versus who can only draft? How do we retain evidence if we churn? Peers’ success stories are prompts, not proof for your mix of marketplaces and gateways.
-
-## Questions that separate useful connectors from demo theatre
-
-Ask which of your channels and fee types the tool maps today, how chargebacks and delayed settlements appear in the exception list, who can post versus who can only draft, and how you retain evidence if you churn. Peers’ success stories are prompts, not proof for your mix of marketplaces and gateways.
-
-## Monday-morning checklist
-
-- Map top channels, fee types and payout cadence on one page.
-- Separate matching automation from exception approval.
-- Name the owner of aged settlement breaks.
-- Baseline exception volume and review hours before renewing licences.
-- Confirm evidence export and mapping visibility with any vendor.
-
-## Keep reading in this topic
-
-This guide is part of [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india).
-
-- [Best Accounting Automation Software for Ecommerce: A CA Comparison](https://pratikbajoria.com/blog/best-accounting-automation-software-ecommerce-businesses)
-- [WhatsApp Automation That Still Feels Like Customer Care](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care)
-
-Also useful: [AI implementation for finance teams: the CFO and controller guide](https://pratikbajoria.com/ai-implementation-for-finance-teams).
-
-## Sources
-
-- [Synder](https://synder.com/)
-- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-
-Educational content only — not accounting, tax or investment advice. Confirm vendor terms and your own control policies before changing the close.
-
-Tools worth evaluating
-
-[**Synder** Accounting automation Visit Synder official site ↗](https://synder.com/)[**Notion** Knowledge management and workspace Visit Notion official site ↗](https://www.notion.so/product)
-
-Tool links go to the vendor’s official site. No affiliate tracking is active on this page yet. Recommendations are based on fit for finance, ops and AI implementation work — not on commission.
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [Best Accounting Automation Software for Ecommerce: A CA Comparison](https://pratikbajoria.com/blog/best-accounting-automation-software-ecommerce-businesses)
-- [WhatsApp Automation That Still Feels Like Customer Care](https://pratikbajoria.com/blog/2026-09-28-whatsapp-automation-that-still-feels-like-customer-care)
-- [AI implementation for finance teams: the CFO and controller guide](https://pratikbajoria.com/ai-implementation-for-finance-teams)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 48 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 50 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
 - [AI for Financial Due Diligence in India: A CA’s Decision Rubric](https://pratikbajoria.com/blog/2026-10-26-ai-for-financial-due-diligence-in-india-a-cas-decision-rubric.md)
+- [AI for MSMEs in India: Three First Automations That Pay Back](https://pratikbajoria.com/blog/2026-10-26-ai-for-msmes-in-india-three-first-automations-that-pay-back.md)
 - [AI Tools for Statutory Audit in India: What NFRA’s 2026 Principles Mean](https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean.md)
 - [AI for Tally Prime: Automating Data Entry Without Losing Control of the Books](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books.md)
 - [AI for ITR Filing: What a CA Should Let It Do and What Stays Human](https://pratikbajoria.com/blog/2026-10-21-ai-for-itr-filing-what-a-ca-should-let-it-do-and-what-stays-human.md)
@@ -5386,6 +5357,7 @@ This file is capped at about 450k characters. 48 older articles are not included
 - [AI for Chartered Accountants in India: A Practical Implementation Hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india.md)
 - [When a Finance Team Should Say No to an AI Pilot](https://pratikbajoria.com/blog/2026-09-24-when-a-finance-team-should-say-no-to-an-ai-pilot.md)
 - [How Do You Know Finance AI Will Pay for Itself Before You Buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy.md)
+- [Ecommerce Reconciliation: Where Automation Helps and Where It Lies](https://pratikbajoria.com/blog/2026-09-20-ecommerce-reconciliation-where-automation-helps-and-where-it-lies.md)
 - [AI Governance for Indian Companies and CA Firms Without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer.md)
 - [The Finance Function Is AI’s Highest-ROI Starting Point](https://pratikbajoria.com/blog/2026-09-17-the-finance-function-is-ai-s-highest-roi-starting-point.md)
 - [How Much Should a Mid-Market Finance Team Budget for AI?](https://pratikbajoria.com/blog/2026-09-14-how-much-should-a-mid-market-finance-team-budget-for-ai.md)

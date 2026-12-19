@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-18",
-  "count": 94,
+  "generated": "2026-12-19",
+  "count": 95,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6471
+      "tokens": 6552
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence",
+      "url": "https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence.md",
+      "title": "What Does a Startup Need Ready Before Investor Due Diligence?",
+      "summary": "Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.",
+      "section": "posts",
+      "lastModified": "2026-12-19",
+      "tokens": 2624
     },
     {
       "path": "/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control",

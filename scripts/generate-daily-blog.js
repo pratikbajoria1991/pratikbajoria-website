@@ -75,7 +75,7 @@ function isDuplicate(title, existing) {
 function textBlocks(t) {
   const blocks = [];
   for (const p of t.intro || []) blocks.push(p);
-  for (const s of t.sections || []) blocks.push(...(s.paragraphs || []), ...(s.bullets || []));
+  for (const s of t.sections || []) blocks.push(...(s.paragraphs || []), ...(s.bullets || []), ...(s.after || []));
   for (const f of t.faq || []) blocks.push(f.a || '');
   return blocks;
 }
@@ -125,7 +125,7 @@ function validateTopic(t, existing = loadPosts()) {
   need(cited.size >= 3, `at least 3 distinct sources must be cited inline (found ${cited.size})`);
   sources.forEach((s, i) => need(cited.has(i + 1), `source ${i + 1} (${s && s.title}) is listed but never cited`));
 
-  const body = [...(t.intro || []), ...sections.flatMap((s) => [s.heading, ...(s.paragraphs || []), ...(s.bullets || [])])].join(' ');
+  const body = [...(t.intro || []), ...sections.flatMap((s) => [s.heading, ...(s.paragraphs || []), ...(s.bullets || []), ...(s.after || [])])].join(' ');
   const total = body + ' ' + faq.map((f) => `${f.q} ${f.a}`).join(' ');
   need(words(sim.stripInline(body)) >= MIN_BODY_WORDS, `body has ${words(sim.stripInline(body))} words; needs ${MIN_BODY_WORDS}+`);
   need(words(sim.stripInline(total)) >= MIN_TOTAL_WORDS, `body + FAQ has ${words(sim.stripInline(total))} words; needs ${MIN_TOTAL_WORDS}+`);
@@ -142,6 +142,7 @@ function buildPost(t, date, slot = null) {
     plain.push(s.heading);
     for (const p of s.paragraphs || []) plain.push(sim.stripInline(p));
     for (const b of s.bullets || []) plain.push(`• ${sim.stripInline(b)}`);
+    for (const p of s.after || []) plain.push(sim.stripInline(p));
   }
   plain.push('Frequently asked questions');
   for (const f of t.faq) plain.push(`${f.q}\n${sim.stripInline(f.a)}`);
@@ -163,7 +164,7 @@ function buildPost(t, date, slot = null) {
     content,
     intro: t.intro,
     ...(Array.isArray(t.takeaways) && t.takeaways.length ? { takeaways: t.takeaways.map(String) } : {}),
-    sections: t.sections.map((s) => ({ heading: s.heading, paragraphs: s.paragraphs || [], bullets: s.bullets || [] })),
+    sections: t.sections.map((s) => ({ heading: s.heading, paragraphs: s.paragraphs || [], bullets: s.bullets || [], ...(Array.isArray(s.after) && s.after.length ? { after: s.after } : {}) })),
     faq: t.faq.map((f) => ({ q: f.q, a: f.a })),
     related: t.related.map((r) => ({ title: r.title, url: r.url })),
     keywords: t.keywords.slice(0, 6),
