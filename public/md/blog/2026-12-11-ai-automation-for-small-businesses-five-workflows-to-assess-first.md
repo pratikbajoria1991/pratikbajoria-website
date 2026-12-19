@@ -84,4 +84,6 @@ Those actions need risk-based controls. Start with drafts or recommendations, re
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [Find the right workflow to automate](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections)
+- [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control)
 - [All articles](https://pratikbajoria.com/blog)

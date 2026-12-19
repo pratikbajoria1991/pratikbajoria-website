@@ -85,4 +85,6 @@ Treat those as higher-impact actions. Keep approval with an authorised person un
 - [Startup Operations](https://pratikbajoria.com/startup-operations)
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence)
+- [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint)
 - [All articles](https://pratikbajoria.com/blog)

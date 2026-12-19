@@ -722,7 +722,7 @@
       "summary": "A practical guide to choosing a small-business workflow for AI automation, measuring the baseline, setting human review and deciding whether to scale.",
       "section": "posts",
       "lastModified": "2026-12-11",
-      "tokens": 1958
+      "tokens": 2060
     },
     {
       "path": "/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
@@ -732,7 +732,7 @@
       "summary": "A founder’s checklist for deciding whether a startup workflow is ready for an AI agent, with clear permissions, human approval, monitoring and stop rules.",
       "section": "posts",
       "lastModified": "2026-12-11",
-      "tokens": 2058
+      "tokens": 2143
     },
     {
       "path": "/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework",
@@ -742,7 +742,7 @@
       "summary": "A practical way to compare sales, customer service, operations and finance workflows before choosing an AI automation pilot, with measures and review gates.",
       "section": "posts",
       "lastModified": "2026-12-10",
-      "tokens": 2239
+      "tokens": 2337
     },
     {
       "path": "/blog/2026-11-11-ai-for-virtual-cfo-services-mis-packs-clients-actually-read",
@@ -822,7 +822,7 @@
       "summary": "Hiring help for AI automation in India? When an agency fits, when an independent consultant fits, and the questions to ask either before signing anything.",
       "section": "posts",
       "lastModified": "2026-11-24",
-      "tokens": 1743
+      "tokens": 1835
     },
     {
       "path": "/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised",
@@ -862,7 +862,7 @@
       "summary": "AI can now read bills and draft Tally Prime vouchers. Where it saves time, where errors creep in, and the review and GST checks a business should keep in place.",
       "section": "posts",
       "lastModified": "2026-10-22",
-      "tokens": 1731
+      "tokens": 1787
     },
     {
       "path": "/blog/2026-10-21-ai-for-itr-filing-what-a-ca-should-let-it-do-and-what-stays-human",
@@ -892,7 +892,7 @@
       "summary": "A CA’s step-by-step method for GSTR-2B reconciliation with Claude or ChatGPT: what to upload, the prompt structure, IMS actions and the checks before 3B.",
       "section": "posts",
       "lastModified": "2026-10-19",
-      "tokens": 1996
+      "tokens": 2052
     },
     {
       "path": "/blog/2026-10-16-ai-for-caro-2020-reporting-where-it-helps-and-where-judgement-stays",

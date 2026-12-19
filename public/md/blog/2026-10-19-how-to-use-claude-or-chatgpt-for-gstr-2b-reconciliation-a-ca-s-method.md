@@ -84,4 +84,5 @@ Only to a firm-approved business account with training on your data switched off
 - [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
 - [Free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
 - [AI Opportunity Audit: scoped 90-day roadmap](https://pratikbajoria.com/audit)
+- [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control)
 - [All articles](https://pratikbajoria.com/blog)

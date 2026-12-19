@@ -83,4 +83,6 @@ Buy a short paid discovery and one narrow release run alongside your current pro
 - [Workflow automation with AI for mid-market firms](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market)
 - [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
+- [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [All articles](https://pratikbajoria.com/blog)

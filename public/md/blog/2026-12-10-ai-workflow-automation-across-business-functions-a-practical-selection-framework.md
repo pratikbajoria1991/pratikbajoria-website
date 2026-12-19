@@ -93,4 +93,6 @@ Not by default. Keep consequential customer, payment, employment and compliance 
 - [Workflow automation with AI for mid-market firms](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market)
 - [Free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
+- [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
+- [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook)
 - [All articles](https://pratikbajoria.com/blog)
