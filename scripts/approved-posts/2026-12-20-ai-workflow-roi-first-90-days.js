@@ -27,8 +27,7 @@ module.exports = {
     {
       heading: 'Step 1: Record the baseline before go-live',
       paragraphs: [
-        'Pick one workflow and measure it as it runs today, by hand, for two to four weeks. Do not use estimates from memory. People nearly always remember a manual task as slower or faster than it really is.',
-        'Record these for the current, manual process:'
+        'Pick one workflow and measure it as it runs today, by hand, for two to four weeks. Do not use estimates from memory. People nearly always remember a manual task as slower or faster than it really is. Record these for the current, manual process:'
       ],
       bullets: [
         'Volume: how many items (invoices, leads, tickets, orders) the team handles per week.',

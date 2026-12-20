@@ -2348,15 +2348,13 @@ It also matches how good AI governance thinks about risk. The NIST AI Risk Manag
 
 ## Step 1: Record the baseline before go-live
 
-Pick one workflow and measure it as it runs today, by hand, for two to four weeks. Do not use estimates from memory. People nearly always remember a manual task as slower or faster than it really is.
+Pick one workflow and measure it as it runs today, by hand, for two to four weeks. Do not use estimates from memory. People nearly always remember a manual task as slower or faster than it really is. Record these for the current, manual process:
 
 - Volume: how many items (invoices, leads, tickets, orders) the team handles per week.
 - Time per item: sample 20 to 30 items and time them, start to finish.
 - Error and rework rate: how many items needed correcting, and how many came back later.
 - Turnaround time: how long from the item arriving to it being done.
 - People involved: who touches the item, and their approximate cost per hour.
-
-Record these for the current, manual process:
 
 Write the baseline down and share it with the vendor before the contract starts. If a vendor will not agree a baseline, that tells you how they plan to report results. My [guide on what an AI automation proposal should include](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it) covers how to put this in writing.
 
