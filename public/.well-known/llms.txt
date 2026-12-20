@@ -106,6 +106,7 @@ Pratik works from India with business leaders in India, the United States, the U
 
 ## AI implementation, finance and operations
 
+- [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days.md): A practical 90-day method to measure whether an AI workflow is paying back: baseline first, four numbers to track, hidden costs to count, and a clear day-90 decision.
 - [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence.md): Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
 - [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it.md): A plain checklist for Indian business owners: the nine things an AI automation proposal should spell out before you sign, and the red flags that mean you should wait.
 - [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint.md): A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.

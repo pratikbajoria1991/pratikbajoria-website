@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-19",
-  "count": 95,
+  "generated": "2026-12-20",
+  "count": 96,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6552
+      "tokens": 6638
     },
     {
       "path": "/startup-operations",
@@ -623,6 +623,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days",
+      "url": "https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days.md",
+      "title": "How Do You Measure ROI on an AI Workflow in the First 90 Days?",
+      "summary": "A practical 90-day method to measure whether an AI workflow is paying back: baseline first, four numbers to track, hidden costs to count, and a clear day-90 decision.",
+      "section": "posts",
+      "lastModified": "2026-12-20",
+      "tokens": 2369
     },
     {
       "path": "/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence",
