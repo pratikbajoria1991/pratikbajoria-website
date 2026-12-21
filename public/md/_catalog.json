@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-21",
-  "count": 97,
+  "count": 98,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6737
+      "tokens": 6832
     },
     {
       "path": "/startup-operations",
@@ -633,6 +633,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits",
+      "url": "https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits.md",
+      "title": "Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?",
+      "summary": "Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.",
+      "section": "posts",
+      "lastModified": "2026-12-21",
+      "tokens": 2755
     },
     {
       "path": "/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days",
