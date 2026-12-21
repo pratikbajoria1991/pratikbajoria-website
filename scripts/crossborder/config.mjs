@@ -16,10 +16,10 @@ export const ORIGIN = 'https://crossborder.pratikbajoria.com';
 export const MAIN_SITE = 'https://pratikbajoria.com';
 export const WHATSAPP_NUMBER = '919804182483';
 export const WHATSAPP_DISPLAY = '+91 98041 82483';
-export const LINKEDIN = 'https://www.linkedin.com/in/pratik-bajoria-6288b1119/';
+export const LINKEDIN = 'https://www.linkedin.com/in/pratikbajoria1991/';
 // Pratik's live public profiles: Person.sameAs in the JSON-LD (same list as the main site).
 export const PERSON_SAME_AS = [
-  'https://www.linkedin.com/in/pratik-bajoria-6288b1119/',
+  'https://www.linkedin.com/in/pratikbajoria1991/',
   'https://medium.com/@pratikbajoria1991',
   'https://dev.to/pratik_bajoria_b0f8fa8367',
   'https://github.com/pratikbajoria1991',

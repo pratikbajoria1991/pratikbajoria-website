@@ -16,6 +16,6 @@ This repository powers [pratikbajoria.com](https://pratikbajoria.com/), a practi
 ## Related ventures
 
 - [Findost](https://findost.io/) — AI-powered wealth management platform.
-- [LinkedIn profile](https://www.linkedin.com/in/pratik-bajoria-6288b1119/)
+- [LinkedIn profile](https://www.linkedin.com/in/pratikbajoria1991/)
 
 The website's editorial resources are educational and do not replace professional accounting, tax, legal, audit, investment or regulatory advice. Tool and vendor references should be verified against current official documentation and the reader's own policies.

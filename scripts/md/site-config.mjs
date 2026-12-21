@@ -19,7 +19,7 @@ export const SITE = {
   language: 'en-IN',
   crossborderUrl: 'https://crossborder.pratikbajoria.com/',
   sameAs: [
-    'https://www.linkedin.com/in/pratik-bajoria-6288b1119/',
+    'https://www.linkedin.com/in/pratikbajoria1991/',
     'https://medium.com/@pratikbajoria1991',
     'https://dev.to/pratik_bajoria_b0f8fa8367',
     'https://github.com/pratikbajoria1991',
@@ -33,7 +33,7 @@ export const SITE = {
   ],
   contact: [
     ['Website', 'https://pratikbajoria.com/'],
-    ['LinkedIn', 'https://www.linkedin.com/in/pratik-bajoria-6288b1119/'],
+    ['LinkedIn', 'https://www.linkedin.com/in/pratikbajoria1991/'],
     ['WhatsApp', 'https://api.whatsapp.com/send?phone=919804182483'],
     ['Email', 'mailto:hello@pratikbajoria.com'],
     ['Findost', 'https://findost.io']

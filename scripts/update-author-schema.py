@@ -11,7 +11,7 @@ import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'public'
 PERSON_ID = 'https://pratikbajoria.com/#person'
 SAME_AS = [
-    'https://www.linkedin.com/in/pratik-bajoria-6288b1119/',
+    'https://www.linkedin.com/in/pratikbajoria1991/',
     'https://medium.com/@pratikbajoria1991',
     'https://dev.to/pratik_bajoria_b0f8fa8367',
     'https://github.com/pratikbajoria1991',
