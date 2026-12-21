@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-20
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-21
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric) - How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.
 - [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days) - A practical 90-day method to measure whether an AI workflow is paying back: baseline first, four numbers to track, hidden costs to count, and a clear day-90 decision.
 - [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence) - Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
 - [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control) - Collecting vendor invoices by email and WhatsApp is slow and error-prone. Here is how an MSME can automate intake while keeping control of input tax credit and payments.
@@ -2324,6 +2325,133 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software
+
+> How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric
+Last updated: 2026-12-21
+
+CA insights · 2026-12-21 · 7 min read
+
+How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.
+
+Key takeaways
+
+- Do not buy an AI accounting or tax tool off a demo on dummy files: verify non-training terms, sub-processors, retention and deletion in writing before client records leave the office.
+- Commercial plans from major model providers publish non-training commitments, but vertical AI wrappers only match those guarantees if they use commercial zero-retention APIs and bind themselves in your contract.
+- An AWS or Azure ISO 27001 certificate covers the data centre, not the vendor’s application code, prompt logs or support staff access.
+- Run a two-week redacted pilot on messy Indian PDFs and Tally exports, and measure manager verification time before signing an annual licence.
+
+Every December and January, partners in Indian CA firms sit through the same round of software demos. An AI GST assistant reconciles a sample purchase register in seconds. An AI audit copilot summarises a clean PDF balance sheet on screen. The salesperson offers an annual subscription discount before the quarter closes, and the temptation is to buy five seats and let managers experiment.
+
+From my years in Big 4 internal audit and now building AI workflows as the founder of Findost, I have seen where that shortcut breaks down. The question is rarely whether a demo looks polished on dummy files. The real question is what happens the moment an article assistant uploads a live client trial balance, a PAN-linked TDS register or a draft board pack into a third-party AI tool whose terms nobody read.
+
+A CA practice extends its confidentiality boundary to every vendor that touches client records. Before you approve an annual licence or connect an AI add-on to your accounting stack, run the vendor through a structured due diligence check. Here is the rubric I use with partners and finance heads in India.
+
+## Why standard SaaS checks miss AI-specific risks
+
+Most firms already check basic SaaS hygiene: uptime, GST invoicing, support hours and Excel exports. AI vendors introduce four risks that ordinary accounting software never had.
+
+- **Model training and silent retention.** Consumer-tier plans often retain prompts and uploaded files to improve models unless a commercial or enterprise agreement explicitly excludes training.
+- **Wrapper chains and sub-processors.** Many vertical “AI for CA” tools sit on top of third-party model APIs, OCR engines and vector databases. Your client’s ledger may cross three companies before an answer returns.
+- **Unannounced model drift.** A vendor can swap the underlying model overnight. A prompt that categorised ledger narrations reliably in January can start misclassifying entries in March with no visible version change.
+- **Unclear deletion on exit.** Deleting a file in the interface does not always remove its embeddings from a search index or its copy from troubleshooting logs.
+
+The [NIST AI Risk Management Framework (AI RMF 1.0)](https://www.nist.gov/itl/ai-risk-management-framework) places third-party AI entities inside an organisation’s Govern and Map responsibilities: you cannot outsource accountability for a system you deploy. Its companion [Generative AI Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) highlights data privacy, confabulation and third-party supply-chain exposure. For practices serving SEBI-regulated clients, SEBI’s [Cybersecurity and Cyber Resilience Framework (CSCRF)](https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html) formalises third-party cyber-resilience expectations, while its [AI/ML reporting circular](https://www.sebi.gov.in/legal/circulars/jan-2019/reporting-for-artificial-intelligence-ai-and-machine-learning-ml-applications-and-systems-offered-and-used-by-market-intermediaries_41546.html) reinforced maintaining a clear inventory of AI systems in regulated workflows.
+
+## What major model vendors publish — and what wrappers must prove
+
+Direct business plans from foundation-model providers publish clear data terms. [OpenAI’s Enterprise Privacy page](https://openai.com/enterprise-privacy/) states that business and API data is not used to train its models by default. [Microsoft 365 Copilot’s privacy documentation](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy) states that prompts and responses remain inside the Microsoft 365 service boundary, inherit tenant permissions and are not used to train foundation models. [Anthropic’s Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) likewise govern commercial plan data separately from consumer terms.
+
+Where partners get caught out is assuming a vertical AI wrapper inherits those guarantees automatically. It only does if the wrapper uses commercial zero-retention endpoints, discloses its sub-processors in writing and binds itself to the same deletion and non-training clauses in your contract. If a vendor replies “we use bank-grade encryption” instead of sending a Data Processing Agreement (DPA) and sub-processor list, treat that as a stop sign.
+
+## The partner’s AI vendor due diligence rubric
+
+Score every shortlisted tool against these eight areas before a live client file leaves your server.
+
+AI vendor due diligence rubric for Indian CA practices. Evaluation framework only; adapt it to your firm’s risk profile. Not benchmark data.
+
+| Due diligence area | What to verify in writing | Evidence to keep | Walk-away red flag |
+| --- | --- | --- | --- |
+| Training and retention | Explicit non-training clause for prompts, uploads and outputs; stated log retention window | Signed DPA or commercial terms PDF | Consumer terms or “anonymised training” loophole |
+| Sub-processors | Full list of LLM, OCR, hosting and vector-database providers plus notice of changes | Dated sub-processor register | Refusal to name underlying model APIs |
+| Residency and support access | Hosting region, encryption and rules on vendor engineers viewing live client files | Architecture note and support policy | Unlogged human review of uploaded PDFs |
+| Access and audit logs | Individual staff logins, client-wise workspace isolation, MFA and exportable logs | Sample admin audit-log export | Shared firm login or no upload trail |
+| Source grounding | Outputs link back to exact page, invoice number or ledger line for re-performance | Pilot output on redacted firm files | Black-box summaries or uncited tax sections |
+| Model-change notice | Advance notice when the vendor swaps the model or extraction pipeline | SLA or written change-notice commitment | Silent model swaps with no changelog |
+| Exit and deletion | Open-format export (CSV, JSON, DOCX) plus written deletion certificate on cancellation | Exit clause in subscription contract | Indefinite retention of vector embeddings |
+| Independent assurance | Current SOC 2 Type II or ISO/IEC 27001 certificate covering the vendor’s product | Certificate showing scope and validity | Citing AWS’s or Azure’s certificate as their own |
+
+Pair this vendor check with your internal [DPDP Act client-data rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric) and align your client paperwork using my guide to [updating engagement letters for AI use](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm).
+
+## Run a redacted pilot before signing an annual contract
+
+Never sign a twelve-month contract off a vendor-led screen share. Run a two-week pilot on one narrow workflow—such as vendor invoice extraction or GSTR-2B exception grouping—using redacted files. Measure two things: how long a manager takes to verify and correct the output, and how accuracy holds up on messy Indian PDFs (scanned freight bills, multi-page credit notes and non-standard Tally exports). If you have not yet picked which workflow to pilot first, start with our [90-day AI pilot playbook](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india) or an [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+
+## Monday-morning checklist
+
+1. **Inventory shadow AI.** Ask every manager and article assistant to list every AI tool used in the last thirty days, including free personal accounts.
+2. **Send a one-page vendor questionnaire.** Request the commercial terms, DPA, sub-processor list, retention window and deletion timeline in writing.
+3. **Verify assurance scope.** Confirm any ISO 27001 or SOC 2 document names the vendor’s own legal entity and is currently valid.
+4. **Test ten messy, redacted files.** Mask client names and PANs, run real edge cases and time the manager’s review.
+5. **Assign a named partner owner.** Record who approves prompt edits, reviews quarterly access logs and owns the kill switch.
+6. **Start on monthly or quarterly billing.** Survive one real filing cycle and test CSV/DOCX exports before committing to an annual licence.
+
+## Sources
+
+- [NIST — Artificial Intelligence Risk Management Framework (AI RMF 1.0)](https://www.nist.gov/itl/ai-risk-management-framework)
+- [NIST — Generative Artificial Intelligence Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
+- [SEBI — Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (August 2024)](https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html)
+- [SEBI — Reporting for AI and ML applications and systems offered and used by market intermediaries (January 2019)](https://www.sebi.gov.in/legal/circulars/jan-2019/reporting-for-artificial-intelligence-ai-and-machine-learning-ml-applications-and-systems-offered-and-used-by-market-intermediaries_41546.html)
+- [OpenAI — Enterprise Privacy](https://openai.com/enterprise-privacy/)
+- [Microsoft Learn — Data, Privacy, and Security for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
+- [Anthropic — Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms)
+
+## Frequently asked questions
+
+### Is a vendor’s “we do not train on your data” email enough for a CA firm?
+
+No. A sales email does not override click-through consumer terms. Require the non-training and retention commitment inside the commercial terms or a signed DPA, plus the sub-processor list.
+
+### Can a CA firm rely on a cloud provider’s ISO 27001 certificate?
+
+No. AWS, Azure or Google Cloud certifications cover the data centre, not the vendor’s application code, prompt logs or support access. Check for assurance covering the vendor’s own product.
+
+### Should a CA firm buy an annual AI subscription for a discount?
+
+Not before the tool survives one real filing or close cycle on monthly or quarterly billing, with timed manager verification and tested open-format exports.
+
+## Keep reading in this topic
+
+Part of [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
+
+- [DPDP Act and AI in CA Firms in India: A Client-Data Decision Rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
+- [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm)
+- [ChatGPT, Copilot or Gemini? How a CA Firm in India Should Choose an AI Assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
+- [AI Governance for Indian Companies and CA Firms Without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
+
+Also useful: [AI Opportunity Audit for CA firms in India](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+
+About the author
+
+**[Pratik Bajoria](https://pratikbajoria.com/about)** is a Chartered Accountant in Kolkata, ex-Big 4 internal audit manager, founder of [Findost](https://findost.io/), and an AI implementation consultant helping Indian CA practices and mid-market finance teams deploy controlled, audit-ready AI workflows.
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [DPDP Act client-data rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
+- [updating engagement letters for AI use](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm)
+- [90-day AI pilot playbook](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
+- [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms)
+- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
+- [ChatGPT, Copilot or Gemini? How a CA Firm in India Should Choose an AI Assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
+- [AI Governance for Indian Companies and CA Firms Without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
+- [Pratik Bajoria](https://pratikbajoria.com/about)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5145,182 +5273,13 @@ Yes. Articleship and early jobs increasingly involve reviewing AI output, and th
 
 ---
 
-# AI Automation Agency vs Consultant in India: How to Choose
-
-> Hiring help for AI automation in India? When an agency fits, when an independent consultant fits, and the questions to ask either before signing anything.
-
-Canonical: https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose
-Last updated: 2026-11-24
-
-AI automation · 2026-10-28 · 4 min read
-
-“AI automation agency India” and “AI automation consultant India” are now common searches, and the results are mostly agencies writing about why you should hire an agency. I am an independent consultant, so read this knowing my bias. I have tried to write the guide I would want if I were the buyer.
-
-The honest answer is that both models work, for different jobs. What matters more is how you scope the work and what you insist on owning at the end.
-
-## Why the decision matters now
-
-Demand is not the issue. Microsoft’s [2025 Work Trend Index findings for India](https://news.microsoft.com/source/asia/2025/08/20/indias-workforce-goes-ai-first-as-frontier-firms-lead-the-transformation-microsoft-work-trend-index-2025/) report that 93% of Indian leaders intend to use AI agents to extend workforce capacity in the next 12 to 18 months. The risk is buying delivery before you know which workflow is worth automating, or ending up with automations nobody in the business can maintain.
-
-There are two common ways this goes wrong. A business pays for many builds that are not tied to any metric, so nobody can say later which ones earned their keep. Or it buys a roadmap with nobody to build or run anything, so the plan sits in a folder. The model you hire should match the gap you actually have: knowing what to automate, or having the hands to build it.
-
-## When an agency fits
-
-- You already know the workflows and need several built, integrated and supported in production.
-- You need a team: developers, an integration specialist and someone to monitor and fix things.
-- You want a support contract with response times, and you have budget for ongoing fees.
-- Your own IT team can review the architecture and hold the agency to it.
-
-## When an independent consultant fits
-
-- You are not yet sure where AI pays back and need the workflows mapped, ranked and costed first.
-- The work touches finance, controls or regulated data, and you want someone who understands the process as well as the tools.
-- You need one narrow release designed and run alongside the old process before committing to more.
-- You want help writing the brief and evaluating agencies or vendors, without a stake in who wins.
-
-## Questions to ask either one
-
-- Show me a system you built that is still running in production, and let me speak to the client.
-- Who exactly will do the work, and who will maintain it after go-live?
-- What baseline will we measure before we start, and what number should move?
-- Who owns the code, prompts, workflows, credentials and documentation at the end?
-- Where will our data be processed and stored, and is any of it used to train models?
-- What happens if we stop the engagement: what do we receive, and in what format?
-
-## Governance is part of the scope
-
-Whoever you hire should design controls in from the start, not add them later. MeitY’s [India AI Governance Guidelines](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639) favour a principles-based approach built on existing laws, with accountability and human oversight proportionate to risk, and the [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) bring a phased timeline for personal data duties. The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) is a useful neutral checklist: govern, map, measure, manage. If a proposal does not mention data access, logging, approval steps and an owner for each automation, ask why.
-
-## A sensible way to buy
-
-Start with a short, paid discovery that ends in a ranked list of workflows, a baseline and one designed release. Run that release with one team for a few weeks. Only then sign a larger build or support contract, with the evidence in hand. This is roughly how I structure the [AI Opportunity Audit](https://pratikbajoria.com/audit), and it is a fair way to test any provider, including me.
-
-## Frequently asked questions
-
-### Should I hire an AI agency or a consultant in India?
-
-Hire an agency when you know the workflows and need several built and supported in production. Hire an independent consultant when you first need the workflows mapped, ranked and one release designed and tested, especially where finance or regulated data is involved.
-
-### What should an AI automation contract include?
-
-A measured baseline, named people, ownership of code, prompts and documentation, data processing terms, support arrangements and what you receive if the engagement ends.
-
-### Do Indian AI governance rules affect automation projects?
-
-MeitY’s India AI Governance Guidelines are principles-based and rely on existing laws, and the DPDP Rules, 2025 set a phased timeline for personal data duties. Both mean controls and data handling should be in scope from the start.
-
-### How do I test an AI provider before a big commitment?
-
-Buy a short paid discovery and one narrow release run alongside your current process, then decide on a larger contract based on the measured result.
-
-## Sources
-
-- [PIB: MeitY unveils the India AI Governance Guidelines (5 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639)
-- [PIB: Government notifies DPDP Rules (14 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
-- [Microsoft: India findings of the 2025 Work Trend Index](https://news.microsoft.com/source/asia/2025/08/20/indias-workforce-goes-ai-first-as-frontier-firms-lead-the-transformation-microsoft-work-trend-index-2025/)
-- [NIST: AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [Workflow automation with AI for mid-market firms](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market)
-- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
-- [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# AI Agents for Accounting in India: What to Let Them Do Unsupervised
-
-> AI agents can now act inside accounting systems, not just answer questions. A CA’s rule of thumb for which tasks they may run alone and which need a human gate.
-
-Canonical: https://pratikbajoria.com/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised
-Last updated: 2026-10-27
-
-AI automation · 2026-10-27 · 4 min read
-
-The vendor pitch has moved on from chatbots to agents: software that reads your books, decides what to do and then does it, whether that is posting an entry, chasing a customer or filing a reconciliation. Searches like “AI agent for bank reconciliation” and “AI agents for MSME” are growing, and the results are almost entirely product pages.
-
-Agents can be genuinely useful in finance. But an agent that acts is a different risk from an assistant that drafts. This is the rule of thumb I use with clients to decide what an agent may do on its own.
-
-## What makes an agent different
-
-An assistant produces a draft that a person reads. An agent takes actions in a system: it creates records, sends messages, changes statuses. Regulators have noticed. India’s audit regulator, in its [July 2026 paper on technology in audit](https://nfra.gov.in/staff-series-on-technology-in-audit/), names agentic AI explicitly and gives an example of why validation should be proportionate: a translation aid and an agentic tool that selects and tests samples do not warrant the same scrutiny.
-
-The same logic applies inside a company’s finance function. The more an agent can change, the more governance it needs before it goes live.
-
-## A three-tier rule of thumb
-
-- Tier 1, may run alone: read-only tasks and reversible preparation. Pulling statements, matching transactions, flagging anomalies, drafting reports and reminders into a review queue.
-- Tier 2, runs with a human gate: actions that change records but can be reversed. Posting matched bank entries, updating customer status, sending standard reminders from an approved template. A person approves in batches, and every action is logged.
-- Tier 3, never unsupervised: anything that moves money, files with a regulator, changes master data such as vendor bank details, or communicates a position to a client or authority.
-
-## What the policy makers expect
-
-Two Indian frameworks are useful here even though neither is a rulebook for a private company. The RBI’s [FREE-AI committee report](https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61018) for the financial sector sets out 7 sutras and 26 recommendations across six pillars, and MeitY’s [India AI Governance Guidelines](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639) take a principles-based approach that relies on existing laws. Both point in the same direction: board-level ownership, clear accountability, human oversight proportionate to risk, and the ability to explain and audit what a system did.
-
-For a mid-market finance team, that translates into an owner for each agent, a written list of what it may do, logs you can read, and a way to switch it off.
-
-## Bank reconciliation as a worked example
-
-- The agent fetches the statement and the ledger, matches on amount, date and reference, and proposes entries for unmatched charges and interest (Tier 1).
-- A person reviews the proposed entries in one batch each day and approves them; the agent posts and logs (Tier 2).
-- The agent never creates or edits a payee, and never initiates a payment (Tier 3).
-- Weekly, someone samples ten agent-posted entries and checks them against the bank statement.
-
-## Do not skip the business case
-
-Adoption of AI in finance has plateaued rather than exploded. [Gartner’s 2025 AI in Finance survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025) found 59% of finance functions using AI, against 58% a year earlier. Agents will not change that on their own; a narrow, measured release will. Pick one process with a clear baseline, run it for a month, and decide on evidence. My [finance AI ROI rubric](https://pratikbajoria.com/blog/2026-10-12-finance-ai-roi-for-mid-market-companies-in-india-a-cas-decision-rubric) is a reasonable place to start.
-
-## Frequently asked questions
-
-### What is an AI agent in accounting?
-
-Software that does not just answer questions but takes actions in finance systems, such as matching transactions, posting entries or sending reminders, based on rules and model judgements.
-
-### Can an AI agent do bank reconciliation on its own?
-
-It can fetch, match and propose entries on its own. Posting should go through a human approval step, and an agent should never create payees or initiate payments.
-
-### Are there Indian rules on AI agents in finance?
-
-There is no single rulebook for private companies. The RBI’s FREE-AI report and MeitY’s India AI Governance Guidelines set out principles such as accountability and proportionate human oversight, and NFRA’s 2026 paper covers agentic AI in audit.
-
-### How do I decide which tasks an agent may run alone?
-
-Allow read-only and reversible preparation, put a human gate on actions that change records, and keep anything that moves money, files with a regulator or changes master data under direct human control.
-
-## Sources
-
-- [NFRA Staff Series on Technology in Audit 01: General Principles for Technology Adoption in Audit (July 2026)](https://nfra.gov.in/staff-series-on-technology-in-audit/)
-- [RBI: Report of the Committee on the FREE-AI framework for the financial sector (press release, 13 August 2025)](https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61018)
-- [PIB: MeitY unveils the India AI Governance Guidelines (5 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639)
-- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [AI for internal audit in Indian companies](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 51 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 53 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose.md)
 - [AI for AOC-4 and MGT-7 Filings: What a CA Can Automate Before the ROC Deadline](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline.md)
+- [AI Agents for Accounting in India: What to Let Them Do Unsupervised](https://pratikbajoria.com/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised.md)
 - [AI for Financial Due Diligence in India: A CA’s Decision Rubric](https://pratikbajoria.com/blog/2026-10-26-ai-for-financial-due-diligence-in-india-a-cas-decision-rubric.md)
 - [AI for MSMEs in India: Three First Automations That Pay Back](https://pratikbajoria.com/blog/2026-10-26-ai-for-msmes-in-india-three-first-automations-that-pay-back.md)
 - [AI Tools for Statutory Audit in India: What NFRA’s 2026 Principles Mean](https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean.md)

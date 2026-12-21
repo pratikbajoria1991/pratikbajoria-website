@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric) - How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.
 - [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days) - A practical 90-day method to measure whether an AI workflow is paying back: baseline first, four numbers to track, hidden costs to count, and a clear day-90 decision.
 - [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence) - Due diligence rarely kills a good deal, but missing records slow it down and weaken your position. Here is what Indian founders should have ready first.
 - [How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?](https://pratikbajoria.com/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control) - Collecting vendor invoices by email and WhatsApp is slow and error-prone. Here is how an MSME can automate intake while keeping control of input tax credit and payments.

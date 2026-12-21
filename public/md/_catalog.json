@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-20",
-  "count": 96,
+  "generated": "2026-12-21",
+  "count": 97,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6638
+      "tokens": 6737
     },
     {
       "path": "/startup-operations",
@@ -455,6 +455,16 @@
       "tokens": 4159
     },
     {
+      "path": "/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric",
+      "url": "https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric.md",
+      "title": "AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software",
+      "summary": "How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.",
+      "section": "posts",
+      "lastModified": "2026-12-21",
+      "tokens": 3581
+    },
+    {
       "path": "/blog/ai-controls-checklist-ca-firms-india",
       "url": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india",
       "markdown": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india.md",
@@ -472,7 +482,7 @@
       "summary": "Hub on AI for chartered accountants in India: which workflows to start with, client-data controls, human review, and how an AI consultant for CA firms works.",
       "section": "posts",
       "lastModified": "2026-12-14",
-      "tokens": 9191
+      "tokens": 9349
     },
     {
       "path": "/blog/ai-for-chartered-accountants-practical-use-cases-and-controls",

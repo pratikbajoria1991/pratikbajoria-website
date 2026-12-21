@@ -145,6 +145,8 @@ Year-end is also when the creditors’ ledger gets tested: GST credit on bills u
 
 On the audit side, more clients now run part of their close through AI tools, and that lands inside the auditor’s report: the section 143(3)(i) opinion on internal financial controls, rule 11(g) audit trail reporting and, for listed companies, the CFO’s certificate on changes in internal control. Read [how a CA should audit a client that uses AI](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls) for an inventory-and-test method and a rubric for what counts as a deficiency.
 
+Before signing an annual contract for any accounting, GST or audit AI tool, a partner needs written answers on training opt-out, sub-processors, access logs and exit deletion. Read [how a CA firm in India should run AI vendor due diligence](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric) for an eight-area rubric and a Monday-morning checklist.
+
 January to March is also budget season for March year-end clients, and many finance teams now want AI to build the FY 2027-28 budget and keep a rolling forecast current. It can do the data preparation, statistical baselines and commentary drafts; targets, pricing, hiring and capex decisions stay with management and the board. Read [how to use AI for budgeting and rolling forecasts in Indian mid-market companies](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric) for a CA’s decision rubric and a Monday-morning checklist.
 
 ## Choosing the assistant itself: ChatGPT, Copilot or Gemini
@@ -200,6 +202,7 @@ Use this as the index. The first list covers running a CA practice with AI; the 
 
 ### Tax, audit and GST workflows
 
+- [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric)
 - [AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 - [Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls)
 - [AI for Vendor Reconciliation in India: A CA’s Method for Year-End Balance Confirmations](https://pratikbajoria.com/blog/2026-11-23-ai-for-vendor-reconciliation-in-india-a-cas-method-for-year-end-balance-confirmations)
