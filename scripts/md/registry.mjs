@@ -145,6 +145,7 @@ function renderJsonPost(post, data) {
         if (t.caption) out.push(escText(t.caption));
         out.push(table(t.head, t.rows.map((r) => r.map((c) => inlineMd(String(c), allSources)))));
       }
+      if (typeof sec.pre === 'string' && sec.pre) out.push('```\n' + sec.pre + '\n```');
       for (const p of Array.isArray(sec.after) ? sec.after : []) out.push(inlineMd(p, allSources));
     }
     const faq = (Array.isArray(post.faq) ? post.faq : []).filter((f) => f && f.q && f.a);

@@ -5,7 +5,7 @@ module.exports = {
   category: 'CA insights',
   image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=85',
   keywords: ['ai tools for statutory audit', 'ai in statutory audit india', 'NFRA technology in audit', 'audit automation CA firms', 'agentic AI audit'],
-  excerpt: 'NFRA’s July 2026 principles on technology in audit, read by a practising CA: tool validation, scepticism, documentation and data duties for statutory auditors.',
+  excerpt: 'NFRA’s July 2026 principles on technology in audit, read by a CA: tool validation, scepticism, documentation and data duties for statutory auditors.',
   sources: [S.nfraTech, S.ais2026, S.dpdpAct],
   intro: [
     'Search for “AI tools for statutory audit” and you will find a page of audit software vendors, each describing ledger scrutiny of every transaction and auto-drafted working papers. What you will rarely find is the regulator’s view. That changed in July 2026, when the National Financial Reporting Authority published the first paper in its Staff Series on Technology in Audit.',

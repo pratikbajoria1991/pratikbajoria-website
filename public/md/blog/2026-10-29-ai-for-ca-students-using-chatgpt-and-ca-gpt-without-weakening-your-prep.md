@@ -1,15 +1,15 @@
 # AI for CA Students: Using ChatGPT and CA GPT Without Weakening Your Prep
 
-> A practising CA’s guide for CA students: where ChatGPT and ICAI’s CA GPT help exam prep, where they mislead, and the habits that build real exam skill.
+> A CA’s guide for CA students: five prompts to copy, a worked example of checking an answer, and where ChatGPT and ICAI’s AI tools mislead.
 
 Canonical: https://pratikbajoria.com/blog/2026-10-29-ai-for-ca-students-using-chatgpt-and-ca-gpt-without-weakening-your-prep
-Last updated: 2026-10-29
+Last updated: 2026-12-22
 
-CA insights · 2026-10-29 · 4 min read
+CA insights · 2026-10-29 · 5 min read
 
-CA students are using AI whether firms and coaching classes like it or not. On student forums the same complaint keeps appearing: the chatbot sounded confident, the answer was wrong, and the student only found out in a mock test. Search results for “ChatGPT for CA students” are mostly forum threads and short videos, with very little structured advice.
+AI can explain a concept in seconds. It can also be confidently wrong, and you may not notice until a mock test. This guide shows where it helps, with prompts you can copy and a way to check what it tells you.
 
-I am a CA and I now help firms adopt AI. This is what I would tell a student about using it for preparation, honestly and without hype.
+I am a Chartered Accountant. This is what I would tell a student about using it for preparation, honestly and without hype.
 
 ## The exam has not got easier
 
@@ -25,11 +25,43 @@ The healthy way to use AI is the way a good senior uses a junior: to save time o
 - Checking the structure of a written answer you have already attempted.
 - Practising viva-style questions on a topic before group study.
 
+## Five prompts you can copy
+
+```
+1. Explain it again
+Explain [topic] from the CA [level] syllabus in plain words with one small numerical example. Then ask me two questions to check I understood.
+
+2. Mark my answer
+Here is a question and my answer. Do not rewrite it. List my mistakes, the steps I skipped and where an examiner might cut marks.
+Question: [...]
+My answer: [...]
+
+3. Quiz me
+Ask me ten questions on [chapter], one at a time, from easy to hard. Wait for my answer before the next one. At the end, list my weak areas.
+
+4. Make revision cards
+Turn these notes of mine into question-and-answer cards. Use only what is in the notes.
+Notes: [...]
+
+5. Plan my week
+I have articleship from [time] to [time] and [number] free hours at the weekend. My exam is on [date]. Make a one-week plan for [subjects] with one mock test.
+```
+
 ## Where it misleads
 
 General chatbots are weakest exactly where CA exams are strictest: current tax rates and provisions, amendments, section numbers, and computational questions with several adjustments. They also tend to give an answer rather than say “it depends”, which is the opposite of how examiners reward reasoning. Treat any figure, section or case name from a general chatbot as unverified until you have found it in ICAI material.
 
-ICAI’s own [CA GPT](https://ai.icai.org/cagpt/) is built on institute content and is a safer starting point for students than a general tool. It is still a study aid, not a replacement for the study material, RTPs and MTPs.
+ICAI built CA GPT on institute content. Its [CA GPT page](https://ai.icai.org/cagpt/) now says CA GPT is being replaced by the [ICAI Plugins Library](https://github.com/aiinicai/icai-plugins-library), which you install in your own ChatGPT account; whether you can depends on your plan. Treat any of these tools as a study aid, not a replacement for the study material, RTPs and MTPs.
+
+## Worked example: checking an answer on depreciation
+
+Made-up numbers. A machine costs ₹10,00,000, has a residual value of ₹1,00,000 and a useful life of five years. Straight-line depreciation is (₹10,00,000 − ₹1,00,000) ÷ 5 = ₹1,80,000 a year.
+
+- Work the arithmetic yourself before you read the explanation.
+- Tick off each input in the question. Here the residual value was never used.
+- Confirm the rule in the study material or the standard, not in another chatbot.
+
+Suppose a tool answers ₹2,00,000 because it ignored the residual value. Three checks catch it:
 
 ## Habits that build exam skill
 
@@ -38,6 +70,15 @@ ICAI’s own [CA GPT](https://ai.icai.org/cagpt/) is built on institute content 
 - Verify every number and provision against the study material for your attempt.
 - Keep a log of the tool’s mistakes; it trains your scepticism, which the profession needs.
 - Never paste confidential client data from articleship into a personal chatbot.
+
+## A weekly loop that keeps the thinking with you
+
+| Day | You do | AI does |
+| --- | --- | --- |
+| Monday to Wednesday | Study the chapter and write answers without help | Nothing yet |
+| Thursday | Compare your answers with the study material | Points out gaps in your answers |
+| Friday | Take a short timed quiz | Asks questions one at a time |
+| Weekend | Sit a full mock and log every mistake | Makes revision cards from your mistake log |
 
 ## Articleship is where AI skills count
 
@@ -55,7 +96,7 @@ Yes, for explaining concepts, revision questions, timetables and reviewing answe
 
 ### What is ICAI CA GPT?
 
-An AI platform from ICAI built on institute content, available to members and students through the ICAI AI portal. It is a safer starting point than a general chatbot but is still a study aid.
+An AI tool from ICAI built on institute content for members and students. ICAI’s CA GPT page now says it is being replaced by the ICAI Plugins Library, which you install in your own ChatGPT account. It is still a study aid.
 
 ### How hard is CA Final now?
 
@@ -75,6 +116,7 @@ Yes. Articleship and early jobs increasingly involve reviewing AI output, and th
 - [ICAI: CA GPT portal (members and students)](https://ai.icai.org/cagpt/)
 - [ICAI Board of Studies: FAQs on the New Scheme of Education and Training](https://resource.cdn.icai.org/75315bos-faqs-nset-july1.pdf)
 - [World Economic Forum: Future of Jobs Report 2025 — Skills outlook](https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/)
+- [ICAI AI in ICAI Committee: ICAI Plugins Library](https://github.com/aiinicai/icai-plugins-library)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 

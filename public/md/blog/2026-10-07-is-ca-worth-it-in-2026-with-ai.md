@@ -1,13 +1,13 @@
 # Is CA Worth It in 2026 With AI? A Chartered Accountant’s Honest Answer
 
-> Is doing CA still worth it in 2026? A practising CA weighs pass rates, articleship and AI, with a clear checklist to decide if it suits you.
+> Is doing CA still worth it in 2026? ICAI fees, the May 2026 pass rate, what AI changes, and a one-page plan to decide if it suits you.
 
 Canonical: https://pratikbajoria.com/blog/2026-10-07-is-ca-worth-it-in-2026-with-ai
-Last updated: 2026-11-13
+Last updated: 2026-12-22
 
-CA insights · 2026-10-07 · Updated 13 Nov 2026 · 11 min read
+CA insights · 2026-10-07 · Updated 22 Dec 2026 · 11 min read
 
-Is CA worth it in 2026 now that AI can do routine accounting? A practising CA weighs pass rates, membership growth and AI’s impact, and explains which skills make the qualification pay off.
+Is CA worth it in 2026 now that AI can do routine accounting? Here are the ICAI fees, pass rates and membership figures, what AI changes, and which skills make the qualification pay off.
 
 **Direct answer.** Yes. Doing CA is still worth it in 2026 if you want a regulated qualification in judgement, accountability and the right to sign. It is a weaker bet if you mainly want routine accounting work, which AI is absorbing. ICAI’s May 2026 CA Final results show that 14.07% of candidates who sat both groups passed (3,345 of 23,776).
 
@@ -21,7 +21,7 @@ Key takeaways
 
 Yes, CA is still worth it in 2026, but for a different reason than it was ten years ago. The qualification is no longer valuable because you can do the accounting; AI can increasingly do much of that. It is valuable because a chartered accountant is a regulated person who can sign, take responsibility and explain what the numbers mean. If you go in expecting to be paid for routine work, you will be disappointed. If you go in to become the person who reviews, judges and advises, the case is strong.
 
-I am a CA, ex-Big 4, a founder, and I now help firms implement AI. Students and parents ask me this more than any other question, so here is my honest answer with the numbers.
+I am a Chartered Accountant, ex-Big 4 and a founder. Here is my honest view, with the numbers.
 
 ## The hard part has not changed: it is a difficult exam
 
@@ -47,6 +47,25 @@ Key facts for anyone deciding on CA in 2026 (sources listed below the article)
 | Practical training (articleship) under the new scheme | 2 years | This is when you will first use AI tools on real client work. |
 | ICAI members trained in AI (June 2026) | Over 50,000 | AI skills are becoming expected, not exceptional. |
 
+## What CA costs in ICAI registration fees
+
+These are ICAI’s registration fees under the New Scheme, from its [FAQs](https://resource.cdn.icai.org/75315bos-faqs-nset-july1.pdf). They are not the whole cost: exam fees, the ICITSS courses, coaching and living costs come on top.
+
+| Level | ICAI registration fee | Note |
+| --- | --- | --- |
+| Foundation | ₹9,000 | Includes the prospectus and study material |
+| Intermediate (both groups) | ₹18,000 | Eligible graduates can enter here directly |
+| Final (both groups) | ₹22,000 | Register after passing both Intermediate groups |
+| Total for all three | ₹49,000 | Registration only |
+
+## The order of steps, from Foundation to Final
+
+- Clear Foundation, or enter directly at Intermediate if you are eligible.
+- Pass both Intermediate groups and complete the four-week ICITSS course.
+- Do two years of practical training (articleship). Industrial training of 9 to 12 months is allowed in the last part.
+- Complete the four-week Advanced ICITSS course and the four self-paced online modules.
+- Sit the Final once your practical training ended at least six months before the exam month.
+
 ## What AI changes for a CA career
 
 The World Economic Forum’s [Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/) expects accounting, bookkeeping and payroll clerks to be among the fastest-declining roles to 2030, with AI and information processing as primary drivers. In India, Microsoft and LinkedIn’s [2024 Work Trend Index](https://news.microsoft.com/en-in/92-of-indian-knowledge-workers-use-ai-in-the-workplace-finds-microsoft-and-linkedin-2024-work-trend-index/) found 92% of knowledge workers already use AI at work. Put simply: the clerical layer of accounting is shrinking, and the people who remain are expected to use AI as a matter of course. The same WEF report expects 39% of workers’ core skills to change by 2030, with AI and big data the fastest-growing skills.
@@ -63,7 +82,7 @@ The institute itself is adapting: ICAI says it has [trained over 50,000 members 
 
 The clearest way I can put it: AI is absorbing preparation, and the market is paying for review, judgement and accountability. Here is how that splits across the work a CA actually does.
 
-How AI changes common CA tasks (my assessment from implementation work, not survey data)
+How AI changes common CA tasks (the author’s assessment, not survey data)
 
 | Task | What AI does well now | What stays with the CA |
 | --- | --- | --- |
@@ -94,6 +113,26 @@ Answer these honestly. If most are “yes”, CA in 2026 is a strong choice. If 
 6. Would I be happy in industry, a GCC or a start-up, not only in practice?
 7. Am I choosing CA for the work it leads to, not only for the title?
 
+## Your CA plan on one page
+
+Copy this and fill it in before you register.
+
+```
+ICAI registration fees ₹49,000 Coaching (your quote) ₹________ Exam fees and other courses ₹________ Living costs while studying ₹________ One extra attempt ₹________ Total you need to fund ₹________ Realistic years from today ________ If I have not cleared Final by ________, my plan B is ________
+```
+
+An illustration with made-up numbers: ₹49,000 in registration fees, ₹1,50,000 for coaching, ₹40,000 for exams and courses and ₹60,000 for one extra attempt comes to ₹2,99,000 before living costs.
+
+## CA or another route?
+
+| If you mainly want to | Look at |
+| --- | --- |
+| Sign statutory audits and practise in audit and tax | CA (ICAI) |
+| Work in cost and management accounting | CMA (ICMAI) |
+| Work in company law and governance | CS (ICSI) |
+| Move into general management | MBA |
+| Work in investment analysis | CFA programme |
+
 ## Skills that make CA pay off alongside AI
 
 1. **Review and scepticism:** catching the confident wrong answer, whether from a junior or a model.
@@ -104,7 +143,7 @@ Answer these honestly. If most are “yes”, CA in 2026 is a strong choice. If 
 
 ## Learning AI alongside CA
 
-As a student, the safest AI tool for study is ICAI’s own [CA GPT](https://ai.icai.org/cagpt/), built on institute content. Use any general chatbot for explanations and revision questions, and verify every provision against the study material. I have written a separate guide on [AI courses for chartered accountants](https://pratikbajoria.com/blog/2026-10-07-ai-courses-for-chartered-accountants-in-india-what-is-worth-it).
+For study, start with ICAI’s own AI tools. ICAI’s [CA GPT page](https://ai.icai.org/cagpt/) now says CA GPT is being replaced by the [ICAI Plugins Library](https://github.com/aiinicai/icai-plugins-library), which you install in your own ChatGPT account (whether you can depends on your plan). Use any general chatbot for explanations and revision questions, and verify every provision against the study material. I have written a separate guide on [AI courses for chartered accountants](https://pratikbajoria.com/blog/2026-10-07-ai-courses-for-chartered-accountants-in-india-what-is-worth-it).
 
 Once qualified, ICAI’s AI certification is structured in levels:
 
@@ -146,7 +185,7 @@ Practical training is 2 years under ICAI’s New Scheme of Education and Trainin
 
 ### Does ICAI offer AI training for CAs?
 
-Yes. AICA Level 1 is a 3-day course with 18 structured CPE hours at ₹5,000 plus GST; Level 2 is a 5-day course with 30 CPE hours at ₹10,000 plus GST for Level 1 holders; Level 3 launched in June 2026. Students can use ICAI’s CA GPT.
+Yes. AICA Level 1 is a 3-day course with 18 structured CPE hours at ₹5,000 plus GST; Level 2 is a 5-day course with 30 CPE hours at ₹10,000 plus GST for Level 1 holders; Level 3 launched in June 2026. Students can use the tools in the ICAI Plugins Library, which is replacing CA GPT.
 
 ### What skills should CA students learn for an AI future?
 
@@ -176,8 +215,9 @@ Also useful: [AI automation in India: a practical hub for business owners](https
 - [ICAI: CA GPT portal](https://ai.icai.org/cagpt/)
 - [NFRA: Staff Series on Technology in Audit 01, General Principles for Technology Adoption in Audit (July 2026)](https://nfra.gov.in/staff-series-on-technology-in-audit/)
 - [World Economic Forum: Future of Jobs Report 2025, Skills outlook](https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/)
+- [ICAI AI in ICAI Committee: ICAI Plugins Library](https://github.com/aiinicai/icai-plugins-library)
 
-*Disclaimer: this article is general educational commentary from my implementation work. It is not legal, tax, audit, career or data-protection advice. Fees, courses and tool terms change; check the current details at the source before acting.*
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit, career or data-protection advice. Fees, courses and tool terms change; check the current details at the source before acting.*
 
 *Educational content; not financial, investment, or legal advice.*
 

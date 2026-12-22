@@ -5,7 +5,7 @@ module.exports = {
   category: 'CA insights',
   image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&q=85',
   keywords: ['ai for ca students', 'chatgpt for ca students', 'ai tools for ca students', 'ICAI CA GPT', 'CA exam preparation AI'],
-  excerpt: 'A practising CA’s guide for CA students: where ChatGPT and ICAI’s CA GPT help exam prep, where they mislead, and the habits that build real exam skill.',
+  excerpt: 'A CA’s guide for CA students: where ChatGPT and ICAI’s CA GPT help exam prep, where they mislead, and the habits that build real exam skill.',
   sources: [S.caFinalMay26, S.caGptPortal, S.nset, S.wefSkills],
   intro: [
     'CA students are using AI whether firms and coaching classes like it or not. On student forums the same complaint keeps appearing: the chatbot sounded confident, the answer was wrong, and the student only found out in a mock test. Search results for “ChatGPT for CA students” are mostly forum threads and short videos, with very little structured advice.',

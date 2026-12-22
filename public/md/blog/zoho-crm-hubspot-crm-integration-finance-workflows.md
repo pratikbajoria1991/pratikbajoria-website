@@ -3,9 +3,9 @@
 > A CA’s guide for Indian SMEs: choose between Zoho CRM and HubSpot, connect either to Zoho Books or TallyPrime, and keep GSTIN, e-invoice and audit-trail data clean.
 
 Canonical: https://pratikbajoria.com/blog/zoho-crm-hubspot-crm-integration-finance-workflows
-Last updated: 2026-10-26
+Last updated: 2026-12-22
 
-CRM integration · 2026-10-06 · Updated 26 Oct 2026 · 13 min read
+CRM integration · 2026-10-06 · Updated 22 Dec 2026 · 13 min read
 
 How an Indian SME should choose between Zoho CRM and HubSpot, connect the winner to Zoho Books or TallyPrime, and keep GSTIN, e-invoice and audit-trail data clean — written by a chartered accountant.
 
@@ -67,6 +67,14 @@ A starting field-ownership map for a finance-led integration (adapt to your proc
 | Deal amount and currency | Sales system, locked after closed-won | Sales system to the other | No edits after approval without a logged change |
 | Owner and next action | Sales system | One-way | Sales system wins |
 
+## A field map you can copy
+
+Paste this into a sheet and change it to match your setup before you touch any connector.
+
+```
+object,field,owner_system,direction,conflict_rule,if_blank Company,Legal name,Accounting,Books to CRM,Books wins,Never overwrite with blank Company,GSTIN,Accounting,Books to CRM,Books wins,Never overwrite with blank Company,Billing state,Accounting,Books to CRM,Books wins,Never overwrite with blank Contact,Email,Sales CRM,Two way,Review conflicts weekly,Keep existing value Contact,Marketing consent,Marketing CRM,Marketing to sales,Marketing wins,Keep existing value Deal,Stage,Sales CRM,Sales to marketing,Sales wins,Reject the record Deal,Amount,Sales CRM,Sales to books,Locked after closed-won,Reject the record Invoice,Number and status,Accounting,Books to CRM,Read-only in CRM,Not applicable
+```
+
 ## Finance questions belong in the integration design
 
 Finance should not be invited only when a dashboard is needed. The integration changes the evidence available for revenue, pipeline and management reporting.
@@ -94,18 +102,43 @@ HubSpot and Zoho CRM API limits (vendor documentation, checked 17 October 2026)
 | HubSpot, privately distributed app, Professional | 190 requests per 10 seconds per app | 625,000 per account |
 | HubSpot, privately distributed app, Enterprise | 190 requests per 10 seconds per app | 1,000,000 per account |
 | HubSpot, OAuth app distributed through the Marketplace | 110 requests per 10 seconds per installing account | Not increased by the API limit add-on |
-| Zoho CRM, Free edition | Concurrency limits apply | 5,000 credits per 24 hours |
-| Zoho CRM, Standard/Starter | Concurrency limits apply | 50,000 credits + 250 per user licence, up to 100,000 |
-| Zoho CRM, Professional | Concurrency limits apply | 50,000 credits + 500 per user licence, up to 3,000,000 |
-| Zoho CRM, Enterprise/Zoho One | Concurrency limits apply | 50,000 credits + 1,000 per user licence, up to 5,000,000 |
+| Zoho CRM, Free edition | 5 calls at a time | 5,000 credits per 24 hours |
+| Zoho CRM, Standard/Starter | 10 calls at a time | 50,000 credits + 250 per user licence, up to 100,000 |
+| Zoho CRM, Professional | 15 calls at a time | 50,000 credits + 500 per user licence, up to 3,000,000 |
+| Zoho CRM, Enterprise/Zoho One | 20 calls at a time | 50,000 credits + 1,000 per user licence, up to 5,000,000 |
+| Zoho CRM, Ultimate/CRM Plus | 25 calls at a time | 50,000 credits + 2,000 per user licence, no upper cap |
 
 Zoho counts credits rather than calls: most calls cost one credit, an insert, update or upsert costs one credit per ten records, and heavier operations such as a lead conversion cost more, according to Zoho’s [API limits page](https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html). HubSpot’s limits are on its [usage guidelines page](https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines); some APIs, such as CRM search and associations, have stricter limits of their own.
+
+## Worked example: will the first load fit your Zoho limit?
+
+Made-up volumes. Zoho [counts one credit](https://www.zoho.com/crm/developer/docs/api/v8/api-limits.html) for every 10 records inserted or updated, with up to 100 records in a call.
+
+| Object | Records | Credits |
+| --- | --- | --- |
+| Contacts | 40,000 | 4,000 |
+| Companies | 8,000 | 800 |
+| Deals | 6,000 | 600 |
+| Total | 54,000 | 5,400 |
+
+That is over the Free edition’s 5,000 credits in 24 hours and well inside Standard. Reads, retries and other integrations use credits too, so leave room.
 
 ## Automation is useful only when exceptions have owners
 
 A successful sync is not the same as a successful workflow. The real test is what happens when a customer is duplicated, a required field is blank, a currency is unexpected or a user changes a stage out of sequence.
 
 For every automated step, define four things: the trigger, the expected output, the exception signal and the person responsible for resolution. Keep an exception queue that someone reviews on a schedule. Do not rely on a green connector status as proof that business data is correct.
+
+## What can go wrong in a sync, and the fix
+
+| What you see | Likely cause | Fix |
+| --- | --- | --- |
+| Duplicate contacts or companies | Records did not share an identifier before the first sync | Merge duplicates on email and company domain first |
+| A good value replaced by a bad one | Two-way sync with the wrong app set to win | Give each field one owner; keep finance fields one-way |
+| A custom field does not move | Custom mappings in data sync need a paid Data Hub subscription | Add the subscription, or move that field by iPaaS or API |
+| Zoho setup is incomplete | Modified By field not added to the synced objects | Add it before you turn the sync on |
+| The first sync starts again | Someone saved the sync settings | Change settings only in a planned window |
+| API errors during a bulk load | Daily credits or concurrency exceeded | Estimate the load first and run it off-hours |
 
 ## Five workflows to pilot first
 
@@ -167,7 +200,7 @@ For a broader assessment of whether automation is ready, use the [AI Opportunity
 
 ## HubSpot or Zoho CRM: a short rubric for an Indian SME
 
-I used to keep a separate “HubSpot vs Zoho CRM” page. It is folded in here, because for the businesses I work with the choice is rarely about features. It is about which system your finance stack can live with. Score each line 1 to 5 for your own business; this is a framework, not benchmark data.
+For a finance team, the choice should turn less on features than on which system your finance stack can live with. Score each line 1 to 5 for your own business; this is a framework, not benchmark data.
 
 HubSpot vs Zoho CRM: what to score before you choose
 
@@ -183,7 +216,7 @@ Run a decision meeting with sales, marketing and whoever closes the books. If fi
 
 ## The CRM-to-accounting handoff: Zoho Books or TallyPrime
 
-A deal marked “won” is not revenue until an invoice exists that a GST officer and your auditor would both accept. That handoff is where I see most Indian SMEs lose control, so design it before you tune any sync.
+A deal marked “won” is not revenue until an invoice exists that a GST officer and your auditor would both accept. This is where control is easiest to lose, so design it before you tune any sync.
 
 **If your books are in Zoho Books.** Zoho Books has a native Zoho CRM integration. According to [Zoho’s own help page](https://www.zoho.com/us/books/help/integrations/crm-integration.html), you can fetch Accounts and Contacts from CRM as customers, choose one-way or two-way sync, decide whether duplicates are cloned, overwritten or skipped, and map fields; the same page says new CRM records sync every two hours. Zoho also notes that invoices created in CRM’s native Invoices module do [not sync directly to Zoho Books](https://www.zoho.com/uk/books/kb/integrations/sync-invoices-crm.html) without a custom function — so decide which system raises the invoice and stick to it.
 
@@ -197,6 +230,18 @@ Who should own which field in a CRM-to-books setup
 | Legal name, GSTIN, billing address, state code | Accounting system (Zoho Books or Tally) | These print on the tax invoice and drive place of supply |
 | Item master, HSN/SAC and tax rate | Accounting system | A wrong rate in CRM should never reach a voucher |
 | Invoice number, amount, payment status | Accounting system, synced back to CRM as read-only | Sales sees collections without being able to edit them |
+
+## Worked example: one closed-won deal
+
+Made-up amount and an assumed GST rate of 18%.
+
+| Step | System | What happens |
+| --- | --- | --- |
+| Deal marked won at ₹2,50,000 before tax | CRM | The amount is locked |
+| GSTIN and place of supply checked | Books | In your state: CGST ₹22,500 and SGST ₹22,500. In another state: IGST ₹45,000 |
+| Invoice raised for ₹2,95,000 | Books | An IRN is generated if e-invoicing applies to you |
+| Invoice number and status sent back | CRM | Shown read-only to sales |
+| Month-end match | Finance | Won deals with no invoice are listed and chased |
 
 ## Indian compliance points the handoff must respect
 

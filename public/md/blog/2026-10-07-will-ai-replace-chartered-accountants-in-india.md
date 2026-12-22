@@ -1,6 +1,6 @@
 # Will AI Replace Chartered Accountants in India? A CA’s Honest Answer
 
-> Is CA going to be replaced by AI? A practising CA maps which tasks AI takes in 2026, which stay human, and what ICAI and WEF data show.
+> Is CA going to be replaced by AI? A CA maps which tasks AI takes in 2026, which stay human, and what ICAI and WEF data show.
 
 Canonical: https://pratikbajoria.com/blog/2026-10-07-will-ai-replace-chartered-accountants-in-india
 Last updated: 2026-11-13

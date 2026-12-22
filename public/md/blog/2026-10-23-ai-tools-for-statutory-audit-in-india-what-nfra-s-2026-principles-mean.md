@@ -1,6 +1,6 @@
 # AI Tools for Statutory Audit in India: What NFRA’s 2026 Principles Mean
 
-> NFRA’s July 2026 principles on technology in audit, read by a practising CA: tool validation, scepticism, documentation and data duties for statutory auditors.
+> NFRA’s July 2026 principles on technology in audit, read by a CA: tool validation, scepticism, documentation and data duties for statutory auditors.
 
 Canonical: https://pratikbajoria.com/blog/2026-10-23-ai-tools-for-statutory-audit-in-india-what-nfra-s-2026-principles-mean
 Last updated: 2026-10-23
