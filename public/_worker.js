@@ -673,7 +673,8 @@ function inlineHtml(raw, sources) {
       const src = sources[Number(n) - 1];
       return src && /^https:\/\//.test(src.url || '') ? `<a href="${escHtml(src.url)}" target="_blank" rel="noopener noreferrer">${label}</a>` : label;
     })
-    .replace(/\[([^\]]+)\]\((\/[a-z0-9\-\/]*)\)/gi, (m, label, href) => `<a href="${href}">${label}</a>`);
+    .replace(/\[([^\]]+)\]\((\/[a-z0-9\-\/]*)\)/gi, (m, label, href) => `<a href="${href}">${label}</a>`)
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 }
 function structuredBodyHtml(post, sources) {
   const out = [];
@@ -703,7 +704,7 @@ function structuredBodyHtml(post, sources) {
 function faqJsonLd(post, canonical) {
   const faq = Array.isArray(post.faq) ? post.faq.filter((f) => f && f.q && f.a) : [];
   if (!faq.length) return '';
-  const strip = (t) => String(t).replace(/\[([^\]]+)\]\[\d+\]/g, '$1').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '$1');
+  const strip = (t) => String(t).replace(/\[([^\]]+)\]\[\d+\]/g, '$1').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1');
   const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${canonical}#faq`, mainEntity: faq.map((f) => ({ '@type': 'Question', name: strip(f.q), acceptedAnswer: { '@type': 'Answer', text: strip(f.a) } })) };
   return `\n    <script type="application/ld+json">\n${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}\n    </script>`;
 }

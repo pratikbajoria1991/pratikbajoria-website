@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-21",
-  "count": 98,
+  "generated": "2026-12-22",
+  "count": 99,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6832
+      "tokens": 6918
     },
     {
       "path": "/startup-operations",
@@ -633,6 +633,16 @@
       "section": "posts",
       "lastModified": "2026-10-26",
       "tokens": 6477
+    },
+    {
+      "path": "/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read",
+      "url": "https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read.md",
+      "title": "How Should a Founder Build a Monthly MIS Pack Investors Actually Read?",
+      "summary": "A founder’s guide to the monthly investor MIS pack: a one-page first view, cash and runway, plan versus actual, a few unit-economics lines, and clear asks.",
+      "section": "posts",
+      "lastModified": "2026-12-22",
+      "tokens": 2528
     },
     {
       "path": "/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits",
