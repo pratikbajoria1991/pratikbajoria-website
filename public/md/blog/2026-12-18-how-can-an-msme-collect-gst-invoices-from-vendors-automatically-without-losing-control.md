@@ -94,4 +94,5 @@ It can be, if the tool keeps the original image, shows its extracted fields for 
 - [AI for Tally Prime: Automating Data Entry Without Losing Control of the Books](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books)
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
 - [All articles](https://pratikbajoria.com/blog)

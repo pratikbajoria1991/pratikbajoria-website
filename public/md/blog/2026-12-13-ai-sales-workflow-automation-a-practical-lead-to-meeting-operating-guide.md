@@ -73,4 +73,5 @@ Begin with approved drafts and human approval. Apply channel-specific permission
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [Find the right workflow to automate](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook)
 - [All articles](https://pratikbajoria.com/blog)

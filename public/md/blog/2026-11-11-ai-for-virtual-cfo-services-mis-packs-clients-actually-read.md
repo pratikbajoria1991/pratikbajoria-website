@@ -84,4 +84,5 @@ Automate data collection and the standard tables first, then add anomaly flags a
 - [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
 - [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
+- [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read)
 - [All articles](https://pratikbajoria.com/blog)

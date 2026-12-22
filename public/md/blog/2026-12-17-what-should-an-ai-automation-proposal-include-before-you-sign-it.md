@@ -100,4 +100,5 @@ If the vendor handles personal data of your customers, patients or staff on your
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose)
 - [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days)
 - [All articles](https://pratikbajoria.com/blog)

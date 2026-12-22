@@ -73,4 +73,5 @@ No. It is a formal application route for eligible micro and small enterprises. T
 - [The AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [More operations insights](https://pratikbajoria.com/blog)
+- [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
 - [All articles](https://pratikbajoria.com/blog)

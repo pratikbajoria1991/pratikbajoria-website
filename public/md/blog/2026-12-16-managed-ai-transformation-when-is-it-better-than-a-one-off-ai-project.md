@@ -89,4 +89,5 @@ It can help by keeping a register of which tools see which personal data and by 
 - [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework)
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days)
 - [All articles](https://pratikbajoria.com/blog)

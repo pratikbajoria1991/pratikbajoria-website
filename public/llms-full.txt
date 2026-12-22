@@ -2929,6 +2929,7 @@ AI can help index documents, cross-check the cap table against filings and flag 
 - [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint)
 - [AI for AOC-4 and MGT-7 Filings: What a CA Can Automate Before the ROC Deadline](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline)
 - [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
+- [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -3029,6 +3030,7 @@ It can be, if the tool keeps the original image, shows its extracted fields for 
 - [AI for Tally Prime: Automating Data Entry Without Losing Control of the Books](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books)
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -3135,6 +3137,7 @@ If the vendor handles personal data of your customers, patients or staff on your
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose)
 - [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -3317,6 +3320,7 @@ It can help by keeping a register of which tools see which personal data and by 
 - [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework)
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -3621,6 +3625,7 @@ Begin with approved drafts and human approval. Apply channel-specific permission
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [Find the right workflow to automate](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
+- [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -3780,6 +3785,7 @@ No. It is a formal application route for eligible micro and small enterprises. T
 - [The AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
 - [The AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [More operations insights](https://pratikbajoria.com/blog)
+- [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -4573,6 +4579,7 @@ Automate data collection and the standard tables first, then add anomaly flags a
 - [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
 - [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
+- [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
