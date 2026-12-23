@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build) - How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.
 - [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check) - A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.
 - [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read) - A founder’s guide to the monthly investor MIS pack: a one-page first view, cash and runway, plan versus actual, a few unit-economics lines, and clear asks.
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits) - Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.

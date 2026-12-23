@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build) - How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.
 - [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check) - A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.
 - [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read) - A founder’s guide to the monthly investor MIS pack: a one-page first view, cash and runway, plan versus actual, a few unit-economics lines, and clear asks.
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits) - Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.
@@ -2331,6 +2332,199 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 
 ---
 
+# Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build
+
+> How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build
+Last updated: 2026-12-23
+
+CA insights · 2026-12-23 · 7 min read
+
+How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.
+
+Key takeaways
+
+- Most CA firms should buy for GST, TDS and bank data work, configure an assistant for drafting and review notes, and build only small tools around their own method.
+- A build needs a named owner, a test set and a maintenance budget. If the firm cannot name the owner, it should not build.
+- Models get retired. OpenAI’s deprecation page lists gpt-4o for API shutdown on 14 January 2027, so any tool built on it needs a tested replacement before then.
+- Built or bought, the tool should prepare an import file or a draft. A person in the firm posts, files and signs.
+
+For most CA firms in India the answer to build versus buy is a split. Buy for GST, TDS and bank data work. Configure an assistant you already pay for when the job is drafting or review notes. Build only a small tool around a method that is your own, and only when a named person will maintain it.
+
+Partners usually meet this question in one of two ways. A vendor quotes per-seat pricing that looks high for a firm of fifteen people, or an article assistant shows a script that does in a minute what used to take an afternoon. Both make building look cheap. The licence fee and the first working version are the visible costs. The costs that decide the matter come later.
+
+I have a separate [build vs buy framework for founders and finance teams](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling). This article is for a practice, where the data belongs to clients and a partner signs the output.
+
+## The three options, defined for a CA practice
+
+What each option means in practice. This is my working classification, not an industry standard.
+
+| Option | What the firm does | Good fit | Who fixes it when it breaks |
+| --- | --- | --- | --- |
+| Buy | Licenses a product made for the task | GSTR-2B matching, TDS reconciliation, bank statement conversion, invoice capture | The vendor, under a contract you have read |
+| Configure | Adds its own instructions, templates and checklists to a business-grade assistant | First drafts of notice replies, engagement letters, working paper summaries, MIS commentary | The person who owns the instructions |
+| Build | Writes and runs its own script or application, often calling a hosted model | A review test or client format that no product covers | The firm, every time |
+
+Configuring is the option partners skip most easily, because it does not look like a project. It is often the right first step. It also shows whether a task is stable enough to be worth building at all.
+
+## Four Indian facts that change the answer
+
+### 1. The GST system is not an open API
+
+GSTN’s [page on GST Suvidha Providers](https://www.gstn.org.in/gsp-ecosystem) says the GST system is not available over the internet for security reasons and that production API endpoints can only be consumed over MPLS lines. Application providers reach taxpayer data through GSPs, and only with the taxpayer’s OTP-based consent. A September 2025 [advisory on GSP and ASP access](https://tutorial.gst.gov.in/downloads/news/taxpayer_advisory_on_transparency_of_data_access_via_gsp_api.pdf) describes giving taxpayers a list of the applications that hold their consent, with an option to revoke it.
+
+So a tool your firm writes will normally work from files someone downloads. That may be fine for a small client list. If you need automatic retrieval across many GSTINs, buy.
+
+### 2. Getting data into Tally is a file format problem
+
+[TallyHelp](https://help.tallysolutions.com/import-data-from-xml-or-json/) says TallyPrime imports Excel and XML from Release 4.0, and JSON from Release 7.0. A small build therefore does not need to write to the books directly. It can produce an import file that a person checks and loads. I explain that control in [AI for Tally Prime data entry](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books).
+
+Where the client is a company, the accounting software must also keep an edit log that cannot be disabled. ICAI’s [implementation guide on audit trail reporting](https://eirc-icai.org/uploads/background_materials/Revised%202024_Implementation%20Guide%20on%20Reporting%20of%20Audit%20Trail%20%281%29_1712114860.pdf) covers what the auditor checks. Do not let any tool, built or bought, work around that log.
+
+### 3. Building moves the data protection work to you
+
+Section 8(5) of the [Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) makes a data fiduciary responsible for reasonable security safeguards, including for processing done on its behalf by a data processor. The [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) came with an 18-month phased timeline from November 2025, which puts the main duties in May 2027. A tool you commission this winter will still be running then.
+
+With a bought tool, you check the vendor’s safeguards and put them in a contract. With a build, someone in the firm has to set up access control, logging, backups and deletion. The [DPDP rubric for client data](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric) helps decide which records can go in.
+
+### 4. SQC 1 still applies
+
+ICAI [deferred SQM 1 and SQM 2](https://www.icai.org/post/announcement-on-deferment-of-effective-date-of-sqm-1-and-sqm-2) on 31 March 2026 until a further announcement, and said SQC 1 continues to apply. If a tool supports assurance work, I would keep its purpose, owner, test results and version history with the firm’s quality control records. For a bought product, ask the vendor for its share of that record. For a build, you write all of it.
+
+## The cost most build estimates leave out
+
+Hosted models are withdrawn on the provider’s timetable. OpenAI’s [deprecations page](https://platform.openai.com/docs/deprecations) lists gpt-4o for API shutdown on 14 January 2027, with notice dated 14 October 2026. Anthropic’s [model deprecations page](https://docs.claude.com/en/docs/about-claude/model-deprecations) says it gives at least 60 days’ notice before retiring a publicly released model.
+
+For a CA firm, that notice can land in the middle of a filing deadline. Someone must switch the model, rerun the test files, compare the results and record the approval. A vendor should do this work for a bought product, so ask how it tells customers. In a build it is your work.
+
+Before approving a build, write down an annual figure for each of these lines:
+
+- Hours to build the first version, at the real cost of the people involved.
+- Hosting, model usage and any document-reading service.
+- Hours to update it when a form, portal file or section number changes.
+- Hours to retest it when the model changes.
+- Manager hours to check its output, which rarely fall to zero.
+- Handover time when the person who wrote it leaves.
+
+Compare the total with the licence fee plus the manager’s checking time on the bought tool. Use your own timesheets. I have not given a typical saving here because I do not have a reliable public figure for Indian CA firms.
+
+## A seven-question score
+
+Give each question 0, 1 or 2. Score one task at a time, not the whole practice.
+
+Build readiness score for one task. The questions and cut-offs are my judgement, not benchmark data.
+
+| Question | 0 points | 1 point | 2 points |
+| --- | --- | --- | --- |
+| Does a product already do this? | Yes, several | Partly | No, we checked at least three |
+| Is the method specific to our firm? | Standard compliance work | Some house rules | It is how we differ |
+| Are the rules written down? | In one senior’s head | Partly | A new joiner could follow them |
+| How often do the inputs change? | Every return cycle | Yearly | Rarely |
+| Do we have past files with known answers? | None | A few | Twenty or more, redacted |
+| Who owns it after launch? | Nobody named | One person, no backup | An owner and a backup, with hours set aside |
+| What happens if it is wrong? | It reaches a filing or a client | A manager would probably catch it | A routine check always catches it |
+
+- **0 to 6.** Buy, or leave the task manual.
+- **7 to 10.** Configure an assistant first and score the task again after a full cycle.
+- **11 to 14.** A small build is reasonable, starting with one client.
+
+Two answers override the total. A zero on the first question means buy, because a product already does the job. A zero on ownership means do not build.
+
+## Three tasks scored
+
+These are illustrations, not client cases.
+
+**GSTR-2B matching across forty clients.** Products exist, the method is standard and the inputs change with the portal. The first question scores zero, and that settles it even if you have good past files. Buy, and put the vendor through the [AI vendor due diligence rubric](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric) first.
+
+**First drafts of notice replies.** The house style and the review steps are yours, but the software is not. Configure a business assistant with your template and a rule that every section and case citation is checked at source. OpenAI, for example, says it [does not train on business data by default](https://openai.com/enterprise-privacy/). Confirm the terms for the exact plan you use.
+
+**A ledger review test your audit team repeats on every client.** The rules are written, past files exist and a manager reviews each exception. This can score above ten. Keep the arithmetic and the matching in ordinary code, which gives the same result each time. Use the model only to read narrations or draft the query to the client.
+
+## If you build, set these controls first
+
+1. Use a firm-owned account for the code, the hosting and the model. Do not leave them on an employee’s personal login.
+2. Keep a test set of redacted files with agreed answers, and rerun it after every change.
+3. Give the tool read access only. Its output is a draft or an import file.
+4. Log the input file, the model version, the output and the reviewer’s name.
+5. Write one page on how to do the task by hand if the tool stops working on a due date.
+6. Set a review date and a condition for switching it off.
+
+The [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india) covers these in more detail.
+
+## Monday-morning checklist
+
+1. List the five tasks your team most wants to automate.
+2. Score each one with the partner and the manager who reviews that work.
+3. Check what your current software and assistant licences already include.
+4. Ask who has already written a script or a macro, and which client files it touches.
+5. Choose one task, record how long it takes today, and run it as a [90-day pilot](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india).
+
+To see which workflow to score first, start with the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard). If you want the list worked through with your team, see the [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+
+## Frequently asked questions
+
+### Should a small CA firm build its own AI tool?
+
+Usually not as a first step. Start with a bought tool for data-heavy work and a configured business assistant for drafting. Consider a small build only when one repeated task is specific to your method, a named person will maintain it, and you have past files to test it against.
+
+### Can a CA firm’s own tool connect directly to the GST system?
+
+Not in the way it connects to an ordinary web API. GSTN says its production API endpoints can only be consumed over MPLS lines, and access runs through GST Suvidha Providers. A firm’s own tool normally works from files downloaded from the portal, or through a GSP or an application provider with the taxpayer’s OTP-based consent.
+
+### Is a custom GPT or a saved project a build?
+
+I treat it as configuring. The vendor runs the software and the firm supplies instructions, templates and reference files. It still needs an owner, a version date and a test set, because a changed instruction can change the output.
+
+### Does building in-house keep client data inside the firm?
+
+Only if every part of the tool runs on systems the firm controls. A tool that calls a hosted model still sends data to that provider. Check the provider’s terms on training, retention and location before any client file goes in.
+
+## Sources
+
+- [GSTN: GST Suvidha Provider ecosystem](https://www.gstn.org.in/gsp-ecosystem)
+- [GST portal: Taxpayer advisory on transparency of data access via GSP/ASP (29 September 2025)](https://tutorial.gst.gov.in/downloads/news/taxpayer_advisory_on_transparency_of_data_access_via_gsp_api.pdf)
+- [TallyHelp: Import data from JSON or XML into TallyPrime](https://help.tallysolutions.com/import-data-from-xml-or-json/)
+- [ICAI: Implementation Guide on Reporting of Audit Trail](https://eirc-icai.org/uploads/background_materials/Revised%202024_Implementation%20Guide%20on%20Reporting%20of%20Audit%20Trail%20%281%29_1712114860.pdf)
+- [MeitY: Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+- [PIB: Digital Personal Data Protection Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
+- [ICAI: Deferment of effective date of SQM 1 and SQM 2 (31 March 2026)](https://www.icai.org/post/announcement-on-deferment-of-effective-date-of-sqm-1-and-sqm-2)
+- [OpenAI: API deprecations](https://platform.openai.com/docs/deprecations)
+- [Anthropic: Model deprecations](https://docs.claude.com/en/docs/about-claude/model-deprecations)
+- [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/)
+
+*This article is general educational commentary, not legal, tax or professional advice. Vendor documentation, the DPDP timeline and ICAI announcements were checked on 23 December 2026 and can change. Check the current text before relying on it.*
+
+## Keep reading in this topic
+
+Part of [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
+
+- [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric)
+- [How to Run a 90-Day AI Pilot in a CA Firm in India: A 30/60/90 Playbook](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
+- [AI for Tally Prime: Automating Data Entry Without Losing Control of the Books](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books)
+- [Build vs Buy AI for Finance Teams in India: A CA’s Decision Framework](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling)
+
+Also useful: [AI Opportunity Audit for CA firms in India](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+
+About the author
+
+**[Pratik Bajoria](https://pratikbajoria.com/about)** is a Chartered Accountant in Kolkata, ex-Big 4 internal audit manager, founder of [Findost](https://findost.io/), and an AI implementation consultant helping Indian CA practices and mid-market finance teams deploy controlled, audit-ready AI workflows.
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [build vs buy framework for founders and finance teams](https://pratikbajoria.com/blog/build-vs-buy-ai-tooling)
+- [AI for Tally Prime data entry](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books)
+- [DPDP rubric for client data](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
+- [AI vendor due diligence rubric](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric)
+- [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [90-day pilot](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
+- [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
+- [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms)
+- [All articles](https://pratikbajoria.com/blog)
+
+---
+
 # What Does an AI Readiness Assessment Check?
 
 > A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.
@@ -2665,6 +2859,7 @@ Part of [AI for Chartered Accountants in India: the implementation hub](https://
 - [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm)
 - [ChatGPT, Copilot or Gemini? How a CA Firm in India Should Choose an AI Assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
 - [AI Governance for Indian Companies and CA Firms Without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
+- [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build)
 
 Also useful: [AI Opportunity Audit for CA firms in India](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
 
@@ -2682,7 +2877,7 @@ About the author
 - [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
 - [ChatGPT, Copilot or Gemini? How a CA Firm in India Should Choose an AI Assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
 - [AI Governance for Indian Companies and CA Firms Without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
-- [Pratik Bajoria](https://pratikbajoria.com/about)
+- [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -5065,276 +5260,15 @@ Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-op
 
 ---
 
-# AI for Bank Statement Categorisation for Bookkeeping Clients in India
-
-> Bank statement categorisation is the best first AI workflow for many bookkeeping practices: high volume, easy to check, low risk. How to set it up properly.
-
-Canonical: https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india
-Last updated: 2026-11-06
-
-CA insights · 2026-11-06 · 4 min read
-
-If a bookkeeping practice asks me where to start with AI, the answer is usually the bank statement. Every client has one, the volume is high, the categories repeat month after month, and every mistake is easy to see and fix before it reaches a return.
-
-It is also unglamorous, which is part of the appeal. The aim is not a clever demo. It is getting a month of transactions into the right ledgers faster, with a person checking the parts that need checking.
-
-## Why it is a good first workflow
-
-It is also close to what finance teams already do with AI. Gartner’s [2025 survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025) found error and anomaly detection among the three most common finance AI use cases.
-
-- Volume: hundreds or thousands of lines per client per month, mostly repetitive.
-- Checkability: each categorisation can be verified against the narration, the counterparty and the invoice.
-- Low downstream risk if reviewed: errors are caught at the ledger stage, long before a return is filed.
-- A learning loop: corrections made by the reviewer become rules for next month.
-
-## Getting the data in cleanly
-
-The weak point in most practices is not the categorisation; it is the input. PDFs, scanned statements and password-protected files waste more time than any classification error. Consent-based data sharing is changing that. India’s Account Aggregator ecosystem [crossed 500 million fulfilled consents in September 2026](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/), with more than 2.8 billion financial accounts enabled for sharing and over 1,100 regulated entities live, according to Sahamati, which the Reserve Bank recognised as the self-regulatory organisation for the ecosystem in June 2026.
-
-Not every client or bookkeeping tool will use that route yet, but structured, consented feeds are the direction of travel. Where they are available, they remove a whole class of errors.
-
-## A categorisation workflow that holds up
-
-- Start with the client’s own chart of accounts and last year’s categorised data as the reference.
-- Apply firm rules first, for known vendors, salary runs and tax payments, then let AI propose categories for the rest with a confidence level.
-- Route low-confidence lines, round-figure transfers, cash withdrawals and related-party payments to a reviewer.
-- Record every reviewer correction and turn recurring ones into rules.
-- Reconcile the closing balance to the statement every month, without exception.
-
-## Where the reviewer earns their fee
-
-Some lines need judgement: whether a transfer is a loan, capital or a sale; whether a payment is personal; whether a receipt is income at all. Those decisions affect tax and should never be left to a model’s guess.
-
-It also pays to look at the bank data the way the tax department does. The [Form 168 FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs) explain that banks are among the institutions whose reports feed the Annual Information Statement. Categorising transactions properly during the year makes the year-end comparison with the AIS much less painful.
-
-## Mind where the books live
-
-Under the new income-tax framework, the [Form 26 FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs) point to Rule 46: where books of account are kept electronically they must remain accessible in India, with a daily backup on servers located in India, and the tax audit report asks for the server location. If a categorisation or bookkeeping tool stores client books, know where. If it processes data outside India, check whether that affects the client’s compliance before you rely on it.
-
-If this is your first AI workflow, treat it as a pilot with a baseline and a decision date; my [90-day pilot playbook](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india) lists this as a good first candidate.
-
-## Frequently asked questions
-
-### Can AI categorise bank statements accurately?
-
-For repetitive transactions with a good reference history, it can propose categories quickly. Accuracy depends on clean inputs and a reviewer who checks low-confidence, unusual and tax-sensitive lines and feeds corrections back as rules.
-
-### What is the Account Aggregator framework?
-
-It is India’s consent-based system for sharing financial data between regulated entities. According to Sahamati, it crossed 500 million fulfilled consents in September 2026, with more than 2.8 billion accounts enabled for sharing.
-
-### Which transactions should a person always review?
-
-Low-confidence suggestions, cash withdrawals, round-figure and related-party transfers, loans and capital movements, and anything that changes taxable income.
-
-### Does it matter where bookkeeping software stores data?
-
-Yes. Under Rule 46 of the Income-tax Rules, 2026, electronic books must remain accessible in India with a daily backup on India-located servers, and Form 26 asks for the server location.
-
-## Sources
-
-- [Sahamati: Account Aggregator crosses 500 million consents (2 September 2026)](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/)
-- [Income Tax Department: Form No. 26 FAQs (tax audit under section 63, Income-tax Act, 2025)](https://www.incometaxindia.gov.in/documents/d/guest/form-26-faqs)
-- [Income Tax Department: Form No. 168 (Annual Information Statement) FAQs](https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs)
-- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [How to run a 90-day AI pilot in a CA firm](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# AI for Month-End Close in Indian Mid-Market Finance Teams
-
-> Where AI shortens the month-end close for Indian mid-market finance teams: reconciliations, accrual support and variance commentary, with the controller signing off.
-
-Canonical: https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams
-Last updated: 2026-11-05
-
-Finance & compliance · 2026-11-05 · 4 min read
-
-Ask a mid-market finance team in India where the month goes and the answer is nearly always the close. Reconciliations that wait on bank statements, accruals estimated from emails, intercompany balances that never quite agree, and a variance commentary written at midnight before the review meeting.
-
-AI will not fix a close that has no process. But for a team with a reasonable checklist, it can take days out of the cycle. Here is where I would apply it, and where I would not.
-
-## Where finance teams actually are
-
-Gartner’s [2025 AI in Finance survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025) of 183 CFOs and senior finance leaders found 59% of finance functions using AI, barely up from 58% in 2024. The most common use cases were knowledge management (49%), accounts payable process automation (37%) and error and anomaly detection (34%). Gartner also found that 91% reported low or moderate impact at first, and named data literacy and data quality as the biggest obstacles.
-
-That matches what I see. The teams that get value from AI in the close are the ones that cleaned up their data and their checklist first.
-
-## Where AI helps in the close
-
-- Bank and sub-ledger reconciliations: matching at volume, with unmatched items grouped by likely cause for a person to clear.
-- Accrual support: reading purchase orders, contracts and email approvals to propose accruals for services received but not invoiced, each with the supporting document attached.
-- Intercompany: matching balances and transactions across entities and listing differences with the likely reason.
-- Variance commentary: a first draft of the explanation for movements above a threshold, built from the ledger detail, for the controller to edit.
-- Close checklist tracking: chasing owners for overdue tasks and summarising status each morning.
-
-## Where the controller stays in charge
-
-Estimates, judgements and anything that changes the numbers. An AI-proposed accrual is a suggestion with evidence; the controller decides whether to book it and at what amount. Variance commentary is the same: the draft explains what moved, but only someone who knows the business can say why, and whether it matters.
-
-For listed companies this is not just good practice. Under [section 134(5)(e) of the Companies Act, 2013](https://prsindia.org/files/bills_acts/acts_parliament/2013/companies-act%2C-2013.pdf), the directors’ responsibility statement says the directors have laid down internal financial controls that are adequate and operating effectively, and section 143(3)(i) has the auditor report on those controls. An AI step in the close is part of that control environment and should be designed, documented and reviewed like one.
-
-## Design the controls into the workflow
-
-If internal audit will later test the close, it helps to build with that in mind; I set out how internal audit teams should approach AI-assisted testing in [AI for internal audit in Indian companies](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point).
-
-- Every AI-generated journal proposal is labelled and requires approval by a person with the right authority.
-- Reconciliation tools show the matching rule used, so a reviewer can see why two items were paired.
-- Outputs are reproducible: the same inputs produce the same result, and the version of any script used is recorded.
-- Exceptions are logged and reviewed weekly to find recurring causes upstream.
-- Employee, customer and vendor personal data is handled under clear rules; the [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) are now notified with a phased timeline.
-
-## Measure the close, not the tool
-
-Before changing anything, record how many working days the close takes, how many manual journals are posted after day one, and how many review comments come back. Those are the numbers that should move. For listed companies the year-end deadline is fixed: [SEBI’s LODR FAQs](https://www.sebi.gov.in/sebi_data/faqfiles/apr-2025/1745399101865.pdf) restate that audited annual results must be filed within 60 days of the end of the financial year. A faster monthly close makes that deadline much easier to meet.
-
-Start with one area, usually bank reconciliations or accrual support, run it alongside the existing process for two closes, and only then switch. For the wider sequence, see my [AI finance automation roadmap for CFOs](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers).
-
-## Frequently asked questions
-
-### How many finance functions use AI?
-
-Gartner’s 2025 AI in Finance survey of 183 finance leaders found 59% of finance functions using AI, compared with 58% in 2024.
-
-### What is the best first AI use case for the month-end close?
-
-Bank and sub-ledger reconciliations or accrual support are good starting points: high volume, clear evidence and easy to review. Variance commentary drafts are a useful second step.
-
-### Can AI post journal entries?
-
-It can propose them with supporting evidence. Posting should remain subject to approval by a person with the appropriate authority, as part of the company’s internal financial controls.
-
-### Does AI in the close affect internal financial controls?
-
-Yes. For listed companies, directors state under section 134(5)(e) that internal financial controls are adequate and operating effectively, and the auditor reports on them under section 143(3)(i). AI steps should be designed and documented as controls.
-
-## Sources
-
-- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
-- [Companies Act, 2013 — Gazette text (PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_parliament/2013/companies-act%2C-2013.pdf)
-- [SEBI: FAQs on the LODR Regulations (Regulation 33 financial results)](https://www.sebi.gov.in/sebi_data/faqfiles/apr-2025/1745399101865.pdf)
-- [PIB: Government notifies DPDP Rules (14 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
-- [AI for internal audit in Indian companies](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point)
-- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# AI Prompts for Bank Reconciliation: What Works and What to Check
-
-> Prompts for bank reconciliation with Claude or ChatGPT, written by a CA: file preparation, matching rules, outputs to request and the checks before you post.
-
-Canonical: https://pratikbajoria.com/blog/2026-10-30-ai-prompts-for-bank-reconciliation-what-works-and-what-to-check
-Last updated: 2026-10-30
-
-AI automation · 2026-10-30 · 4 min read
-
-Bank reconciliation is one of the first jobs people try with AI, and “AI prompt for bank reconciliation” is a growing search. Most of what you find is a single prompt in a social post: upload the statement and the ledger, ask the model to match them, done. It often works on a clean demo month. It often fails quietly on a real one.
-
-Here is how I would prompt for bank reconciliation so that the output is something an accountant can review and stand behind.
-
-## Prepare the files before you prompt
-
-Structured data makes everything easier. Consent-based Account Aggregator feeds are one route; [Sahamati](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/) reports the network has crossed 500 million consents. Where a client’s bank supports it, a structured feed beats a downloaded PDF.
-
-- Bank statement as CSV or Excel, not PDF where you can avoid it; one row per transaction with date, narration, reference, debit, credit and balance.
-- Bank ledger export from the accounting system for the same period, plus the closing balance per books.
-- The previous month’s unreconciled items, so carried-forward cheques and deposits are not treated as new.
-- Remove columns the matching does not need, especially personal details in narrations where possible.
-
-## A prompt structure that holds up
-
-I write reconciliation prompts in five parts. Describe each file and its columns. State the matching rules in order: exact amount and reference first, then exact amount within three days, then exact amount only, each as a separate pass. List the outputs you want. Add the rules the model must not break. Finally, ask it to show its counts so you can check nothing was dropped.
-
-The rules matter most. I always include: do not create entries to force the balance to agree; do not match one bank line to more than one ledger line unless I ask; list every line you could not classify; and keep the original row numbers so I can trace each match.
-
-## Outputs to ask for
-
-- Matched items, with the pass on which each was matched.
-- In bank, not in books: charges, interest, direct credits, returned cheques.
-- In books, not in bank: unpresented cheques and deposits in transit, with their age.
-- Possible duplicates on either side.
-- A reconciliation statement from the bank balance to the book balance, with totals that tie.
-
-## Checks before you post anything
-
-- Tie the opening and closing balances in the model’s statement to the actual bank statement and ledger.
-- Check the row counts: matched plus unmatched should equal the total on each side.
-- Review every match from the looser passes; amount-only matches are where errors hide.
-- Investigate old unpresented items rather than carrying them forward again.
-- Post adjusting entries yourself, after review; do not let the tool post directly.
-
-## Where the time really goes
-
-In my experience the matching is rarely the slow part. Chasing unexplained receipts, missing narrations and duplicate entries is. AI helps most when it hands you a short, well-organised exceptions list on day one of the close. Anomaly detection is one of the most common finance AI uses in [Gartner’s 2025 survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025), which fits what I see in practice.
-
-For the broader close, my [AI finance automation roadmap](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers) sets out what to automate in what order.
-
-## Data and access
-
-Bank statements reveal salaries, customers, suppliers and personal payments. The [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) were notified in November 2025 with a phased timeline. Use a business AI account with training on your data turned off, keep files in company storage, and record which tool processed which statement.
-
-## Frequently asked questions
-
-### Can ChatGPT or Claude do a bank reconciliation?
-
-They can match transactions and produce an exceptions list and reconciliation statement from clean CSV files. An accountant should check balances, row counts and loose matches, and post any entries after review.
-
-### What should a bank reconciliation prompt include?
-
-A description of each file, matching rules in order of strictness, the outputs you want, rules such as not creating entries to force agreement, and a request for row counts so nothing is silently dropped.
-
-### Should AI post reconciliation entries automatically?
-
-Not without review. Let the tool propose adjusting entries and post them yourself after checking, so every change to the books has an accountable approver.
-
-### Is it safe to upload bank statements to AI tools?
-
-Only to an approved business account with training on your data turned off and retention settings checked. Remove unnecessary personal details and record which tool processed which file.
-
-## Sources
-
-- [Sahamati: Account Aggregator crosses 500 million consents (2 September 2026)](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/)
-- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
-- [PIB: Government notifies DPDP Rules (14 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
-- [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 56 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 59 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
+- [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md)
 - [AI for Marketplace Seller Reconciliation in India: GST TCS and 194-O TDS](https://pratikbajoria.com/blog/2026-11-04-ai-for-marketplace-seller-reconciliation-in-india-gst-tcs-and-194-o-tds.md)
 - [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm.md)
+- [AI Prompts for Bank Reconciliation: What Works and What to Check](https://pratikbajoria.com/blog/2026-10-30-ai-prompts-for-bank-reconciliation-what-works-and-what-to-check.md)
 - [AI for CA Students: Using ChatGPT and CA GPT Without Weakening Your Prep](https://pratikbajoria.com/blog/2026-10-29-ai-for-ca-students-using-chatgpt-and-ca-gpt-without-weakening-your-prep.md)
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose.md)
 - [AI for AOC-4 and MGT-7 Filings: What a CA Can Automate Before the ROC Deadline](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline.md)

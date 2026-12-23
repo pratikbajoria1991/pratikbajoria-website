@@ -3,7 +3,7 @@
 > AI for chartered accountants in India: a practical map for CA firms on which workflows to start with, client-data controls, human review and pilots.
 
 Canonical: https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india
-Last updated: 2026-12-14
+Last updated: 2026-12-23
 
 CA insights · 2026-09-25 · Updated 11 November 2026 · 8 min read
 
@@ -153,6 +153,8 @@ January to March is also budget season for March year-end clients, and many fina
 
 Once the rules are agreed, partners usually ask which assistant to license. My view is that the deciding factors are where client files already live, how clean folder permissions are, and what the vendor’s business terms say about training, retention and logs, not which demo looked best. I have set out a partner-ready rubric in [ChatGPT, Copilot or Gemini? How a CA firm in India should choose an AI assistant](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant), alongside the [AI controls checklist for CA firms](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india) that applies whichever tool you pick.
 
+The next question is whether to buy a product, configure that assistant or write your own tool. I score one task at a time in [build vs buy AI for CA firms in India](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build). Ownership after launch matters more than the first version.
+
 ## Client personal data under the DPDP Act
 
 Before any assistant touches salary registers, KYC or individual tax files, decide whether the firm is acting as Data Fiduciary or Data Processor on that engagement, read the vendor’s data terms, and put masking, firm-managed accounts, logs and breach escalation in place. Most operational obligations in the DPDP Rules, 2025 commence in May 2027. I have set out an eight-axis scoring rubric and a Monday checklist in [DPDP Act and AI in CA Firms in India: A Client-Data Decision Rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric).
@@ -202,6 +204,7 @@ Use this as the index. The first list covers running a CA practice with AI; the 
 
 ### Tax, audit and GST workflows
 
+- [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build)
 - [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric)
 - [AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)
 - [Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls)

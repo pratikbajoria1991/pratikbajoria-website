@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-23",
-  "count": 100,
+  "count": 101,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6981
+      "tokens": 7066
     },
     {
       "path": "/startup-operations",
@@ -312,7 +312,7 @@
       "summary": "A 30/60/90-day AI pilot playbook for CA firms in India: the first workflow, a baseline, client-data rules, review gates and a go/no-go decision.",
       "section": "posts",
       "lastModified": "2026-10-17",
-      "tokens": 4114
+      "tokens": 4160
     },
     {
       "path": "/blog/2026-10-07-is-ca-worth-it-in-2026-with-ai",
@@ -462,7 +462,17 @@
       "summary": "How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.",
       "section": "posts",
       "lastModified": "2026-12-21",
-      "tokens": 3581
+      "tokens": 3661
+    },
+    {
+      "path": "/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build",
+      "url": "https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build.md",
+      "title": "Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build",
+      "summary": "How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.",
+      "section": "posts",
+      "lastModified": "2026-12-23",
+      "tokens": 4257
     },
     {
       "path": "/blog/ai-controls-checklist-ca-firms-india",
@@ -481,8 +491,8 @@
       "title": "AI for Chartered Accountants in India: A Practical Implementation Hub",
       "summary": "Hub on AI for chartered accountants in India: which workflows to start with, client-data controls, human review, and how an AI consultant for CA firms works.",
       "section": "posts",
-      "lastModified": "2026-12-14",
-      "tokens": 9349
+      "lastModified": "2026-12-23",
+      "tokens": 9481
     },
     {
       "path": "/blog/ai-for-chartered-accountants-practical-use-cases-and-controls",
@@ -562,7 +572,7 @@
       "summary": "Should an Indian finance team or CA firm build or buy AI tools? A chartered accountant’s framework covering data sensitivity, DPDP, audit trail, cost and switching risk.",
       "section": "posts",
       "lastModified": "2026-10-26",
-      "tokens": 3982
+      "tokens": 4075
     },
     {
       "path": "/blog/chartered-accountant-ai-toolkit-entrepreneurs",
