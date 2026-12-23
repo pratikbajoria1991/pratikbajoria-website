@@ -8,7 +8,7 @@ url: https://pratikbajoria.com/
 owner: Pratik Bajoria
 contact: hello@pratikbajoria.com
 language: en-IN
-updated: 2026-12-22
+updated: 2026-12-23
 
 [author]
 name: CA Pratik Bajoria

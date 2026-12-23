@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-22",
-  "count": 99,
+  "generated": "2026-12-23",
+  "count": 100,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 6910
+      "tokens": 6981
     },
     {
       "path": "/startup-operations",
@@ -633,6 +633,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-23-what-does-an-ai-readiness-assessment-check",
+      "url": "https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check.md",
+      "title": "What Does an AI Readiness Assessment Check?",
+      "summary": "A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.",
+      "section": "posts",
+      "lastModified": "2026-12-23",
+      "tokens": 2399
     },
     {
       "path": "/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read",

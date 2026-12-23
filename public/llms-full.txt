@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-22
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-23
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check) - A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.
 - [How Should a Founder Build a Monthly MIS Pack Investors Actually Read?](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read) - A founder’s guide to the monthly investor MIS pack: a one-page first view, cash and runway, plan versus actual, a few unit-economics lines, and clear asks.
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits) - Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.
 - [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric) - How Indian CA firm partners can evaluate AI accounting, tax and audit vendors before client data leaves the office: a decision rubric, red flags and a Monday-morning checklist.
@@ -2327,6 +2328,126 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# What Does an AI Readiness Assessment Check?
+
+> A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check
+Last updated: 2026-12-23
+
+AI strategy · 2026-12-23 · 6 min read
+
+An AI readiness assessment checks whether your company can run AI safely and usefully before you spend on tools. A good one looks at six things: the business goals AI should serve, the processes it would touch, the state of your data, your systems, your people and ownership, and your controls for risk and personal data. It should end with a ranked list of workflows to start with, the gaps to fix first, and a clear go or wait decision for each.
+
+Many companies start with a tool and look for a problem later. A readiness assessment reverses that order. It is not a test you pass or fail. It is a structured look at where AI would help, what would stop it working, and what to fix first.
+
+This guide is about the company as a whole. If you want to check one workflow, the [Monday Morning Test](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow) and the [five workflows to assess first](https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first) are the better starting points.
+
+## 1. Business goals: what AI is meant to change
+
+The first check is whether leadership can name the outcome it wants. “Use AI” is not a goal. “Cut the time to send a quote” or “close the books faster” is. The assessment should write down two or three outcomes, who owns each one, and how you measure them today.
+
+If no one can say how the number is measured now, that is the first gap. You cannot show AI helped without a baseline. The [90-day ROI guide](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days) explains how to set one.
+
+## 2. Processes: are they stable enough to automate?
+
+AI works best on work that follows a pattern. The assessment maps the main workflows in sales, support, operations and finance, and asks four questions of each:
+
+- Is the process written down, or does it live in one person’s head?
+- Do the inputs arrive in a predictable format?
+- How many exceptions does it have, and who handles them?
+- What happens today when it goes wrong?
+
+A messy process does not rule out AI, but it usually means fixing the process comes first. Automating a broken process only makes the mistakes faster.
+
+## 3. Data: can AI find and trust what it needs?
+
+This is where most gaps show up. The assessment checks where the data for each workflow lives, whether it is complete, whether the same customer or item has one record or five, and who is allowed to see it.
+
+NIST’s AI Risk Management Framework puts this kind of mapping at the start of its process: its Map function is about understanding the context, the intended use and the data before an AI system is built or bought ([NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)). In plain terms, know what you are feeding the system before you trust what comes out.
+
+## 4. Systems: will AI connect to what you already use?
+
+Most mid-market companies run on a mix of an accounting system, a CRM or spreadsheet, email and WhatsApp. The assessment lists these, checks which can share data through an export or a connection, and notes which ones would need manual copying. That list decides what is realistic in a first pilot and what needs groundwork first.
+
+## 5. People and ownership: who will run it after launch?
+
+AI tools need an owner on your side. The assessment checks whether someone has time each week to review outputs and handle exceptions, whether the team that will use the tool has been asked about it, and what training they would need. It also asks who decides when a workflow should be paused.
+
+A missing owner is one of the clearest signs to wait. Without one, a pilot can work in the demo and then fade within weeks. Our guide on [AI governance without a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer) covers how smaller teams can assign this.
+
+## 6. Risk, personal data and controls
+
+The last check is about what could go wrong and who would be affected. The assessment notes which workflows touch customer, employee or patient data, which decisions affect money or people, and where a human must review the output before it goes out.
+
+Two Indian references are useful here. The Digital Personal Data Protection Rules, 2025 were notified on 14 November 2025 with a phased compliance period, and they expect reasonable security safeguards and breach intimation ([PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). MeitY’s India AI Governance Guidelines, unveiled on 5 November 2025, call for human-centric, transparent and accountable use of AI ([PIB: India AI Governance Guidelines](https://pib.gov.in/PressReleasePage.aspx?PRID=2186639)). This is general information, not legal advice. Confirm your own obligations with qualified counsel.
+
+## What you should get at the end
+
+A readiness assessment is only useful if it ends in decisions. Ask for these in writing before you start:
+
+- \*\*A ranked list of workflows\*\*, scored on value, effort and risk.
+- \*\*A go, fix-first or wait call\*\* for each, with the reason.
+- \*\*The top gaps\*\*, such as missing data, no owner or no baseline, with who fixes each.
+- \*\*A first pilot recommendation\*\* with a clear measure of success.
+- \*\*A simple register\*\* of the AI tools already in use, including the free ones staff use on their own.
+
+If the report is mostly charts about AI trends, with no named workflows and no owners, it has not done the job.
+
+## Red flags in an AI readiness assessment
+
+- It ends by recommending the assessor’s own product, with no comparison.
+- It gives you a single readiness score with no breakdown.
+- It never asks to see real data, only to hear about it.
+- It skips personal data and controls.
+- It promises savings figures before any baseline has been measured.
+
+## Do you need one at all?
+
+Not always. If you have one narrow workflow, a named owner and no personal data involved, you can often go straight to a small pilot. A fuller assessment earns its time when AI would touch several teams, when nobody internally owns it, or when customer or employee data is involved.
+
+You can do a first pass yourself with the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard). If you want an outside view, the [AI Opportunity Audit](https://pratikbajoria.com/audit) covers the six areas above and ends with a ranked list. Before you sign any proposal that follows, use the [AI automation proposal checklist](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it).
+
+## Frequently asked questions
+
+### What is an AI readiness assessment?
+
+It is a structured review of whether a company can use AI safely and usefully. It checks goals, processes, data, systems, people and controls, and ends with a ranked list of workflows and the gaps to fix first.
+
+### How is an AI readiness assessment different from an AI audit?
+
+The terms are often used loosely. A readiness assessment usually looks forward, at whether you are ready to start. An audit of an existing AI system looks back, at whether a system already in use works and is controlled. Ask any provider which one they mean.
+
+### What is the most common gap an assessment finds?
+
+Data and ownership gaps come up most often: records spread across several systems, and no one with time to own the AI workflow after launch. Both are fixable, but they should be fixed before a pilot.
+
+### Does an AI readiness assessment make us DPDP compliant?
+
+No. It can show which workflows touch personal data and where controls are missing, which helps your compliance work. It does not replace legal advice on the DPDP Act and Rules.
+
+### Can a small business skip the assessment?
+
+Often, yes. With one simple workflow, a named owner and no personal data, a small pilot with a clear baseline may be enough.
+
+## Sources
+
+- [NIST AI Risk Management Framework: the AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
+- [PIB Backgrounder: Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+- [PIB: MeitY unveils India AI Governance Guidelines (5 November 2025)](https://pib.gov.in/PressReleasePage.aspx?PRID=2186639)
+
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [The Monday Morning Test for any AI workflow](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow)
+- [AI automation for small businesses: five workflows to assess first](https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first)
+- [What should an AI automation proposal include before you sign it?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5117,135 +5238,93 @@ Yes. For listed companies, directors state under section 134(5)(e) that internal
 
 ---
 
-# AI for Marketplace Seller Reconciliation in India: GST TCS and 194-O TDS
+# AI Prompts for Bank Reconciliation: What Works and What to Check
 
-> How a CA can use AI to reconcile marketplace GST TCS and 194-O/section 393 TDS for Indian sellers before the 30 November cut-off, and what stays human.
+> Prompts for bank reconciliation with Claude or ChatGPT, written by a CA: file preparation, matching rules, outputs to request and the checks before you post.
 
-Canonical: https://pratikbajoria.com/blog/2026-11-04-ai-for-marketplace-seller-reconciliation-in-india-gst-tcs-and-194-o-tds
-Last updated: 2026-11-04
+Canonical: https://pratikbajoria.com/blog/2026-10-30-ai-prompts-for-bank-reconciliation-what-works-and-what-to-check
+Last updated: 2026-10-30
 
-CA insights · 2026-11-04 · 7 min read
+AI automation · 2026-10-30 · 4 min read
 
-How a CA can use AI to reconcile marketplace GST TCS and 194-O/section 393 TDS for Indian sellers before the 30 November cut-off, and what stays human.
+Bank reconciliation is one of the first jobs people try with AI, and “AI prompt for bank reconciliation” is a growing search. Most of what you find is a single prompt in a social post: upload the statement and the ledger, ask the model to match them, done. It often works on a clean demo month. It often fails quietly on a real one.
 
-Key takeaways
+Here is how I would prompt for bank reconciliation so that the output is something an accountant can review and stand behind.
 
-- GST TCS (section 52) is 0.5 per cent of net taxable supplies from 10 July 2024; income-tax TDS on e-commerce is 0.1 per cent of gross sales.
-- From 1 April 2026, section 194-O moves to section 393(1) Table serial 8(v) of the Income-tax Act, 2025, at the same 0.1 per cent.
-- Sellers must accept or reject every TCS row on the GST portal before the credit reaches the electronic cash ledger.
-- Operators cannot correct 2025-26 GSTR-8 errors after 30 November 2026 (or the annual statement, if earlier), so raise rejections now.
-- Let AI map settlement reports and build the tie-outs; keep accept/reject decisions and tax positions with a named reviewer.
+## Prepare the files before you prompt
 
-Every November a seller client rings with the same problem. The marketplace dashboard says one thing, the books say another, and in between sit months of GST TCS credit nobody accepted on the portal and income-tax TDS that does not match Form 26AS. Can AI sort it out? It can do most of the matching, and none of the deciding.
+Structured data makes everything easier. Consent-based Account Aggregator feeds are one route; [Sahamati](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/) reports the network has crossed 500 million consents. Where a client’s bank supports it, a structured feed beats a downloaded PDF.
 
-This post is for CAs and finance leads who look after Indian sellers on platforms that collect payment on the seller’s behalf. It covers the two withholding trails on every marketplace sale, where AI earns its keep, and the controls I would insist on. It is deliberately narrower than my earlier piece on [ecommerce reconciliation in general](https://pratikbajoria.com/blog/2026-09-20-ecommerce-reconciliation-where-automation-helps-and-where-it-lies): this one is about tax credits.
+- Bank statement as CSV or Excel, not PDF where you can avoid it; one row per transaction with date, narration, reference, debit, credit and balance.
+- Bank ledger export from the accounting system for the same period, plus the closing balance per books.
+- The previous month’s unreconciled items, so carried-forward cheques and deposits are not treated as new.
+- Remove columns the matching does not need, especially personal details in narrations where possible.
 
-## Two trails, two bases, two portals
+## A prompt structure that holds up
 
-Most of the confusion comes from treating GST TCS and income-tax TDS as one thing. They are separate laws, calculated on different bases, reported in different returns and claimed against different liabilities.
+I write reconciliation prompts in five parts. Describe each file and its columns. State the matching rules in order: exact amount and reference first, then exact amount within three days, then exact amount only, each as a separate pass. List the outputs you want. Add the rules the model must not break. Finally, ask it to show its counts so you can check nothing was dropped.
 
-**GST TCS under section 52 of the CGST Act.** The operator collects tax on the *net* value of taxable supplies made through it, meaning sales less returns for the month. Since 10 July 2024 the rate has been 0.5 per cent (0.25 per cent CGST plus 0.25 per cent SGST, or 0.5 per cent IGST), down from 1 per cent, under [Notification No. 15/2024–Central Tax](https://www.gstcouncil.gov.in/sites/default/files/2024-09/central-tax-15-2024-11072024.pdf). The operator pays it over and files its statement in Form GSTR-8 within ten days after the end of the month, as [section 52(3) and 52(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section52_v1.00.html) require.
+The rules matter most. I always include: do not create entries to force the balance to agree; do not match one bank line to more than one ledger line unless I ask; list every line you could not classify; and keep the original row numbers so I can trace each match.
 
-The seller then has to act. On the GST portal, the [“TDS and TCS Credit Received” statement](https://tutorial.gst.gov.in/userguide/inputtaxcredit/manual_tds_and_tcs_credit_received.htm) shows each record the operator reported. Every row must be accepted or rejected before the statement can be filed, and accepted credit reaches the electronic cash ledger only after filing. Rejected rows flow back to the operator’s next GSTR-8 for amendment.
+## Outputs to ask for
 
-**Income-tax TDS on e-commerce payouts.** For the year to 31 March 2026 this is section 194-O of the 1961 Act, at 0.1 per cent of the *gross* amount of sales from 1 October 2024, after the [Finance (No. 2) Act, 2024](https://research.lawsathi.in/acts/finance-act-2024-no-2-2024/section-61/) cut it from 1 per cent. From 1 April 2026 the same deduction sits in [section 393(1), Table serial number 8(v) of the Income-tax Act, 2025](https://www.incometaxindia.gov.in/w/section-393-6), still at 0.1 per cent of the gross amount. Individual and HUF sellers whose gross platform sales stay within five lakh rupees in the tax year, and who have given the operator their PAN or Aadhaar, are outside it under serial number 11 of the no-deduction table in section 393(4). This credit shows up in Form 26AS and the AIS and is set against income tax, not GST; my [TDS reconciliation guide](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168) covers that side in more depth.
+- Matched items, with the pass on which each was matched.
+- In bank, not in books: charges, interest, direct credits, returned cheques.
+- In books, not in bank: unpresented cheques and deposits in transit, with their age.
+- Possible duplicates on either side.
+- A reconciliation statement from the bank balance to the book balance, with totals that tie.
 
-So one sale produces a GST figure on net value and an income-tax figure on gross value. If your working paper does not separate them, the reconciliation will never close.
+## Checks before you post anything
 
-## Why this matters in November
+- Tie the opening and closing balances in the model’s statement to the actual bank statement and ledger.
+- Check the row counts: matched plus unmatched should equal the total on each side.
+- Review every match from the looser passes; amount-only matches are where errors hide.
+- Investigate old unpresented items rather than carrying them forward again.
+- Post adjusting entries yourself, after review; do not let the tool post directly.
 
-Two things make this a November job rather than a March one. First, the window for correcting the operator’s side is closing. Under the proviso to section 52(6), an operator cannot rectify an omission or incorrect particulars in GSTR-8 after 30 November following the end of the financial year, or after it files the annual statement, whichever is earlier. For 2025-26 that means rejections the operator has to act on need to be raised now, not after the year-end audit. Second, the Act provides for the operator’s reported supplies to be matched against the seller’s own returns, with unresolved excess amounts added to the seller’s output liability with interest under sections 52(8) to 52(11), as the [GST Council’s e-commerce FAQ](https://gstcouncil.gov.in/sites/default/files/2024-02/faq-e-commerc.pdf) explains. Either way, a gap between what the platform says you sold and what you declared tends to surface later in a notice.
+## Where the time really goes
 
-## Where AI genuinely helps
+In my experience the matching is rarely the slow part. Chasing unexplained receipts, missing narrations and duplicate entries is. AI helps most when it hands you a short, well-organised exceptions list on day one of the close. Anomaly detection is one of the most common finance AI uses in [Gartner’s 2025 survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025), which fits what I see in practice.
 
-The work is mostly structure, which AI handles well once a person designs the template.
+For the broader close, my [AI finance automation roadmap](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers) sets out what to automate in what order.
 
-- **Normalising settlement reports.** Each platform labels orders, returns, commission, shipping, ads and penalties differently,. A model can map new fee lines to your chart of accounts and flag the ones it has not seen before.
-- **Building the three-way tie-out.** For each GSTIN and month: platform sales and returns, the TCS rows in the portal statement, and the GSTR-1 figures. For each PAN and quarter: platform gross sales, the 194-O or section 393 credits in Form 26AS, and the TDS receivable in the books.
-- **Explaining differences in plain language.** Timing (a sale in March, a return in April), base (net against gross), rate (a period straddling 10 July 2024 or 1 October 2024), wrong GSTIN on the seller account, or a genuine omission.
-- **Drafting the operator query** once a person has decided a row is wrong, with order IDs and amounts attached.
+## Data and access
 
-## Where judgement stays human
-
-Three decisions should never be left to a model. Accepting or rejecting a TCS row on the portal is a filing action with consequences for the cash ledger and the operator’s next return; a person who has seen the evidence clicks the button. Deciding whether a difference is timing or under-declared turnover is a tax position. And the TDS credit claimed in the income-tax return has to agree with Form 26AS and the books, with any mismatch explained by someone who signs the computation.
-
-One data point: settlement reports carry customer names, addresses and phone numbers. Strip those columns before any upload and use a business AI plan whose retention terms a partner has read, as set out in my [DPDP rubric for CA firms](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric).
-
-Evaluation framework only. Adapt it to your practice; this is not legal advice or benchmark data.
-
-| Task | AI role | Minimum review gate | Stop if |
-| --- | --- | --- | --- |
-| Mapping settlement fee lines | Automate, flag new codes | Senior approves each new mapping once | Unknown codes are mapped without a flag |
-| GST TCS tie-out by GSTIN and month | Automate the comparison | Every difference above your threshold has a reason | Net and gross figures are mixed in one column |
-| 194-O / section 393 TDS against Form 26AS | Assist | Manager ties the total to the books and the return | The tool works from a 26AS download older than the latest quarter |
-| Accept or reject TCS rows on the portal | Human only | Evidence for each rejection on file | Anyone suggests “select all” without a tie-out |
-| Timing versus under-declaration | Human only | Partner or tax lead decides and documents | The model’s explanation is copied into the file as the conclusion |
-
-## A workflow I would actually run
-
-Start with one client and one platform. Pull twelve months of settlement reports, the portal TCS statement and the latest Form 26AS. A person writes the mapping rules on one page; the tool applies them and produces a GST table and an income-tax table with a reason column. Review the reasons, not the rows that agree. When two cycles close cleanly, add the next platform. If you are still deciding how to structure the pilot itself, the [90-day pilot guide for CA firms](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india) sets out the stages.
-
-The deliverable is a short quarterly evidence pack: both tie-outs, rejected TCS rows with reasons, operator tickets and who reviewed what. That is what you want in hand when an officer asks why the numbers differ.
-
-## Monday-morning checklist
-
-- List every seller client by GSTIN and PAN, with the platforms each one sells on.
-- Open the “TDS and TCS Credit Received” statement for each GSTIN and note any months with unactioned rows.
-- For 2025-26, list the TCS rows you expect to reject and raise them with the operator before 30 November.
-- Separate GST TCS (net, section 52) from income-tax TDS (gross, section 194-O or section 393) in the working paper.
-- Strip customer personal data from settlement exports before any AI tool sees them.
-- Keep a log of what the tool matched, what a person changed and who signed off.
-
-To see where this fits among the other workflows in a practice, start from the [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india), or take the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard) to see which reconciliation work is worth automating first. For a scoped view across a whole client book, see the [AI Opportunity Audit](https://pratikbajoria.com/audit).
+Bank statements reveal salaries, customers, suppliers and personal payments. The [DPDP Rules, 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014) were notified in November 2025 with a phased timeline. Use a business AI account with training on your data turned off, keep files in company storage, and record which tool processed which statement.
 
 ## Frequently asked questions
 
-### What is the GST TCS rate for marketplace sellers in India?
+### Can ChatGPT or Claude do a bank reconciliation?
 
-Since 10 July 2024 an e-commerce operator collects 0.5 per cent of the net value of taxable supplies: 0.25 per cent CGST plus 0.25 per cent SGST for intra-State supplies, or 0.5 per cent IGST for inter-State supplies, under Notification No. 15/2024–Central Tax. It was 1 per cent before that date.
+They can match transactions and produce an exceptions list and reconciliation statement from clean CSV files. An accountant should check balances, row counts and loose matches, and post any entries after review.
 
-### Where did section 194-O go under the Income-tax Act, 2025?
+### What should a bank reconciliation prompt include?
 
-From 1 April 2026, TDS by an e-commerce operator on a participant’s sales sits in section 393(1), Table serial number 8(v), at 0.1 per cent of the gross amount. Individual and HUF sellers with gross platform sales up to five lakh rupees in the tax year who have furnished PAN or Aadhaar are excluded under section 393(4). Income up to 31 March 2026 stays under section 194-O of the 1961 Act.
+A description of each file, matching rules in order of strictness, the outputs you want, rules such as not creating entries to force agreement, and a request for row counts so nothing is silently dropped.
 
-### Can AI accept TCS credit on the GST portal for a seller?
+### Should AI post reconciliation entries automatically?
 
-It should not. AI can prepare the tie-out between settlement reports and the TCS rows and suggest which rows look wrong, but accepting or rejecting a row is a filing action. A person who has reviewed the evidence should take it, because rejected rows go back to the operator and accepted credit moves to the electronic cash ledger once the statement is filed.
+Not without review. Let the tool propose adjusting entries and post them yourself after checking, so every change to the books has an accountable approver.
 
-## Keep reading in this topic
+### Is it safe to upload bank statements to AI tools?
 
-Part of [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
-
-- [How Indian CA firms can use AI for GST reconciliation without risking client data](https://pratikbajoria.com/blog/2026-09-28-how-indian-ca-firms-can-use-ai-for-gst-reconciliation-without-risking-client-data)
-- [Ecommerce reconciliation: where automation helps and where it lies](https://pratikbajoria.com/blog/2026-09-20-ecommerce-reconciliation-where-automation-helps-and-where-it-lies)
-- [AI Controls Checklist for CA Firms in India: Practical Review Gates](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-
-Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+Only to an approved business account with training on your data turned off and retention settings checked. Remove unnecessary personal details and record which tool processed which file.
 
 ## Sources
 
-- [CBIC — Section 52, CGST Act, 2017: Collection of tax at source](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section52_v1.00.html)
-- [Notification No. 15/2024–Central Tax (TCS rate reduced to 0.5% from 10 July 2024)](https://www.gstcouncil.gov.in/sites/default/files/2024-09/central-tax-15-2024-11072024.pdf)
-- [GST Council — FAQs on e-commerce](https://gstcouncil.gov.in/sites/default/files/2024-02/faq-e-commerc.pdf)
-- [CBIC — FAQs on TCS under GST](https://cbic-gst.gov.in/pdf/FAQs-TCS-30-11-2018.pdf)
-- [GST portal user manual — TDS and TCS Credit Received](https://tutorial.gst.gov.in/userguide/inputtaxcredit/manual_tds_and_tcs_credit_received.htm)
-- [Finance Act, 2022 — Section 112: Amendment of section 52 (30 November cut-off)](https://research.lawsathi.in/acts/finance-act-2022/section-112/)
-- [Finance (No. 2) Act, 2024 — Section 61: Amendment of section 194-O](https://research.lawsathi.in/acts/finance-act-2024-no-2-2024/section-61/)
-- [Income Tax Department — Section 393, Income-tax Act, 2025](https://www.incometaxindia.gov.in/w/section-393-6)
+- [Sahamati: Account Aggregator crosses 500 million consents (2 September 2026)](https://sahamati.org.in/media-article/account-aggregator-crosses-500-million-consents-as-india-marks-5th-aa-foundation-day/)
+- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
+- [PIB: Government notifies DPDP Rules (14 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190014)
 
-*Disclaimer: this article is general educational commentary from implementation work. It is not tax or legal advice. Rates, section numbers, portal screens and due dates change by notification; verify the primary text and take professional advice before filing or accepting credits.*
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
 *Educational content; not financial, investment, or legal advice.*
 
 ## Related
-- [ecommerce reconciliation in general](https://pratikbajoria.com/blog/2026-09-20-ecommerce-reconciliation-where-automation-helps-and-where-it-lies)
-- [TDS reconciliation guide](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168)
-- [DPDP rubric for CA firms](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
-- [90-day pilot guide for CA firms](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
-- [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
-- [AI Opportunity Audit](https://pratikbajoria.com/audit)
-- [How Indian CA firms can use AI for GST reconciliation without risking client data](https://pratikbajoria.com/blog/2026-09-28-how-indian-ca-firms-can-use-ai-for-gst-reconciliation-without-risking-client-data)
+- [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
+- [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
+- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -5254,8 +5333,8 @@ Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-op
 
 This file is capped at about 450k characters. 56 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [AI for Marketplace Seller Reconciliation in India: GST TCS and 194-O TDS](https://pratikbajoria.com/blog/2026-11-04-ai-for-marketplace-seller-reconciliation-in-india-gst-tcs-and-194-o-tds.md)
 - [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm.md)
-- [AI Prompts for Bank Reconciliation: What Works and What to Check](https://pratikbajoria.com/blog/2026-10-30-ai-prompts-for-bank-reconciliation-what-works-and-what-to-check.md)
 - [AI for CA Students: Using ChatGPT and CA GPT Without Weakening Your Prep](https://pratikbajoria.com/blog/2026-10-29-ai-for-ca-students-using-chatgpt-and-ca-gpt-without-weakening-your-prep.md)
 - [AI Automation Agency vs Consultant in India: How to Choose](https://pratikbajoria.com/blog/2026-10-28-ai-automation-agency-vs-consultant-in-india-how-to-choose.md)
 - [AI for AOC-4 and MGT-7 Filings: What a CA Can Automate Before the ROC Deadline](https://pratikbajoria.com/blog/2026-10-28-ai-for-aoc-4-and-mgt-7-filings-what-a-ca-can-automate-before-the-roc-deadline.md)
