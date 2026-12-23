@@ -242,7 +242,12 @@ function addPrivacyControls(form, label) {
     const consent = document.createElement('label');
     consent.className = 'consent-row';
     consent.innerHTML = `<input type="checkbox" name="consent" required /> <span>${label} I agree to the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>.</span>`;
-    form.appendChild(consent);
+    // Keep the box above the submit button, so it is seen before the button is pressed.
+    const submit = form.querySelector('button[type="submit"]');
+    const row = submit && submit.closest('.input-row');
+    if (row) row.after(consent);
+    else if (submit) submit.before(consent);
+    else form.appendChild(consent);
   }
 }
 
