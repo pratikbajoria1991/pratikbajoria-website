@@ -14,8 +14,12 @@
       "short": "CA + AI in India",
       "hub": "/blog/ai-for-chartered-accountants-in-india",
       "summary": "How CA firms and practising CAs in India can use AI in audit, GST, income tax, TDS, ROC/MCA filings and practice management, with the review steps and ICAI, NFRA and DPDP rules that stay human.",
-      "rules": ["(^|-)ca(-|$)|chartered-accountant|ca-firm|caro|audit|gst|gstr|tds|itr|tax|aoc-4|mgt-7|roc|mca|cma-data|articleship|dpdp|notice|due-diligence|icai|nfra|ind-as|form-26|engagement-letter"],
-      "categories": ["CA insights"]
+      "rules": [
+        "(^|-)ca(-|$)|chartered-accountant|ca-firm|caro|audit|gst|gstr|tds|itr|tax|aoc-4|mgt-7|roc|mca|cma-data|articleship|dpdp|notice|due-diligence|icai|nfra|ind-as|form-26|engagement-letter"
+      ],
+      "categories": [
+        "CA insights"
+      ]
     },
     {
       "id": "ai-automation-india",
@@ -23,8 +27,16 @@
       "short": "AI automation in India",
       "hub": "/ai-automation-in-india",
       "summary": "Practical AI and workflow automation for Indian MSMEs and growing companies: Tally, WhatsApp, documents, agents, CRM and email, and how to choose who builds it.",
-      "rules": ["automation|automate|msme|tally|whatsapp|agent|workflow|lead-generation|ecommerce|small-business|bank-statement|reconciliation"],
-      "categories": ["AI automation", "Workflow automation", "Business systems", "Business growth", "AI implementation"]
+      "rules": [
+        "automation|automate|msme|tally|whatsapp|agent|workflow|lead-generation|ecommerce|small-business|bank-statement|reconciliation"
+      ],
+      "categories": [
+        "AI automation",
+        "Workflow automation",
+        "Business systems",
+        "Business growth",
+        "AI implementation"
+      ]
     },
     {
       "id": "finance-team-ai",
@@ -32,8 +44,18 @@
       "short": "AI for finance teams",
       "hub": "/ai-implementation-for-finance-teams",
       "summary": "For CFOs and controllers: where finance AI pays back, how to budget and govern it, when to say no to a pilot, and build-versus-buy decisions.",
-      "rules": ["finance|cfo|controller|roi|budget|governance|pilot|build-vs-buy|dashboard|month-end|close|mis|virtual-cfo"],
-      "categories": ["Finance & compliance", "Finance and controls", "AI governance", "AI strategy", "AI adoption", "Business intelligence", "Finance and markets"]
+      "rules": [
+        "finance|cfo|controller|roi|budget|governance|pilot|build-vs-buy|dashboard|month-end|close|mis|virtual-cfo"
+      ],
+      "categories": [
+        "Finance & compliance",
+        "Finance and controls",
+        "AI governance",
+        "AI strategy",
+        "AI adoption",
+        "Business intelligence",
+        "Finance and markets"
+      ]
     },
     {
       "id": "ai-tools-accounting-software",
@@ -41,8 +63,14 @@
       "short": "AI tools and software",
       "hub": "/blog/best-ai-tools-chartered-accountants-finance-professionals",
       "summary": "Hands-on comparisons of AI assistants, accounting automation software and business tools for CAs and finance teams, judged on controls and review effort.",
-      "rules": ["tools|software|chatgpt|copilot|gemini|claude|notion|zoho|hubspot|toolkit|review"],
-      "categories": ["Tool comparison", "Tool review", "AI for business"]
+      "rules": [
+        "tools|software|chatgpt|copilot|gemini|claude|notion|zoho|hubspot|toolkit|review"
+      ],
+      "categories": [
+        "Tool comparison",
+        "Tool review",
+        "AI for business"
+      ]
     }
   ],
   "posts": {
@@ -86,7 +114,8 @@
     "best-ai-tools-business-research-competitive-analysis": "ai-tools-accounting-software",
     "chartered-accountant-ai-toolkit-entrepreneurs": "ai-tools-accounting-software",
     "ai-controls-checklist-ca-firms-india": "ca-ai-india",
-    "ai-for-chartered-accountants-practical-use-cases-and-controls": "ca-ai-india"
+    "ai-for-chartered-accountants-practical-use-cases-and-controls": "ca-ai-india",
+    "2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads": "ai-automation-india"
   },
   "featuredIn": [
     {
@@ -96,5 +125,7 @@
       "date": "2026-10-28"
     }
   ],
-  "noindex": ["semrush-review-business-owners"]
+  "noindex": [
+    "semrush-review-business-owners"
+  ]
 }
