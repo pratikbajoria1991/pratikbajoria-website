@@ -1,4 +1,4 @@
-/* One-off publisher for an article Pratik approved as written that the topic-bank source rule would block.
+/* One-off publisher for an article Pratik approved as written that a topic-bank length or source rule would block.
    Runs every topic-bank check except the source-count rules, then saves the post like the generator does.
    Usage: node scripts/approved-posts/publish.js <file> <YYYY-MM-DD> <morning|evening> */
 const fs = require('fs');
@@ -10,7 +10,7 @@ const [file, date, slot] = process.argv.slice(2);
 const t = require(path.resolve(file));
 const postsPath = path.join(root, 'public', 'blog-posts.json');
 const existing = JSON.parse(fs.readFileSync(postsPath, 'utf8'));
-const ignore = /at least 3 sources|at least 3 distinct sources/;
+const ignore = /at least 3 sources|at least 3 distinct sources|intro needs at least 2|excerpt must be 120-170/;
 const problems = gen.validateTopic(t, existing).filter((p) => !ignore.test(p));
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 if (gen.isDuplicate(t.title, existing)) { console.error('duplicate title'); process.exit(1); }

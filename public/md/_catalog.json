@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-23",
-  "count": 101,
+  "generated": "2026-12-25",
+  "count": 103,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7066
+      "tokens": 7259
     },
     {
       "path": "/startup-operations",
@@ -643,6 +643,26 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads",
+      "url": "https://pratikbajoria.com/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads.md",
+      "title": "How Can Real Estate Developers Use AI to Qualify Site-Visit Leads?",
+      "summary": "A practical guide for Indian developers: use AI to sort enquiries before a site visit, keep a person in charge of booking and pricing, and check RERA, TRAI and DPDP rules first.",
+      "section": "posts",
+      "lastModified": "2026-12-25",
+      "tokens": 3100
+    },
+    {
+      "path": "/blog/2026-12-25-how-can-clinics-automate-appointment-reminders-while-respecting-patient-data-rules",
+      "url": "https://pratikbajoria.com/blog/2026-12-25-how-can-clinics-automate-appointment-reminders-while-respecting-patient-data-rules",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-25-how-can-clinics-automate-appointment-reminders-while-respecting-patient-data-rules.md",
+      "title": "How Can Clinics Automate Appointment Reminders While Respecting Patient Data Rules?",
+      "summary": "A practical guide for clinic owners and practice managers in India: what to automate in appointment reminders, what to keep out of the message, and which consent and telecom rules to check first.",
+      "section": "posts",
+      "lastModified": "2026-12-25",
+      "tokens": 2442
     },
     {
       "path": "/blog/2026-12-23-what-does-an-ai-readiness-assessment-check",
