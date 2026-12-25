@@ -3,7 +3,7 @@
 > AI for chartered accountants in India: a practical map for CA firms on which workflows to start with, client-data controls, human review and pilots.
 
 Canonical: https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india
-Last updated: 2026-12-23
+Last updated: 2026-12-25
 
 CA insights · 2026-09-25 · Updated 11 November 2026 · 8 min read
 
@@ -272,6 +272,14 @@ Classify the data first, use approved business accounts, define retention and ac
 ### What controls should be in place before scaling an AI pilot?
 
 Use a named owner, human review gate, test set with awkward cases, exception log, evidence trail and a clear incident path. Scale only when the process is measurably better without unacceptable control degradation.
+
+### How do you implement AI audit automation in a CA firm?
+
+Start with one mechanical task on one engagement, such as tying lead schedules to the trial balance or pulling fields from invoices and confirmations into a sheet that links back to each source document. Have a named reviewer check the output, and record on the working paper what the tool was given, what it produced and what the reviewer changed, so the file still meets SA 230. Risk assessment, materiality, conclusions and sign-off stay with the engagement team. The [audit working papers guide](https://pratikbajoria.com/blog/2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human) sets out the full split.
+
+### What should a CA firm look for in AI document management software?
+
+Check four things before the features: it runs under firm-controlled business accounts with access limited by client, every extracted field links back to the source file, uncertain items go to a named reviewer, and you can export your files and delete your data when you leave. Get the vendor’s terms on training and retention in writing, because client personal data in those files falls under the Digital Personal Data Protection Act, 2023, which is being phased in under the 2025 Rules.
 
 ## Sources
 
