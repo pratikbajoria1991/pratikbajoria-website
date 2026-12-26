@@ -3,19 +3,31 @@
 > Design an AI-assisted e-commerce support workflow for order questions, returns and complaints, with approved answers, privacy checks and clear human escalation.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook
-Last updated: 2026-12-13
+Last updated: 2026-12-26
 
-Customer operations · 2026-12-13 · 4 min read
+Customer operations · 2026-12-13 · 6 min read
 
 Customer support automation is most useful when it shortens the path from a customer question to the right context and owner. A language model can classify a message, retrieve an approved policy and draft a response; it cannot make an ambiguous refund decision fair merely by writing confidently.
 
-For an Indian online seller, the practical design question is which interactions can be safely assisted, which require a person, and what evidence should be visible to the reviewer. Treat the workflow as an operating process with measurable service standards, privacy boundaries and a reliable fallback.
+The pressure is real. In 2025 the National Consumer Helpline received 17,71,622 grievances, and 5,11,196 of them, about 29 per cent, concerned e-commerce [PIB, E-Commerce Rules amendment](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759). For an Indian online seller, the practical design question is which interactions can be safely assisted, which require a person, and what evidence the reviewer should see. Treat the workflow as an operating process with legal response times, privacy boundaries and a reliable fallback.
 
 ## Separate routine questions from consequential decisions
 
 Start by reviewing a sample of real support conversations and grouping them by customer intent: order status, product details, delivery issue, return request, refund, damaged item, payment concern or complaint. Record the source of truth for each answer. Order status should come from the order system, while return eligibility should come from the current approved policy, not an old model response.
 
-Create a decision table that names the permitted answer, required evidence, owner and escalation path for each group. Routine questions may be eligible for a suggested reply. A complaint, suspected fraud, unusual refund, safety issue or unclear policy should move to a trained person. The E-Commerce Rules include consumer grievance provisions; sellers should confirm which requirements apply to their role and operating model rather than treating a chatbot as a substitute for a grievance process [Consumer Protection E-Commerce Rules](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf).
+Create a decision table that names the permitted answer, required evidence, owner and escalation path for each group. Routine questions may be eligible for a suggested reply. A complaint, suspected fraud, unusual refund, safety issue or unclear policy should move to a trained person. A chatbot does not replace the grievance process the law requires. The Consumer Protection (E-Commerce) Rules, 2020 ask e-commerce entities, and sellers on marketplaces, to appoint a grievance officer who acknowledges a complaint within 48 hours and resolves it within one month of receiving it [Consumer Protection E-Commerce Rules](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf). Confirm which duties apply to your role.
+
+## Set the response clock by the rules
+
+Build your timers around the obligations that apply to you, then let automation keep them.
+
+- \*\*Acknowledge within 48 hours:\*\* an automatic acknowledgement with a ticket number can meet this, as long as it is logged against the complaint.
+- \*\*Resolve within one month:\*\* track the age of every open complaint and alert its owner well before the month ends.
+- \*\*Share the recorded complaint:\*\* from 1 January 2027, the amended Rules require every e-commerce entity to give the complainant a copy of the complaint as its grievance officer recorded it [PIB, E-Commerce Rules amendment](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759).
+- \*\*Plan for helpline complaints:\*\* the same amendment requires every e-commerce entity to become a partner in the National Consumer Helpline’s convergence process, so expect complaints through the helpline as well as your own channels.
+- \*\*Answer data requests within 90 days:\*\* under the DPDP Rules, 2025, requests to access, correct, update or erase personal data must be addressed within ninety days [PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655).
+
+The AI’s job here is clerical: acknowledge, route, track ageing and draft. The decision on a complaint stays with a person.
 
 ## Build a trustworthy retrieval and drafting path
 
@@ -27,7 +39,7 @@ Keep drafting separate from sending. A support agent should be able to edit, rej
 
 Map what customer data enters from email, chat, social messages and commerce systems. Use only the fields needed to resolve the case, restrict access by role, define retention and deletion rules, and avoid copying full conversations into tools that do not need them. Redact payment credentials and other sensitive content from prompts, logs and evaluation examples.
 
-India’s Digital Personal Data Protection Act, 2023 is the primary statutory text, while commencement and implementation details can depend on government notifications and rules. Before launch, have the responsible legal or privacy owner check the current applicable provisions, notices, vendor terms and operational obligations for the business [DPDP Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf). The workflow should be configurable if retention, consent or processor arrangements change.
+The Digital Personal Data Protection Rules, 2025 were notified on 14 November 2025 and give businesses an eighteen-month period for phased compliance [PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655). A support tool that reads order histories and chat logs handles personal data, so record what it reads, who can see it and how long it is kept. Before launch, have the responsible legal or privacy owner check the provisions, notices and vendor terms that apply to you. Keep the workflow configurable in case retention, consent or processor arrangements change. This is general information, not legal advice.
 
 ## Define the human hand-off and service recovery
 
@@ -42,6 +54,10 @@ Before launch, capture a baseline for first response time, time to resolution, c
 Run the first release in suggestion-only mode for one queue. Review a balanced sample of normal and difficult cases, compare suggested replies with approved answers, and log unsupported claims, missed escalations and extra review time. Expand only when the service owner accepts the evidence and has a monitoring and rollback plan. The free [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard) can help assess whether support triage is a suitable workflow to automate.
 
 ## Frequently asked questions
+
+### How quickly must an Indian e-commerce seller respond to a complaint?
+
+The E-Commerce Rules, 2020 ask the grievance officer to acknowledge a complaint within 48 hours and resolve it within one month. From 1 January 2027, e-commerce entities must also give the complainant a copy of the complaint as recorded. Check the amended Rules for your role.
 
 ### Can AI handle e-commerce customer support without human agents?
 
@@ -64,6 +80,8 @@ Start with a draft for authorised staff to review. Keep approval with a person f
 - [NIST AI Risk Management Framework Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
 - [Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf)
 - [Consumer Protection (E-Commerce) Rules, 2020](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf)
+- [PIB: Government amends E-Commerce Rules (10 September 2026)](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759)
+- [PIB Backgrounder: DPDP Rules, 2025 Notified](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 

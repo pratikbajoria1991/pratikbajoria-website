@@ -3220,9 +3220,9 @@ About the author
 > Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits
-Last updated: 2026-12-21
+Last updated: 2026-12-26
 
-MSME operations · 2026-12-21 · 6 min read
+MSME operations · 2026-12-21 · 7 min read
 
 Yes. An Indian MSME can automate most order updates on WhatsApp: order confirmed, dispatched, out for delivery, delivered, delayed, and refund processed. The limits come from three places. Meta’s rules decide what you can send and when. Your own data decides whether the update is right. And some moments, such as a damaged delivery or a payment dispute, need a person, not a template.
 
@@ -3243,7 +3243,7 @@ The updates that work are the ones triggered by a real event in your system, car
 
 Meta sorts business-initiated templates into marketing, utility and authentication. A utility template must be non-promotional and specific to the user’s order, account or transaction. Meta says order messages “should not promote, recommend, upsell, or cross-sell products; include offers; or attempt to secure renewals”, and a template that mixes an order update with a promotion is treated as marketing ([Meta template categorization](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization)).
 
-In practice: keep the discount code out of the dispatch message. If you want to send offers, write a separate marketing template and send it only to customers who agreed to receive promotions. Meta prices categories differently, so check its current pricing page rather than relying on an old rate card.
+In practice: keep the discount code out of the dispatch message. If you want to send offers, write a separate marketing template and send it only to customers who agreed to receive promotions. Meta charges for each delivered template message, by category and by the recipient’s country code. It moved to this per-message model on 1 July 2025. Utility templates sent while a customer service window was open were free from then, but since 1 October 2026 Meta charges for those too [Meta WhatsApp pricing](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Check the current rate card before you budget.
 
 ## Limit 2: templates outside the 24-hour window
 
@@ -3321,11 +3321,16 @@ For a few updates a day sent by hand, often yes. For updates triggered automatic
 
 Damaged or wrong items, payment disputes, repeated delays and confused or angry replies. Send these to a named person with the order details attached.
 
+### Does it cost money to send order updates on WhatsApp?
+
+On the WhatsApp Business Platform, yes. Meta charges per delivered template message, with rates set by category and by the customer’s country code. Since 1 October 2026 that includes utility templates sent inside an open customer service window. Higher volumes of utility messages can qualify for lower tier rates.
+
 ## Sources
 
 - [Meta for Developers: Template categorization (updated 3 December 2026)](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization)
 - [WhatsApp Business Messaging Policy (last updated 23 September 2026)](https://whatsappbusiness.com/policy/)
 - [PIB Backgrounder: Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+- [Meta: Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
@@ -3796,13 +3801,13 @@ If the vendor handles personal data of your customers, patients or staff on your
 > A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint
-Last updated: 2026-12-16
+Last updated: 2026-12-26
 
-Startup operations · 2026-12-16 · 5 min read
+Startup operations · 2026-12-16 · 6 min read
 
 A new venture can lose its first quarter to fragmented decisions: one founder owns sales, another handles finance, a spreadsheet tracks hiring, and important customer requests sit in personal inboxes. The answer is not to buy a large software stack on day one. It is to make the few recurring workflows visible, assign owners and create a reliable record of what happened.
 
-This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. MCA describes SPICe+ as an integrated incorporation form with linked services, while Startup India sets separate criteria for DPIIT recognition; founders should verify current requirements for their own facts before filing [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html).
+This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. Incorporation and DPIIT recognition are separate steps: MCA describes SPICe+ as an integrated incorporation form with linked services, while DPIIT recognition is a separate application on the Startup India portal [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html). It is worth planning early, because the recognition period and some benefits are counted from the date of incorporation, not from the date you apply.
 
 ## Days 1–30: define the operating baseline
 
@@ -3815,6 +3820,19 @@ Write down what the business sells, who the first customer is, how a sale is acc
 Create a responsibility map for the recurring work: customer acquisition, proposals and contracting, onboarding, delivery, billing, collections, vendor payments, hiring and statutory coordination. One person may own several activities, but every activity needs a named accountable owner and a backup. Record which decisions need founder approval and which can be made within an agreed limit.
 
 For company incorporation, the Ministry of Corporate Affairs publishes SPICe+ materials and linked e-forms. Treat the official instructions as the starting point for the filing sequence, then confirm the correct entity, documents, and state-specific requirements with a qualified professional [MCA incorporation services](https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html). Do not assume that every optional service or registration applies to every startup.
+
+## What DPIIT recognition changes in your first 90 days
+
+DPIIT revised the recognition rules through notification G.S.R. 108(E) of 4 February 2026 [DPIIT Startup India Initiative](https://www.dpiit.gov.in/offerings/initiative/details/startup-india-initiative-and-related-schemes-1gTM1ETMtQWa). The points that matter to a new founder:
+
+- \*\*Who qualifies:\*\* an entity counts as a startup for up to 10 years from incorporation, and the turnover ceiling is now ₹200 crore, up from ₹100 crore. A new Deep Tech category allows up to 20 years and ₹300 crore.
+- \*\*Who can apply:\*\* cooperative societies, including multi-state cooperatives, are now eligible too, subject to the criteria.
+- \*\*Lighter compliance at the start:\*\* recognised startups may self-certify compliance under 9 labour and 3 environment laws for 3 to 5 years from incorporation.
+- \*\*The tax deduction is a separate step:\*\* Section 80-IAC (Section 140 of the Income Tax Act, 2025) allows a deduction of 100% of eligible profits for 3 consecutive years out of 10, for startups incorporated on or after 1 April 2016 and before 1 April 2030. Recognition alone is not enough: you need a Certificate of Eligibility from the Inter-Ministerial Board.
+- \*\*Government buyers:\*\* recognised startups get relaxations on prior turnover, prior experience and earnest money in public procurement, and can list as sellers on GeM.
+- \*\*A faster exit if needed:\*\* startups are notified as fast-track firms and can wind up within 90 days, against 180 days for other companies, if they meet the prescribed criteria.
+
+Put the recognition application, and the Inter-Ministerial Board application if the tax deduction matters to you, on your 90-day plan with a named owner. Check the current criteria on the official portal and with your tax adviser before you apply.
 
 ## Days 31–60: make customer delivery repeatable
 
@@ -3850,7 +3868,7 @@ Start with accountable owners, controlled entity records, a cash review, a custo
 
 ### Should a startup apply for DPIIT recognition immediately?
 
-First check the current Startup India eligibility criteria and required evidence against the entity’s actual status. Recognition is a separate process from incorporation and is not automatic; use the official portal and verify the latest rules before applying.
+Apply once the entity meets the criteria on the Startup India portal. Since February 2026 that includes being within 10 years of incorporation and under ₹200 crore annual turnover. Recognition is separate from incorporation and is not automatic. The Section 80-IAC tax deduction needs a further Certificate of Eligibility from the Inter-Ministerial Board.
 
 ### When should a startup automate a process?
 
@@ -3865,6 +3883,7 @@ Usually not by default. Choose the simplest tool that reliably supports the curr
 - [MCA: SPICe+ incorporation services](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html)
 - [Startup India: Recognition and eligibility](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html)
 - [MCA: Incorporation services and SPICe+ forms](https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html)
+- [DPIIT: Startup India Initiative](https://www.dpiit.gov.in/offerings/initiative/details/startup-india-initiative-and-related-schemes-1gTM1ETMtQWa)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
@@ -4125,19 +4144,31 @@ Also useful: [AI implementation for finance teams](https://pratikbajoria.com/ai-
 > Design an AI-assisted e-commerce support workflow for order questions, returns and complaints, with approved answers, privacy checks and clear human escalation.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook
-Last updated: 2026-12-13
+Last updated: 2026-12-26
 
-Customer operations · 2026-12-13 · 4 min read
+Customer operations · 2026-12-13 · 6 min read
 
 Customer support automation is most useful when it shortens the path from a customer question to the right context and owner. A language model can classify a message, retrieve an approved policy and draft a response; it cannot make an ambiguous refund decision fair merely by writing confidently.
 
-For an Indian online seller, the practical design question is which interactions can be safely assisted, which require a person, and what evidence should be visible to the reviewer. Treat the workflow as an operating process with measurable service standards, privacy boundaries and a reliable fallback.
+The pressure is real. In 2025 the National Consumer Helpline received 17,71,622 grievances, and 5,11,196 of them, about 29 per cent, concerned e-commerce [PIB, E-Commerce Rules amendment](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759). For an Indian online seller, the practical design question is which interactions can be safely assisted, which require a person, and what evidence the reviewer should see. Treat the workflow as an operating process with legal response times, privacy boundaries and a reliable fallback.
 
 ## Separate routine questions from consequential decisions
 
 Start by reviewing a sample of real support conversations and grouping them by customer intent: order status, product details, delivery issue, return request, refund, damaged item, payment concern or complaint. Record the source of truth for each answer. Order status should come from the order system, while return eligibility should come from the current approved policy, not an old model response.
 
-Create a decision table that names the permitted answer, required evidence, owner and escalation path for each group. Routine questions may be eligible for a suggested reply. A complaint, suspected fraud, unusual refund, safety issue or unclear policy should move to a trained person. The E-Commerce Rules include consumer grievance provisions; sellers should confirm which requirements apply to their role and operating model rather than treating a chatbot as a substitute for a grievance process [Consumer Protection E-Commerce Rules](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf).
+Create a decision table that names the permitted answer, required evidence, owner and escalation path for each group. Routine questions may be eligible for a suggested reply. A complaint, suspected fraud, unusual refund, safety issue or unclear policy should move to a trained person. A chatbot does not replace the grievance process the law requires. The Consumer Protection (E-Commerce) Rules, 2020 ask e-commerce entities, and sellers on marketplaces, to appoint a grievance officer who acknowledges a complaint within 48 hours and resolves it within one month of receiving it [Consumer Protection E-Commerce Rules](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf). Confirm which duties apply to your role.
+
+## Set the response clock by the rules
+
+Build your timers around the obligations that apply to you, then let automation keep them.
+
+- \*\*Acknowledge within 48 hours:\*\* an automatic acknowledgement with a ticket number can meet this, as long as it is logged against the complaint.
+- \*\*Resolve within one month:\*\* track the age of every open complaint and alert its owner well before the month ends.
+- \*\*Share the recorded complaint:\*\* from 1 January 2027, the amended Rules require every e-commerce entity to give the complainant a copy of the complaint as its grievance officer recorded it [PIB, E-Commerce Rules amendment](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759).
+- \*\*Plan for helpline complaints:\*\* the same amendment requires every e-commerce entity to become a partner in the National Consumer Helpline’s convergence process, so expect complaints through the helpline as well as your own channels.
+- \*\*Answer data requests within 90 days:\*\* under the DPDP Rules, 2025, requests to access, correct, update or erase personal data must be addressed within ninety days [PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655).
+
+The AI’s job here is clerical: acknowledge, route, track ageing and draft. The decision on a complaint stays with a person.
 
 ## Build a trustworthy retrieval and drafting path
 
@@ -4149,7 +4180,7 @@ Keep drafting separate from sending. A support agent should be able to edit, rej
 
 Map what customer data enters from email, chat, social messages and commerce systems. Use only the fields needed to resolve the case, restrict access by role, define retention and deletion rules, and avoid copying full conversations into tools that do not need them. Redact payment credentials and other sensitive content from prompts, logs and evaluation examples.
 
-India’s Digital Personal Data Protection Act, 2023 is the primary statutory text, while commencement and implementation details can depend on government notifications and rules. Before launch, have the responsible legal or privacy owner check the current applicable provisions, notices, vendor terms and operational obligations for the business [DPDP Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf). The workflow should be configurable if retention, consent or processor arrangements change.
+The Digital Personal Data Protection Rules, 2025 were notified on 14 November 2025 and give businesses an eighteen-month period for phased compliance [PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655). A support tool that reads order histories and chat logs handles personal data, so record what it reads, who can see it and how long it is kept. Before launch, have the responsible legal or privacy owner check the provisions, notices and vendor terms that apply to you. Keep the workflow configurable in case retention, consent or processor arrangements change. This is general information, not legal advice.
 
 ## Define the human hand-off and service recovery
 
@@ -4164,6 +4195,10 @@ Before launch, capture a baseline for first response time, time to resolution, c
 Run the first release in suggestion-only mode for one queue. Review a balanced sample of normal and difficult cases, compare suggested replies with approved answers, and log unsupported claims, missed escalations and extra review time. Expand only when the service owner accepts the evidence and has a monitoring and rollback plan. The free [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard) can help assess whether support triage is a suitable workflow to automate.
 
 ## Frequently asked questions
+
+### How quickly must an Indian e-commerce seller respond to a complaint?
+
+The E-Commerce Rules, 2020 ask the grievance officer to acknowledge a complaint within 48 hours and resolve it within one month. From 1 January 2027, e-commerce entities must also give the complainant a copy of the complaint as recorded. Check the amended Rules for your role.
 
 ### Can AI handle e-commerce customer support without human agents?
 
@@ -4186,6 +4221,8 @@ Start with a draft for authorised staff to review. Keep approval with a person f
 - [NIST AI Risk Management Framework Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
 - [Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf)
 - [Consumer Protection (E-Commerce) Rules, 2020](https://consumeraffairs.nic.in/sites/default/files/E%20commerce%20rules.pdf)
+- [PIB: Government amends E-Commerce Rules (10 September 2026)](https://pib.gov.in/PressReleasePage.aspx?PRID=2308759)
+- [PIB Backgrounder: DPDP Rules, 2025 Notified](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
@@ -5233,98 +5270,12 @@ Automate data collection and the standard tables first, then add anomaly flags a
 
 ---
 
-# Using AI for Ind AS Research and Disclosure Checklists
-
-> Use AI to find the right Ind AS paragraph, build disclosure checklists and compare peer disclosures. Never let it decide the accounting treatment. A CA’s method.
-
-Canonical: https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists
-Last updated: 2026-11-10
-
-CA insights · 2026-11-10 · 4 min read
-
-Ind AS research is one of the places where AI is both most tempting and most dangerous. Tempting, because the standards are long and cross-referenced, and a good assistant can find the relevant paragraph in seconds. Dangerous, because a plausible answer about recognition or measurement can be completely wrong, and the error ends up in audited financial statements.
-
-My rule is simple: AI may find, organise and compare. It may not decide the accounting.
-
-## Who is on Ind AS
-
-The [Companies (Indian Accounting Standards) Rules, 2015](https://thc.nic.in/Central%20Governmental%20Rules/Companies%20%28Indian%20Accounting%20Standards%29%20Rules,2015.pdf) brought in Ind AS in phases. From accounting periods beginning on or after 1 April 2016: listed companies and companies in the process of listing with net worth of ₹500 crore or more, and unlisted companies with net worth of ₹500 crore or more, together with their holding, subsidiary, joint venture and associate companies. From 1 April 2017: the remaining listed companies and those in the process of listing, and unlisted companies with net worth of ₹250 crore or more but less than ₹500 crore, again with their group companies.
-
-Voluntary adoption is irrevocable, and once a company applies Ind AS it continues even if it later falls below the thresholds. That leaves a long tail of mid-sized companies, and the CAs who work with them, who need reliable Ind AS research without a technical accounting team.
-
-## Where AI is genuinely useful
-
-Gartner’s [2025 AI in Finance survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025) found knowledge management to be the most common finance AI use case, at 49% of adopters. Ind AS research is knowledge management with higher stakes.
-
-- Finding the relevant standard and paragraphs for a fact pattern, as a starting point for reading the standard itself.
-- Building a disclosure checklist for a specific company from the standards that apply to it, and marking which items are relevant to its transactions.
-- Comparing a draft note with the checklist and flagging omissions.
-- Comparing disclosures with peers. ICAI’s [CA GPT Industry Forum](https://icai.org/post/prc-icai-unveils-groundbreaking-ca-gpt-platform) integrated annual reports of about 5,000 listed companies for 2023-24 into its member platform, which makes this kind of benchmarking far quicker.
-- Summarising changes between the previous year’s notes and this year’s draft.
-
-## Where it must not go
-
-Recognition, measurement, classification and judgement-heavy areas such as revenue from contracts with multiple obligations, leases, financial instruments, impairment and consolidation need a qualified person reading the standard and the facts. An assistant can describe what a standard says in general; it does not know your contract terms, and it will not reliably flag the exception that changes the answer.
-
-I would also never accept an AI paragraph reference without opening the standard. References are where general-purpose tools fail most quietly: the paragraph exists but says something different, or belongs to a different standard.
-
-## A research method that holds up
-
-- Write the fact pattern first, in your own words, with the key contract terms.
-- Ask the assistant for the relevant standards and paragraphs, not for the answer.
-- Read those paragraphs in the official text, and any related guidance your firm relies on.
-- Form the conclusion yourself, and write a short memo stating facts, analysis and conclusion.
-- Keep the AI interaction in the file as supporting research, clearly labelled.
-
-## Disclosure checklists: the best first use
-
-If you want one place to start, make it the disclosure checklist. It is structured, it is easy to check against the standards, and an omission found by the checklist is cheap; an omission found by a regulator is not.
-
-Treat the tool the way ICAI’s [SIA 240](https://internalaudit.icai.org/wp-content/uploads/2026/03/Comp-of-Stnd-on-Internal-Audit-26.pdf) asks internal auditors to treat any tool: validate its outputs against known results before relying on it, document how it was used, and apply professional judgement to everything it produces. Run last year’s approved financial statements through the checklist process first and see whether it finds what your reviewers found. Which assistant you use matters less than this discipline, though I compared the main options in [ChatGPT vs Copilot vs Gemini for a CA firm](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant).
-
-## Frequently asked questions
-
-### Which companies must follow Ind AS?
-
-Under the Companies (Indian Accounting Standards) Rules, 2015: listed companies and those in the process of listing, unlisted companies with net worth of ₹250 crore or more, and their holding, subsidiary, joint venture and associate companies, applied in phases from 1 April 2016 and 1 April 2017.
-
-### Can AI decide an Ind AS accounting treatment?
-
-No. It can help find relevant paragraphs and organise research, but recognition, measurement and classification decisions need a qualified person who has read the standard and the facts, documented in a memo.
-
-### What is ICAI CA GPT?
-
-ICAI’s AI platform for members, launched in July 2024 and free for members. In November 2024 ICAI added an Industry Forum with annual reports of about 5,000 listed companies for 2023-24.
-
-### What is a good first AI use in financial reporting?
-
-A disclosure checklist built from the standards that apply to the company, used to compare draft notes and flag omissions, validated first against a set of financial statements that has already been reviewed.
-
-## Sources
-
-- [Companies (Indian Accounting Standards) Rules, 2015 (Gazette text)](https://thc.nic.in/Central%20Governmental%20Rules/Companies%20%28Indian%20Accounting%20Standards%29%20Rules,2015.pdf)
-- [ICAI: CA GPT platform press release (25 November 2024)](https://icai.org/post/prc-icai-unveils-groundbreaking-ca-gpt-platform)
-- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
-- [ICAI Internal Audit Standards Board: Compendium of Standards on Internal Audit, 2026 (SIA 240, Use of Tools)](https://internalaudit.icai.org/wp-content/uploads/2026/03/Comp-of-Stnd-on-Internal-Audit-26.pdf)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [ChatGPT vs Copilot vs Gemini for a CA firm](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
-- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 61 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 62 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
 - [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely.md)
+- [Using AI for Ind AS Research and Disclosure Checklists](https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists.md)
 - [AI for GSTR-9 and GSTR-9C: What a CA Can Automate Before 31 December](https://pratikbajoria.com/blog/2026-11-09-ai-for-gstr-9-and-gstr-9c-what-a-ca-can-automate-before-31-december.md)
 - [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md)

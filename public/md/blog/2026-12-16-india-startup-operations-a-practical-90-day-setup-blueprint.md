@@ -3,13 +3,13 @@
 > A practical operating blueprint for Indian founders: establish ownership, finance controls, hiring and customer workflows before adding tools or automations.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint
-Last updated: 2026-12-16
+Last updated: 2026-12-26
 
-Startup operations · 2026-12-16 · 5 min read
+Startup operations · 2026-12-16 · 6 min read
 
 A new venture can lose its first quarter to fragmented decisions: one founder owns sales, another handles finance, a spreadsheet tracks hiring, and important customer requests sit in personal inboxes. The answer is not to buy a large software stack on day one. It is to make the few recurring workflows visible, assign owners and create a reliable record of what happened.
 
-This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. MCA describes SPICe+ as an integrated incorporation form with linked services, while Startup India sets separate criteria for DPIIT recognition; founders should verify current requirements for their own facts before filing [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html).
+This guide is an operating framework, not legal or tax advice. Entity choice, registrations, licences and filing obligations depend on the business and jurisdiction. Incorporation and DPIIT recognition are separate steps: MCA describes SPICe+ as an integrated incorporation form with linked services, while DPIIT recognition is a separate application on the Startup India portal [MCA SPICe+ overview](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html) [Startup India recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html). It is worth planning early, because the recognition period and some benefits are counted from the date of incorporation, not from the date you apply.
 
 ## Days 1–30: define the operating baseline
 
@@ -22,6 +22,19 @@ Write down what the business sells, who the first customer is, how a sale is acc
 Create a responsibility map for the recurring work: customer acquisition, proposals and contracting, onboarding, delivery, billing, collections, vendor payments, hiring and statutory coordination. One person may own several activities, but every activity needs a named accountable owner and a backup. Record which decisions need founder approval and which can be made within an agreed limit.
 
 For company incorporation, the Ministry of Corporate Affairs publishes SPICe+ materials and linked e-forms. Treat the official instructions as the starting point for the filing sequence, then confirm the correct entity, documents, and state-specific requirements with a qualified professional [MCA incorporation services](https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html). Do not assume that every optional service or registration applies to every startup.
+
+## What DPIIT recognition changes in your first 90 days
+
+DPIIT revised the recognition rules through notification G.S.R. 108(E) of 4 February 2026 [DPIIT Startup India Initiative](https://www.dpiit.gov.in/offerings/initiative/details/startup-india-initiative-and-related-schemes-1gTM1ETMtQWa). The points that matter to a new founder:
+
+- \*\*Who qualifies:\*\* an entity counts as a startup for up to 10 years from incorporation, and the turnover ceiling is now ₹200 crore, up from ₹100 crore. A new Deep Tech category allows up to 20 years and ₹300 crore.
+- \*\*Who can apply:\*\* cooperative societies, including multi-state cooperatives, are now eligible too, subject to the criteria.
+- \*\*Lighter compliance at the start:\*\* recognised startups may self-certify compliance under 9 labour and 3 environment laws for 3 to 5 years from incorporation.
+- \*\*The tax deduction is a separate step:\*\* Section 80-IAC (Section 140 of the Income Tax Act, 2025) allows a deduction of 100% of eligible profits for 3 consecutive years out of 10, for startups incorporated on or after 1 April 2016 and before 1 April 2030. Recognition alone is not enough: you need a Certificate of Eligibility from the Inter-Ministerial Board.
+- \*\*Government buyers:\*\* recognised startups get relaxations on prior turnover, prior experience and earnest money in public procurement, and can list as sellers on GeM.
+- \*\*A faster exit if needed:\*\* startups are notified as fast-track firms and can wind up within 90 days, against 180 days for other companies, if they meet the prescribed criteria.
+
+Put the recognition application, and the Inter-Ministerial Board application if the tax deduction matters to you, on your 90-day plan with a named owner. Check the current criteria on the official portal and with your tax adviser before you apply.
 
 ## Days 31–60: make customer delivery repeatable
 
@@ -57,7 +70,7 @@ Start with accountable owners, controlled entity records, a cash review, a custo
 
 ### Should a startup apply for DPIIT recognition immediately?
 
-First check the current Startup India eligibility criteria and required evidence against the entity’s actual status. Recognition is a separate process from incorporation and is not automatic; use the official portal and verify the latest rules before applying.
+Apply once the entity meets the criteria on the Startup India portal. Since February 2026 that includes being within 10 years of incorporation and under ₹200 crore annual turnover. Recognition is separate from incorporation and is not automatic. The Section 80-IAC tax deduction needs a further Certificate of Eligibility from the Inter-Ministerial Board.
 
 ### When should a startup automate a process?
 
@@ -72,6 +85,7 @@ Usually not by default. Choose the simplest tool that reliably supports the curr
 - [MCA: SPICe+ incorporation services](https://www.mca.gov.in/content/mca/global/en/ease-of-doing-business/features.html)
 - [Startup India: Recognition and eligibility](https://www.startupindia.gov.in/content/sih/en/startupgov/startup-recognition-page.html)
 - [MCA: Incorporation services and SPICe+ forms](https://www.mca.gov.in/content/mca/global/en/help-faq/e-filing-help-kits/company-efilings/incorporation-services.html)
+- [DPIIT: Startup India Initiative](https://www.dpiit.gov.in/offerings/initiative/details/startup-india-initiative-and-related-schemes-1gTM1ETMtQWa)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 

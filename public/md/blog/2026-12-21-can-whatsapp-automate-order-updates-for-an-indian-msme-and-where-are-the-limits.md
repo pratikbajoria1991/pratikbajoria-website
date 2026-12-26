@@ -3,9 +3,9 @@
 > Yes, most order updates can run on WhatsApp automatically. This guide covers which updates fit, the platform rules that set the limits, and where a person must step in.
 
 Canonical: https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits
-Last updated: 2026-12-21
+Last updated: 2026-12-26
 
-MSME operations · 2026-12-21 · 6 min read
+MSME operations · 2026-12-21 · 7 min read
 
 Yes. An Indian MSME can automate most order updates on WhatsApp: order confirmed, dispatched, out for delivery, delivered, delayed, and refund processed. The limits come from three places. Meta’s rules decide what you can send and when. Your own data decides whether the update is right. And some moments, such as a damaged delivery or a payment dispute, need a person, not a template.
 
@@ -26,7 +26,7 @@ The updates that work are the ones triggered by a real event in your system, car
 
 Meta sorts business-initiated templates into marketing, utility and authentication. A utility template must be non-promotional and specific to the user’s order, account or transaction. Meta says order messages “should not promote, recommend, upsell, or cross-sell products; include offers; or attempt to secure renewals”, and a template that mixes an order update with a promotion is treated as marketing ([Meta template categorization](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization)).
 
-In practice: keep the discount code out of the dispatch message. If you want to send offers, write a separate marketing template and send it only to customers who agreed to receive promotions. Meta prices categories differently, so check its current pricing page rather than relying on an old rate card.
+In practice: keep the discount code out of the dispatch message. If you want to send offers, write a separate marketing template and send it only to customers who agreed to receive promotions. Meta charges for each delivered template message, by category and by the recipient’s country code. It moved to this per-message model on 1 July 2025. Utility templates sent while a customer service window was open were free from then, but since 1 October 2026 Meta charges for those too [Meta WhatsApp pricing](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Check the current rate card before you budget.
 
 ## Limit 2: templates outside the 24-hour window
 
@@ -104,11 +104,16 @@ For a few updates a day sent by hand, often yes. For updates triggered automatic
 
 Damaged or wrong items, payment disputes, repeated delays and confused or angry replies. Send these to a named person with the order details attached.
 
+### Does it cost money to send order updates on WhatsApp?
+
+On the WhatsApp Business Platform, yes. Meta charges per delivered template message, with rates set by category and by the customer’s country code. Since 1 October 2026 that includes utility templates sent inside an open customer service window. Higher volumes of utility messages can qualify for lower tier rates.
+
 ## Sources
 
 - [Meta for Developers: Template categorization (updated 3 December 2026)](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization)
 - [WhatsApp Business Messaging Policy (last updated 23 September 2026)](https://whatsappbusiness.com/policy/)
 - [PIB Backgrounder: Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+- [Meta: Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing)
 
 *Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
