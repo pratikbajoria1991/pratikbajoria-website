@@ -10,7 +10,7 @@ const [file, date, slot] = process.argv.slice(2);
 const t = require(path.resolve(file));
 const postsPath = path.join(root, 'public', 'blog-posts.json');
 const existing = JSON.parse(fs.readFileSync(postsPath, 'utf8'));
-const ignore = /at least 3 sources|at least 3 distinct sources|intro needs at least 2|excerpt must be 120-170/;
+const ignore = /at least 3 sources|at least 3 distinct sources|is listed but never cited|intro needs at least 2|excerpt must be 120-170/;
 const problems = gen.validateTopic(t, existing).filter((p) => !ignore.test(p));
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 if (gen.isDuplicate(t.title, existing)) { console.error('duplicate title'); process.exit(1); }

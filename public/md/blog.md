@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?](https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists) - What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.
 - [How Can Real Estate Developers Use AI to Qualify Site-Visit Leads?](https://pratikbajoria.com/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads) - A practical guide for Indian developers: use AI to sort enquiries before a site visit, keep a person in charge of booking and pricing, and check RERA, TRAI and DPDP rules first.
 - [How Can Clinics Automate Appointment Reminders While Respecting Patient Data Rules?](https://pratikbajoria.com/blog/2026-12-25-how-can-clinics-automate-appointment-reminders-while-respecting-patient-data-rules) - A practical guide for clinic owners and practice managers in India: what to automate in appointment reminders, what to keep out of the message, and which consent and telecom rules to check first.
 - [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build) - How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.

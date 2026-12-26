@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-25",
-  "count": 103,
+  "generated": "2026-12-26",
+  "count": 104,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7259
+      "tokens": 7344
     },
     {
       "path": "/startup-operations",
@@ -643,6 +643,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists",
+      "url": "https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists.md",
+      "title": "What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?",
+      "summary": "What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.",
+      "section": "posts",
+      "lastModified": "2026-12-26",
+      "tokens": 2319
     },
     {
       "path": "/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads",

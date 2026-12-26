@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-25
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-26
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?](https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists) - What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.
 - [How Can Real Estate Developers Use AI to Qualify Site-Visit Leads?](https://pratikbajoria.com/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads) - A practical guide for Indian developers: use AI to sort enquiries before a site visit, keep a person in charge of booking and pricing, and check RERA, TRAI and DPDP rules first.
 - [How Can Clinics Automate Appointment Reminders While Respecting Patient Data Rules?](https://pratikbajoria.com/blog/2026-12-25-how-can-clinics-automate-appointment-reminders-while-respecting-patient-data-rules) - A practical guide for clinic owners and practice managers in India: what to automate in appointment reminders, what to keep out of the message, and which consent and telecom rules to check first.
 - [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build) - How an Indian CA firm can decide whether to buy an AI tool, configure an assistant it already pays for, or build its own, with a seven-question score.
@@ -2331,6 +2332,107 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?
+
+> What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists
+Last updated: 2026-12-26
+
+Startup operations · 2026-12-26 · 5 min read
+
+If your startup keeps names, emails and phone numbers in a CRM, a spreadsheet or an email tool, the Digital Personal Data Protection Act, 2023 applies to that data. The DPDP Rules, 2025, notified on 14 November 2025, give the Act full effect and allow an eighteen-month period for phased compliance. In practice, that means each contact needs a clear purpose and a lawful basis (usually consent), people must be able to withdraw consent as easily as they gave it, and you must delete or stop using data you no longer need. The work is mostly cleanup and process, not new software.
+
+This guide explains what changes for the CRM and marketing lists most startups already run, and gives a practical order of work. It is general information, not legal advice. Confirm your own obligations with qualified counsel.
+
+## Who the Act treats as responsible
+
+The Act calls the business that decides why and how personal data is used a \*\*Data Fiduciary\*\*. If you collect leads and decide to email them, that is your startup, even when the data sits inside HubSpot, Zoho, Mailchimp or a Google Sheet. The tool provider is usually a \*\*Data Processor\*\*, working on your behalf. The person whose details you hold is the \*\*Data Principal\*\* ([PIB backgrounder on the DPDP Rules](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)).
+
+That split matters because the duties sit with you. Buying a tool with good privacy settings does not move the responsibility to the vendor.
+
+## What changes for your CRM
+
+The Act rests on a short list of principles: consent and transparency, purpose limitation, data minimisation, accuracy, storage limitation, security safeguards and accountability ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). For a CRM, five of them turn into daily habits.
+
+- \*\*Know the purpose of every contact.\*\* A lead who downloaded a pricing guide gave you their email for that guide and related follow-up, not for every newsletter you will ever send.
+- \*\*Record how and when consent was given.\*\* Keep the form, the date and the notice text the person saw. If you cannot show it, treat the consent as unclear.
+- \*\*Make withdrawal easy.\*\* People may withdraw consent at any time. An unsubscribe link that works, and a process to stop sales calls when asked, are the minimum.
+- \*\*Answer rights requests on time.\*\* Individuals can ask to access, correct, update or erase their data, and the Rules require a response within ninety days ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)).
+- \*\*Delete what you no longer need.\*\* Old trade-show lists, bought databases and contacts with no activity for years are risk without value.
+
+## Marketing lists: where most startups are exposed
+
+Three list types cause most of the trouble.
+
+- \*\*Bought or scraped lists.\*\* You usually cannot show that these people agreed to hear from you, for your purpose. The safer course is to stop using them and delete them.
+- \*\*Event and webinar lists.\*\* Registration consent often covers the event itself. Check what the form said before moving these contacts into a general newsletter.
+- \*\*Old customer and lead lists with no source recorded.\*\* Run a re-permission email that asks people to confirm they still want to hear from you, and keep only those who say yes.
+
+The Rules also require a separate consent notice that is clear and explains the specific purpose for which data is collected ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). Look at your lead forms with that in mind: one pre-ticked box that covers sales calls, newsletters and partner offers together is hard to defend.
+
+Commercial calls and SMS to Indian mobile numbers are also governed by TRAI’s telecom commercial communication rules, which have their own registration and preference requirements. Check those separately if you run calling or SMS campaigns.
+
+## A seven-step CRM cleanup you can run now
+
+- \*\*List every place personal data lives.\*\* CRM, email tool, spreadsheets, WhatsApp exports, forms, ad platforms and shared drives.
+- \*\*Tag each list with its source and purpose.\*\* Website form, event, referral, purchase, bought list or unknown.
+- \*\*Remove what you cannot justify.\*\* Delete bought and scraped lists, and archive or delete contacts with no source.
+- \*\*Rewrite your lead forms.\*\* One clear notice per purpose, separate unticked choices for marketing, and a link to your privacy notice.
+- \*\*Make withdrawal work end to end.\*\* Test that an unsubscribe in your email tool also stops sales sequences and WhatsApp follow-ups.
+- \*\*Set a retention rule.\*\* For example, review contacts with no engagement after a fixed period you choose, and delete or re-permission them.
+- \*\*Name one owner and publish a contact point.\*\* The Rules require a clear contact for data queries, such as a designated officer or a Data Protection Officer ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)).
+
+## Where AI and automation fit
+
+Many startups now feed CRM data into AI tools to score leads, write emails or summarise calls. Before you do, check three things: what personal data the tool receives, whether the vendor stores or trains on it, and whether your contract with the vendor covers how they process it on your behalf. Keep a short register of each automation, the data it reads and who reviews its output. If a workflow sends messages automatically, make sure it respects unsubscribes and withdrawn consent.
+
+## Why it is worth doing now
+
+The Act sets penalties of up to ₹250 crore for failing to keep reasonable security safeguards, and up to ₹200 crore each for failing to notify a breach or breaching obligations relating to children ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). Those are maximums, not likely outcomes for a small company, but they show how seriously the law treats data. A clean CRM is also a better sales tool: fewer bounces, better deliverability and lists of people who actually want to hear from you.
+
+If you want an outside view of where personal data flows through your sales and marketing tools, the [AI Opportunity Audit](https://pratikbajoria.com/audit) maps those workflows before anything is automated. You can also rank your workflows yourself with the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard).
+
+## Frequently asked questions
+
+### Does the DPDP Act apply to a small startup?
+
+Yes. The Act applies to digital personal data whatever the size of the business. Extra duties, such as independent audits and impact assessments, apply only to entities notified as Significant Data Fiduciaries.
+
+### Can I keep emailing people who are already on my list?
+
+Only if you can show they agreed to that use, or another lawful basis applies. Where the source or consent is unclear, a re-permission email is the safer route.
+
+### Is my CRM vendor responsible for compliance?
+
+The vendor usually acts as a Data Processor on your behalf. You, as the Data Fiduciary, stay responsible for why and how the data is used, so check the vendor’s contract and security terms.
+
+### How quickly must I respond when someone asks to delete their data?
+
+The Rules require Data Fiduciaries to address requests for access, correction, updating or erasure within ninety days.
+
+### Can I use bought contact lists for cold email?
+
+It is hard to show valid consent for a bought list, for your purpose. Most startups are better off deleting such lists and building their own with clear notices.
+
+## Sources
+
+- [PIB Backgrounder: DPDP Rules, 2025 Notified (17 November 2025)](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+- [Digital Personal Data Protection Act, 2023 (MeitY)](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+- [Digital Personal Data Protection Rules, 2025 (MeitY)](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [India startup operations: a practical 90-day setup blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint)
+- [AI sales workflow automation: a practical lead-to-meeting operating guide](https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide)
+- [What does an AI readiness assessment check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5131,133 +5233,89 @@ Automate data collection and the standard tables first, then add anomaly flags a
 
 ---
 
-# Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely
+# Using AI for Ind AS Research and Disclosure Checklists
 
-> How a CA firm can use AI to remap templates, checklists and client letters from the 1961 Act to the Income-tax Act, 2025 without trusting model-made section numbers.
+> Use AI to find the right Ind AS paragraph, build disclosure checklists and compare peer disclosures. Never let it decide the accounting treatment. A CA’s method.
 
-Canonical: https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely
-Last updated: 2026-11-11
+Canonical: https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists
+Last updated: 2026-11-10
 
-CA insights · 2026-11-11 · 6 min read
+CA insights · 2026-11-10 · 4 min read
 
-How a CA firm can use AI to remap templates, checklists and client letters from the 1961 Act to the Income-tax Act, 2025 without trusting model-made section numbers.
+Ind AS research is one of the places where AI is both most tempting and most dangerous. Tempting, because the standards are long and cross-referenced, and a good assistant can find the relevant paragraph in seconds. Dangerous, because a plausible answer about recognition or measurement can be completely wrong, and the error ends up in audited financial statements.
 
-Key takeaways
+My rule is simple: AI may find, organise and compare. It may not decide the accounting.
 
-- The Income-tax Act, 2025 came into force on 1 April 2026; the Income-tax Rules, 2026 were notified on 20 March 2026 with new forms.
-- Sections fell from 819 to 536 and chapters from 47 to 23; “tax year” replaces “previous year” and “assessment year”.
-- Section 536 keeps the 1961 Act and its procedure for proceedings relating to tax years beginning before 1 April 2026, even if started later.
-- Use the Income Tax Department’s comparison utilities as the source of truth; never let a model choose section numbers.
-- Let AI extract references and redraft templates; keep the mapping, split provisions and which-Act decisions with named people.
+## Who is on Ind AS
 
-Since 1 April 2026 every CA practice in India has been running two income-tax laws at once. Returns, notices and appeals for 2025-26 and earlier years still sit under the Income-tax Act, 1961. Income from 1 April 2026 falls under the Income-tax Act, 2025, with new section numbers, new rules and new forms. Meanwhile the firm’s engagement letters, checklists, notice-reply templates and client emails were mostly written for the old law.
+The [Companies (Indian Accounting Standards) Rules, 2015](https://thc.nic.in/Central%20Governmental%20Rules/Companies%20%28Indian%20Accounting%20Standards%29%20Rules,2015.pdf) brought in Ind AS in phases. From accounting periods beginning on or after 1 April 2016: listed companies and companies in the process of listing with net worth of ₹500 crore or more, and unlisted companies with net worth of ₹500 crore or more, together with their holding, subsidiary, joint venture and associate companies. From 1 April 2017: the remaining listed companies and those in the process of listing, and unlisted companies with net worth of ₹250 crore or more but less than ₹500 crore, again with their group companies.
 
-Remapping all of that is exactly the kind of tedious, high-volume job firms want to hand to an AI tool. It is also the job where a general chatbot is most likely to be confidently wrong. This post sets out a method that uses AI for the volume and keeps the section numbers anchored to the official source.
+Voluntary adoption is irrevocable, and once a company applies Ind AS it continues even if it later falls below the thresholds. That leaves a long tail of mid-sized companies, and the CAs who work with them, who need reliable Ind AS research without a technical accounting team.
 
-## What actually changed, in four facts
+## Where AI is genuinely useful
 
-- **Dates.** Parliament passed the Bill on 12 August 2025, it received the President’s assent on 21 August 2025, and it came into force on 1 April 2026, according to the [PIB release of 1 April 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005&lang=1&reg=3). The Income-tax Rules, 2026 were notified on 20 March 2026, with new forms.
-- **Structure.** Sections fell from 819 to 536 and chapters from 47 to 23, with 39 new tables and 40 new formulas, as [reported by PTI at assent](https://www.thehindu.com/business/Economy/income-tax-act-gets-president-droupadi-murmus-assent/article69965067.ece).
-- **Vocabulary.** “Previous year” and “assessment year” are replaced by a single “tax year”, the twelve months of the financial year starting 1 April (section 3 of the [Act as amended by the Finance Act, 2026](https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf)).
-- **Transition.** Section 536 repeals the 1961 Act but keeps it, and its procedure, for proceedings pending on 1 April 2026 and for proceedings started later, including notices, assessments, penalties and appeals, for any tax year beginning before 1 April 2026.
+Gartner’s [2025 AI in Finance survey](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025) found knowledge management to be the most common finance AI use case, at 49% of adopters. Ind AS research is knowledge management with higher stakes.
 
-The [government’s own explainer](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202593626601.pdf) presents the Act as simplification, not a policy change. For a practice, that means most of the work is re-addressing: the same rule now sits at a different number, sometimes merged or split.
+- Finding the relevant standard and paragraphs for a fact pattern, as a starting point for reading the standard itself.
+- Building a disclosure checklist for a specific company from the standards that apply to it, and marking which items are relevant to its transactions.
+- Comparing a draft note with the checklist and flagging omissions.
+- Comparing disclosures with peers. ICAI’s [CA GPT Industry Forum](https://icai.org/post/prc-icai-unveils-groundbreaking-ca-gpt-platform) integrated annual reports of about 5,000 listed companies for 2023-24 into its member platform, which makes this kind of benchmarking far quicker.
+- Summarising changes between the previous year’s notes and this year’s draft.
 
-## Why a chatbot gets this wrong
+## Where it must not go
 
-General-purpose models learnt Indian tax law from six decades of material on the 1961 Act and comparatively little on the 2025 Act. Ask one for “the new section for 80C” and it may answer correctly (section 123), or it may produce a plausible number from a draft Bill, a blog post or nowhere. Both Acts also use the numbers 1 to 536, so a number can be valid in both and mean different things. A wrong reference in an engagement letter is embarrassing; a wrong reference in a reply to a notice is a problem.
+Recognition, measurement, classification and judgement-heavy areas such as revenue from contracts with multiple obligations, leases, financial instruments, impairment and consolidation need a qualified person reading the standard and the facts. An assistant can describe what a standard says in general; it does not know your contract terms, and it will not reliably flag the exception that changes the answer.
 
-The fix is not to avoid AI. It is to stop asking the model to remember section numbers, and make it look them up instead.
+I would also never accept an AI paragraph reference without opening the standard. References are where general-purpose tools fail most quietly: the paragraph exists but says something different, or belongs to a different standard.
 
-## The source of truth already exists
+## A research method that holds up
 
-The Income Tax Department’s [Income-tax Act, 2025 page](https://www.incometaxindia.gov.in/income-tax-act-20251) has utilities that show a 1961 Act section next to its counterpart in the 2025 Act, and separate ones for Rules 1962 against Rules 2026 and for old forms against new forms. They can be used without logging in. Every mapping in your firm’s templates should trace back to one of these utilities or to the Act text itself, not to a model’s memory or a third-party table.
+- Write the fact pattern first, in your own words, with the key contract terms.
+- Ask the assistant for the relevant standards and paragraphs, not for the answer.
+- Read those paragraphs in the official text, and any related guidance your firm relies on.
+- Form the conclusion yourself, and write a short memo stating facts, analysis and conclusion.
+- Keep the AI interaction in the file as supporting research, clearly labelled.
 
-## A remapping workflow I would actually run
+## Disclosure checklists: the best first use
 
-1. **Inventory.** List every document that cites the Act, Rules or forms: engagement letters, ITR and tax audit checklists, TDS rate charts, notice-reply templates, advance tax reminders, onboarding forms, standard client emails and any prompts your team already uses.
-2. **Extract.** Use AI to pull every statutory reference into one table: document, paragraph, reference as written, and the sentence around it. This is pure extraction and models do it well. Spot-check a sample against the originals.
-3. **Classify by tax year.** Mark each reference as relating to 2025-26 or earlier (stays on the 1961 Act under section 536), 2026-27 onwards (moves to the 2025 Act), or both.
-4. **Map from the official utility.** A person, or a script reading a table built from the CBDT utility, fills in the new section, rule or form. The model does not choose numbers. Flag anything that maps to more than one provision, or to none, for a senior.
-5. **Draft the new wording.** Now let AI rewrite the paragraph using the mapped reference. During the transition, dual references help clients and staff: “section 123 of the Income-tax Act, 2025 (section 80C of the 1961 Act)”. Replace “assessment year” with “tax year” only where the document relates to 2026-27 onwards.
-6. **Review and version.** A named reviewer approves each changed template, the old version is archived, and the mapping table is saved as the working paper.
+If you want one place to start, make it the disclosure checklist. It is structured, it is easy to check against the standards, and an omission found by the checklist is cheap; an omission found by a regulator is not.
 
-Keep client data out of this exercise entirely: it is about templates, not files. Where a template carries client details, strip them first, in line with my [DPDP rubric for CA firms](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric).
-
-Decision rubric for Income-tax Act, 2025 transition work. Evaluation framework only; adapt it to your practice. Not legal advice or benchmark data.
-
-| Task | AI role | Minimum review gate | Stop if |
-| --- | --- | --- | --- |
-| Extract references from templates | Automate | Sample check against originals | Scanned documents have not been OCR-checked |
-| Old-to-new section mapping | Lookup only, from the CBDT utility | Every row cites the utility or Act text | A number came from the model’s memory |
-| Split, merged or omitted provisions | Flag only | Senior reads both texts | The wording, not just the number, has changed |
-| Rewriting template paragraphs | Draft | Reviewer approves each changed template | The draft introduces a reference not in the mapping table |
-| Client explainer emails | Draft | Partner signs off the master version | It promises tax outcomes |
-| Which Act governs a proceeding; grounds of appeal | Human only | Partner decision, recorded | Anyone relies on a tool’s summary of section 536 |
-
-## Where judgement stays human
-
-Three calls should not be delegated. First, which law governs a matter: a reassessment notice issued this year for 2023-24 runs under the 1961 Act and its procedure, by virtue of section 536, even though it is dated after 1 April 2026. Second, whether a provision has changed in substance and not just in number; the Finance Act, 2026 has already amended the new Act, so always read the current text. Third, anything in litigation, where existing grounds and citations stay on the old numbering. The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) describes this as managing risk at the point of use: here, the tool prepares, a person decides, and the decision is written down.
-
-The same thinking applies to the forms. My [tax audit post](https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year) covers the move from Form 3CD to its successor, and the [TDS reconciliation guide](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168) covers the statements side. To roll the remapping out across the firm, use the [90-day pilot structure](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india): one team, one set of templates, then scale.
-
-## Monday-morning checklist
-
-- Name one owner for the firm’s Act 2025 mapping table.
-- Bookmark the CBDT utilities for sections, rules and forms, and ban model-generated section numbers in client documents.
-- Inventory every template that cites the Act, Rules or forms.
-- Tag each reference by tax year: 2025-26 and earlier, 2026-27 onwards, or both.
-- Update engagement letters and advance tax reminders for 2026-27 first; they reach the most clients.
-- Keep litigation files and pending-proceeding templates on 1961 Act references.
-
-For the wider picture of AI in a practice, start from the [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india). To see which compliance work is worth automating first, take the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard), look at the scoped [AI Opportunity Audit](https://pratikbajoria.com/audit), or [book a discovery call](https://pratikbajoria.com/#contact).
+Treat the tool the way ICAI’s [SIA 240](https://internalaudit.icai.org/wp-content/uploads/2026/03/Comp-of-Stnd-on-Internal-Audit-26.pdf) asks internal auditors to treat any tool: validate its outputs against known results before relying on it, document how it was used, and apply professional judgement to everything it produces. Run last year’s approved financial statements through the checklist process first and see whether it finds what your reviewers found. Which assistant you use matters less than this discipline, though I compared the main options in [ChatGPT vs Copilot vs Gemini for a CA firm](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant).
 
 ## Frequently asked questions
 
-### Which income-tax law applies to FY 2025-26 income?
+### Which companies must follow Ind AS?
 
-The Income-tax Act, 1961. Section 536 of the Income-tax Act, 2025 keeps the 1961 Act and its procedure for proceedings relating to any tax year beginning before 1 April 2026, including notices, assessments, penalties and appeals started after that date. Income from 1 April 2026 falls under the 2025 Act.
+Under the Companies (Indian Accounting Standards) Rules, 2015: listed companies and those in the process of listing, unlisted companies with net worth of ₹250 crore or more, and their holding, subsidiary, joint venture and associate companies, applied in phases from 1 April 2016 and 1 April 2017.
 
-### Where can I check the new section number for an old section?
+### Can AI decide an Ind AS accounting treatment?
 
-Use the utilities on the Income Tax Department’s Income-tax Act, 2025 page, which show a 1961 Act section beside its 2025 Act counterpart, with separate utilities for the Rules and the forms. Treat that, and the Act text, as the source of truth rather than a chatbot answer.
+No. It can help find relevant paragraphs and organise research, but recognition, measurement and classification decisions need a qualified person who has read the standard and the facts, documented in a memo.
 
-### Can AI update a CA firm’s templates for the Income-tax Act, 2025?
+### What is ICAI CA GPT?
 
-Yes, for extraction and drafting. AI can list every statutory reference in your templates and rewrite paragraphs once the mapping is fixed. The mapping itself should come from the official utility, and a named reviewer should approve each changed template.
+ICAI’s AI platform for members, launched in July 2024 and free for members. In November 2024 ICAI added an Industry Forum with annual reports of about 5,000 listed companies for 2023-24.
 
-## Keep reading in this topic
+### What is a good first AI use in financial reporting?
 
-Part of [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india).
-
-- [AI for Tax Audit in India: Form 3CD This Year, Form 26 Next Year](https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year)
-- [Drafting Replies to GST and Income Tax Notices With AI Without Losing Control](https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control)
-- [AI for GSTR-9 and GSTR-9C: What a CA Can Automate Before 31 December](https://pratikbajoria.com/blog/2026-11-09-ai-for-gstr-9-and-gstr-9c-what-a-ca-can-automate-before-31-december)
-
-Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-opportunity-audit-for-ca-firms).
+A disclosure checklist built from the standards that apply to the company, used to compare draft notes and flag omissions, validated first against a set of financial statements that has already been reviewed.
 
 ## Sources
 
-- [PIB — Income-tax Act, 2025 comes into force from today (1 April 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005&lang=1&reg=3)
-- [Income Tax Department — Income-tax Act, 2025 page with section, rules and forms comparison utilities](https://www.incometaxindia.gov.in/income-tax-act-20251)
-- [Income Tax Department — Income-tax Act, 2025 as amended by the Finance Act, 2026 (sections 3 and 536)](https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf)
-- [PIB — The Income Tax Act, 2025: Reshaping Tax Framework (3 September 2025)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202593626601.pdf)
-- [The Hindu (PTI) — Income Tax Act gets President Droupadi Murmu’s assent (22 August 2025)](https://www.thehindu.com/business/Economy/income-tax-act-gets-president-droupadi-murmus-assent/article69965067.ece)
-- [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Companies (Indian Accounting Standards) Rules, 2015 (Gazette text)](https://thc.nic.in/Central%20Governmental%20Rules/Companies%20%28Indian%20Accounting%20Standards%29%20Rules,2015.pdf)
+- [ICAI: CA GPT platform press release (25 November 2024)](https://icai.org/post/prc-icai-unveils-groundbreaking-ca-gpt-platform)
+- [Gartner: Finance AI adoption remains steady in 2025 (press release)](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025)
+- [ICAI Internal Audit Standards Board: Compendium of Standards on Internal Audit, 2026 (SIA 240, Use of Tools)](https://internalaudit.icai.org/wp-content/uploads/2026/03/Comp-of-Stnd-on-Internal-Audit-26.pdf)
 
-*Disclaimer: this article is general educational commentary from implementation work. It is not tax or legal advice. Section numbers, rules and forms under the Income-tax Act, 2025 are being amended and clarified; verify every reference against the official utilities and the current Act text, and take professional advice before relying on it in a filing, notice reply or appeal.*
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
 
 *Educational content; not financial, investment, or legal advice.*
 
 ## Related
-- [DPDP rubric for CA firms](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric)
-- [tax audit post](https://pratikbajoria.com/blog/2026-10-09-ai-for-tax-audit-in-india-form-3cd-this-year-form-26-next-year)
-- [TDS reconciliation guide](https://pratikbajoria.com/blog/2026-10-13-using-ai-for-tds-reconciliation-in-indian-ca-firms-from-26as-to-form-168)
-- [90-day pilot structure](https://pratikbajoria.com/blog/2026-10-07-how-to-run-a-90-day-ai-pilot-in-a-ca-firm-in-india)
-- [AI for Chartered Accountants in India hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
-- [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
-- [AI Opportunity Audit](https://pratikbajoria.com/audit)
-- [Drafting Replies to GST and Income Tax Notices With AI Without Losing Control](https://pratikbajoria.com/blog/2026-10-12-drafting-replies-to-gst-and-income-tax-notices-with-ai-without-losing-control)
+- [AI for Chartered Accountants in India: the implementation hub](https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india)
+- [ChatGPT vs Copilot vs Gemini for a CA firm](https://pratikbajoria.com/blog/2026-10-05-chatgpt-vs-copilot-vs-gemini-how-a-ca-firm-in-india-should-choose-an-ai-assistant)
+- [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
+- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -5266,7 +5324,7 @@ Also useful: [AI Opportunity Audit for CA firms](https://pratikbajoria.com/ai-op
 
 This file is capped at about 450k characters. 61 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
-- [Using AI for Ind AS Research and Disclosure Checklists](https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists.md)
+- [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely.md)
 - [AI for GSTR-9 and GSTR-9C: What a CA Can Automate Before 31 December](https://pratikbajoria.com/blog/2026-11-09-ai-for-gstr-9-and-gstr-9c-what-a-ca-can-automate-before-31-december.md)
 - [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md)
