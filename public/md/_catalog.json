@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-26",
-  "count": 104,
+  "generated": "2026-12-27",
+  "count": 105,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7344
+      "tokens": 7445
     },
     {
       "path": "/startup-operations",
@@ -643,6 +643,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme",
+      "url": "https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme.md",
+      "title": "How Do You Automate Purchase Order to Payment in a Manufacturing MSME?",
+      "summary": "A plain guide for manufacturing owners: which steps from purchase order to payment can be automated, where a person must still approve, and how to keep payments to micro and small suppliers inside the 45-day limit.",
+      "section": "posts",
+      "lastModified": "2026-12-27",
+      "tokens": 2587
     },
     {
       "path": "/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists",
