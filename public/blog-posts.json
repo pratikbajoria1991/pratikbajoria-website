@@ -63,7 +63,8 @@
           "Rate increases over the PO price.",
           "Partial or rejected deliveries.",
           "Every payment run, approved by someone other than the person who prepared it."
-        ]
+        ],
+        "bulletsLast": true
       },
       {
         "heading": "Step 5: Schedule payments by due date, with the 45-day rule built in",
@@ -79,7 +80,8 @@
         ],
         "after": [
           "This is general information, not tax or legal advice. Confirm how these rules apply to your business with your own tax adviser."
-        ]
+        ],
+        "bulletsLast": true
       },
       {
         "heading": "What tools do you need?",

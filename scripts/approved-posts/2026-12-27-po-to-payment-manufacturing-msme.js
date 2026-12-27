@@ -44,6 +44,7 @@ module.exports = {
     },
     {
       heading: 'Step 4: Send only the exceptions to a person',
+      bulletsLast: true,
       paragraphs: [
         'The aim is not to remove people. It is to make sure they spend their time on the 10 or 20 invoices that need judgement, not on the hundreds that match. Each exception should show the PO, the GRN and the invoice side by side, with the difference highlighted, and a clear owner: purchase for rate differences, stores for quantity, accounts for tax.',
         'Keep a person in the loop for:'
@@ -57,6 +58,7 @@ module.exports = {
     },
     {
       heading: 'Step 5: Schedule payments by due date, with the 45-day rule built in',
+      bulletsLast: true,
       paragraphs: [
         'Once an invoice is matched, the system should calculate its due date and put it into a weekly payment proposal. For most suppliers, that is your agreed credit period. For micro and small enterprises, the law sets an outer limit.',
         'Under the MSMED Act, 2006, a buyer has to pay a micro or small supplier by the date agreed in writing, which cannot be more than 45 days from the day the goods or services are accepted (or deemed accepted). Where there is no written agreement, the period is shorter. Late payment carries compound interest at three times the bank rate notified by the Reserve Bank ([MSMED Act, 2006][1]). The Government also notes that companies whose payments to these suppliers go beyond 45 days must file a half-yearly return with the Ministry of Corporate Affairs, and that the income-tax deduction for such purchases is allowed only when payment is actually made ([PIB, Ministry of MSME][2]). That income-tax rule, earlier section 43B(h), continues under the Income-tax Act, 2025, which has applied from 1 April 2026 ([Income Tax Department][3]).',
