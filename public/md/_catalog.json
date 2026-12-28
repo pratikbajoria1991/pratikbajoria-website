@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-28",
-  "count": 107,
+  "count": 108,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7657
+      "tokens": 7735
     },
     {
       "path": "/startup-operations",
@@ -663,6 +663,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company",
+      "url": "https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company.md",
+      "title": "Who Should Own AI in a 50 to 500 Person Company?",
+      "summary": "A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.",
+      "section": "posts",
+      "lastModified": "2026-12-28",
+      "tokens": 2344
     },
     {
       "path": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme",
