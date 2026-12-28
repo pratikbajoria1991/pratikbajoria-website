@@ -2,7 +2,7 @@
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
   "generated": "2026-12-28",
-  "count": 106,
+  "count": 107,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7538
+      "tokens": 7657
     },
     {
       "path": "/startup-operations",
@@ -485,6 +485,16 @@
       "tokens": 3924
     },
     {
+      "path": "/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets",
+      "url": "https://pratikbajoria.com/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets.md",
+      "title": "Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research",
+      "summary": "A CA's plain guide to ten tools for Indian founders, small businesses and CA firms, covering communities, funnels, follow-ups, voice, presentations, SEO, tax filing, market charts and books.",
+      "section": "posts",
+      "lastModified": "2026-12-28",
+      "tokens": 6053
+    },
+    {
       "path": "/blog/ai-controls-checklist-ca-firms-india",
       "url": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india",
       "markdown": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india.md",
@@ -551,8 +561,8 @@
       "title": "Best AI Tools for Chartered Accountants and Finance Professionals",
       "summary": "A CA-led selection framework: map five recurring jobs, score control gates 1–5, and only keep tools that reduce review time without weakening evidence.",
       "section": "posts",
-      "lastModified": "2026-10-07",
-      "tokens": 3350
+      "lastModified": "2026-12-28",
+      "tokens": 3497
     },
     {
       "path": "/blog/best-business-planning-software-ca-review",
