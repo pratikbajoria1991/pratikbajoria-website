@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-27",
-  "count": 105,
+  "generated": "2026-12-28",
+  "count": 106,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7445
+      "tokens": 7538
     },
     {
       "path": "/startup-operations",
@@ -475,6 +475,16 @@
       "tokens": 4257
     },
     {
+      "path": "/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric",
+      "url": "https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric.md",
+      "title": "AI for Payroll Compliance in Indian CA Firms: A CA’s Decision Rubric for Salary TDS, PF and ESI",
+      "summary": "How a CA firm in India can decide what AI may prepare, check or never touch in client payroll compliance, with a decision rubric for salary TDS, PF and ESI.",
+      "section": "posts",
+      "lastModified": "2026-12-28",
+      "tokens": 3924
+    },
+    {
       "path": "/blog/ai-controls-checklist-ca-firms-india",
       "url": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india",
       "markdown": "https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india.md",
@@ -491,8 +501,8 @@
       "title": "AI for Chartered Accountants in India: A Practical Implementation Hub",
       "summary": "Hub on AI for chartered accountants in India: which workflows to start with, client-data controls, human review, and how an AI consultant for CA firms works.",
       "section": "posts",
-      "lastModified": "2026-12-25",
-      "tokens": 9801
+      "lastModified": "2026-12-28",
+      "tokens": 9993
     },
     {
       "path": "/blog/ai-for-chartered-accountants-practical-use-cases-and-controls",

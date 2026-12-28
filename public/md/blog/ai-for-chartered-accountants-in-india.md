@@ -3,7 +3,7 @@
 > AI for chartered accountants in India: a practical map for CA firms on which workflows to start with, client-data controls, human review and pilots.
 
 Canonical: https://pratikbajoria.com/blog/ai-for-chartered-accountants-in-india
-Last updated: 2026-12-25
+Last updated: 2026-12-28
 
 CA insights · 2026-09-25 · Updated 11 November 2026 · 8 min read
 
@@ -155,6 +155,8 @@ Once the rules are agreed, partners usually ask which assistant to license. My v
 
 The next question is whether to buy a product, configure that assistant or write your own tool. I score one task at a time in [build vs buy AI for CA firms in India](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build). Ownership after launch matters more than the first version.
 
+Payroll is a monthly compliance cycle many practices run for clients, and it combines salary TDS, provident fund and ESI on records that identify each employee. AI can standardise inputs, compare months and list reconciliation differences, while the calculations stay in payroll software and filing stays with a named person. Read [how a CA firm can use AI for payroll compliance](https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric) for a task-by-task decision rubric and a Monday-morning checklist.
+
 ## Client personal data under the DPDP Act
 
 Before any assistant touches salary registers, KYC or individual tax files, decide whether the firm is acting as Data Fiduciary or Data Processor on that engagement, read the vendor’s data terms, and put masking, firm-managed accounts, logs and breach escalation in place. Most operational obligations in the DPDP Rules, 2025 commence in May 2027. I have set out an eight-axis scoring rubric and a Monday checklist in [DPDP Act and AI in CA Firms in India: A Client-Data Decision Rubric](https://pratikbajoria.com/blog/2026-10-19-dpdp-act-and-ai-in-ca-firms-in-india-a-client-data-decision-rubric).
@@ -204,6 +206,7 @@ Use this as the index. The first list covers running a CA practice with AI; the 
 
 ### Tax, audit and GST workflows
 
+- [AI for Payroll Compliance in Indian CA Firms: A CA’s Decision Rubric for Salary TDS, PF and ESI](https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric)
 - [Build vs Buy AI for CA Firms in India: When to Buy, Configure or Build](https://pratikbajoria.com/blog/2026-12-23-build-vs-buy-ai-for-ca-firms-in-india-when-to-buy-configure-or-build)
 - [AI Vendor Due Diligence for CA Firms in India: A Partner’s Decision Rubric Before Buying Software](https://pratikbajoria.com/blog/2026-12-21-ai-vendor-due-diligence-for-ca-firms-in-india-a-partners-decision-rubric)
 - [AI for Budgeting and Rolling Forecasts in Indian Mid-Market Companies: A CA’s Decision Rubric for FY 2027-28](https://pratikbajoria.com/blog/2026-12-14-ai-for-budgeting-and-rolling-forecasts-in-indian-mid-market-companies-a-cas-decision-rubric)

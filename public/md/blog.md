@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [AI for Payroll Compliance in Indian CA Firms: A CA’s Decision Rubric for Salary TDS, PF and ESI](https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric) - How a CA firm in India can decide what AI may prepare, check or never touch in client payroll compliance, with a decision rubric for salary TDS, PF and ESI.
 - [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme) - A plain guide for manufacturing owners: which steps from purchase order to payment can be automated, where a person must still approve, and how to keep payments to micro and small suppliers inside the 45-day limit.
 - [What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?](https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists) - What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.
 - [How Can Real Estate Developers Use AI to Qualify Site-Visit Leads?](https://pratikbajoria.com/blog/2026-12-25-how-can-real-estate-developers-use-ai-to-qualify-site-visit-leads) - A practical guide for Indian developers: use AI to sort enquiries before a site visit, keep a person in charge of booking and pricing, and check RERA, TRAI and DPDP rules first.
