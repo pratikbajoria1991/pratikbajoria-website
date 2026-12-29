@@ -164,7 +164,7 @@ function buildPost(t, date, slot = null) {
     content,
     intro: t.intro,
     ...(Array.isArray(t.takeaways) && t.takeaways.length ? { takeaways: t.takeaways.map(String) } : {}),
-    sections: t.sections.map((s) => ({ heading: s.heading, paragraphs: s.paragraphs || [], bullets: s.bullets || [], ...(Array.isArray(s.after) && s.after.length ? { after: s.after } : {}) })),
+    sections: t.sections.map((s) => ({ heading: s.heading, paragraphs: s.paragraphs || [], bullets: s.bullets || [], ...(s.bulletsLast ? { bulletsLast: true } : {}), ...(Array.isArray(s.after) && s.after.length ? { after: s.after } : {}) })),
     faq: t.faq.map((f) => ({ q: f.q, a: f.a })),
     related: t.related.map((r) => ({ title: r.title, url: r.url })),
     keywords: t.keywords.slice(0, 6),
