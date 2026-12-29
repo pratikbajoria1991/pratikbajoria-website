@@ -40,7 +40,8 @@
         ],
         "after": [
           "This is general information, not legal advice. Confirm your obligations with your own counsel."
-        ]
+        ],
+        "bulletsLast": true
       },
       {
         "heading": "Step 2: Build an approved content library first",
