@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely) - AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
 - [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company) - A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.
 - [Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research](https://pratikbajoria.com/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets) - Ten tools for selling courses, building funnels, keeping up with clients, making voiceovers and decks, tracking SEO, filing income tax and following markets: who each one suits, where it falls short, and what to check before you pay.
 - [AI for Payroll Compliance in Indian CA Firms: A CA’s Decision Rubric for Salary TDS, PF and ESI](https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric) - How a CA firm in India can decide what AI may prepare, check or never touch in client payroll compliance, with a decision rubric for salary TDS, PF and ESI.

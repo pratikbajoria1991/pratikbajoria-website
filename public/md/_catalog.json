@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-28",
-  "count": 108,
+  "generated": "2026-12-29",
+  "count": 109,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7735
+      "tokens": 7824
     },
     {
       "path": "/startup-operations",
@@ -663,6 +663,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely",
+      "url": "https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely.md",
+      "title": "How Can a Professional Services Firm Draft Proposals with AI Safely?",
+      "summary": "AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.",
+      "section": "posts",
+      "lastModified": "2026-12-29",
+      "tokens": 2302
     },
     {
       "path": "/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company",

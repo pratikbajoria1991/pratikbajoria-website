@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-28
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-29
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely) - AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
 - [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company) - A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.
 - [Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research](https://pratikbajoria.com/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets) - Ten tools for selling courses, building funnels, keeping up with clients, making voiceovers and decks, tracking SEO, filing income tax and following markets: who each one suits, where it falls short, and what to check before you pay.
 - [AI for Payroll Compliance in Indian CA Firms: A CA’s Decision Rubric for Salary TDS, PF and ESI](https://pratikbajoria.com/blog/2026-12-28-ai-for-payroll-compliance-in-indian-ca-firms-a-cas-decision-rubric) - How a CA firm in India can decide what AI may prepare, check or never touch in client payroll compliance, with a decision rubric for salary TDS, PF and ESI.
@@ -2336,6 +2337,122 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# How Can a Professional Services Firm Draft Proposals with AI Safely?
+
+> AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely
+Last updated: 2026-12-29
+
+AI leadership · 2026-12-29 · 5 min read
+
+A professional services firm can draft proposals with AI safely if it treats AI as a first-draft writer, not an author. Let AI assemble the structure, reuse approved boilerplate and summarise the client’s brief. Keep four things with a named person: what client information goes into the tool, the scope and price, every factual claim about your firm, and the final sign-off before the proposal is sent.
+
+## Why proposals are a good place to start, and a risky one
+
+Proposals are repetitive. Most firms rewrite the same firm overview, methodology, team bios and terms for every pitch, then spend real effort only on the scope and the price. That makes them a natural first AI workflow: the inputs are mostly documents you already own, and a person reviews every output before a client sees it.
+
+The risk is that a proposal is a promise. Once it goes out, it can shape the contract, the client’s expectations and your liability. Generative AI tools can produce text that sounds right and is wrong. NIST’s Generative AI Profile describes this as confabulation, where systems “generate and confidently present erroneous or false content in response to prompts” ([NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)). In a proposal, that can mean an invented case study, a credential nobody holds or a timeline your team never agreed to.
+
+## Step 1: Decide what client information the tool may see
+
+An RFP or brief often contains personal data and confidential business details: names, contact details, staff numbers, financials, sometimes health or HR context. Before anyone pastes a brief into an AI tool, set a simple rule for which tools are approved and what may go into them.
+
+- Use a business or enterprise AI plan whose terms say your inputs are not used to train the provider’s models.
+- Remove names and contact details from the brief before drafting, unless the tool is approved for that data.
+- Keep the client’s own documents in your document system, and give the AI only the extracts it needs.
+- Check the client’s NDA or RFP terms. Some forbid sharing their material with third-party tools.
+
+The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025, with an eighteen-month period for phased compliance, and they expect data fiduciaries to keep reasonable security safeguards ([PIB DPDP Rules backgrounder](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). For proposal work, that points to a few practical habits:
+
+This is general information, not legal advice. Confirm your obligations with your own counsel.
+
+## Step 2: Build an approved content library first
+
+AI drafts are only as good as what you feed them. Before automating anything, collect the content your firm has already approved: firm overview, service descriptions, methodology, team bios, standard terms, and case studies the clients have agreed you may cite.
+
+Tell the AI to draft only from this library and the client’s brief, and to mark any sentence it could not source from them. That single instruction removes most invented claims, because the reviewer can see at a glance which lines need checking.
+
+## Step 3: Let AI do the assembly work
+
+With the library in place, AI is useful for the slow, low-judgement parts of a proposal:
+
+- Summarising a long RFP into requirements, evaluation criteria and deadlines.
+- Building a compliance matrix that maps each client requirement to a section of your response.
+- Pulling the right boilerplate and adjusting it to the client’s industry and wording.
+- Drafting the executive summary from the scope your team has already agreed.
+- Checking the draft for missing sections, inconsistent names and tone.
+
+## Step 4: Keep scope, price and promises with a person
+
+Some parts of a proposal should never be generated and accepted as they are. The person who will run the engagement should write or approve:
+
+- The scope, assumptions and exclusions.
+- The fee, payment terms and any discount.
+- Timelines and named team members, after checking they are available.
+- Any claim about outcomes, savings or results. If you cannot back it with a client-approved case study, leave it out.
+- Statements about licences, registrations or professional qualifications, which only the person holding them can confirm.
+
+India’s AI Governance Guidelines, unveiled by MeitY on 5 November 2025, call for human-centric, transparent and accountable use of AI ([MeitY AI Governance Guidelines](https://pib.gov.in/PressReleasePage.aspx?PRID=2186639)). For a proposal, accountability is simple: a named partner or director signs off, and their name is recorded against the version that was sent.
+
+## Step 5: Run a pre-send checklist
+
+Before any AI-assisted proposal leaves the firm, the reviewer confirms:
+
+- Every factual claim about the firm traces back to the approved library.
+- No other client’s name, data or pricing appears anywhere, including in file properties and comments.
+- Scope, fee and timeline match what the engagement lead approved.
+- The client’s requirements in the compliance matrix are all answered.
+- Disclosure of AI use matches what the client’s RFP or your own policy requires.
+
+Keep the final version and the reviewer’s name. If a dispute ever comes up, you will want to show who approved what.
+
+## How to start in two weeks
+
+Pick one proposal type you write often, such as a standard advisory engagement or a retainer renewal. Build its content library, write the drafting instructions, and run the next three proposals through the new workflow with a full manual review. Track how long each draft took and how many lines the reviewer had to change. If the edits fall and no wrong claims slip through, extend it to the next proposal type.
+
+You can rank proposal drafting against your other workflows with the [free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard). For an outside view of where AI fits in your firm, the [AI Opportunity Audit](https://pratikbajoria.com/audit) is the first step, and the [guide to starting AI implementation](https://pratikbajoria.com/how-to-start-ai-implementation) explains how to choose the first workflow.
+
+## Frequently asked questions
+
+### Can AI write a full client proposal on its own?
+
+It can produce a full first draft, but it should not send one. Scope, price, timelines and claims about your firm need a person to write or approve them, because AI tools can present wrong information confidently.
+
+### Is it safe to paste an RFP into ChatGPT or Claude?
+
+Only if the tool is approved by your firm for that data and the client’s terms allow it. Use a business plan that does not train on your inputs, and remove personal details you do not need for drafting.
+
+### How do you stop AI from inventing case studies or credentials?
+
+Give it an approved content library, instruct it to draft only from that library and the client’s brief, and ask it to flag any sentence it could not source. The reviewer then checks every flagged line.
+
+### Should a firm tell clients it used AI to draft a proposal?
+
+Follow the client’s RFP terms and your own written policy. Some clients ask for disclosure. Whatever you decide, a named person at your firm remains responsible for every word that goes out.
+
+### Which part of proposal work should a firm automate first?
+
+RFP summaries and compliance matrices are usually the safest start. They save reading time, they are easy to check against the source, and they do not commit the firm to anything.
+
+## Sources
+
+- [NIST AI 600-1: Artificial Intelligence Risk Management Framework, Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+- [PIB Backgrounder: Digital Personal Data Protection Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+- [PIB: MeitY unveils India AI Governance Guidelines (5 November 2025)](https://pib.gov.in/PressReleasePage.aspx?PRID=2186639)
+
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [What Should an AI Automation Proposal Include Before You Sign It?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
+- [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company)
+- [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5258,111 +5375,11 @@ Those actions need risk-based controls. Start with drafts or recommendations, re
 
 ---
 
-# AI Workflow Automation Across Business Functions: A Practical Selection Framework
-
-> A practical way to compare sales, customer service, operations and finance workflows before choosing an AI automation pilot, with measures and review gates.
-
-Canonical: https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework
-Last updated: 2026-12-10
-
-AI workflow automation · 2026-12-10 · 5 min read
-
-“Where should we use AI first?” is usually asked as a tool question. It is a workflow question. The same model can draft a sales reply, classify a service request or extract a field from an invoice, but the business value and the cost of a wrong answer differ sharply by process.
-
-This framework is for owners and functional leaders comparing opportunities across sales, customer service, operations, people processes and finance. It helps a team choose one bounded pilot, define what a person must review, and decide in advance what evidence would justify expanding it.
-
-## Start with the work, not the department
-
-Write down the task as it happens today: what starts it, which records are used, what decision or output is produced, who checks it, and where exceptions go. “Automate customer service” is too broad. “Classify incoming order-status messages, retrieve the current order state, draft a response, and route exceptions to an agent” is testable.
-
-The OECD’s overview of AI adoption by SMEs distinguishes functional use from wider cross-functional adoption.[AI adoption by SMEs](https://www.oecd.org/en/publications/ai-adoption-by-small-and-medium-sized-enterprises_426399c1-en.html) That is a useful reminder: a practical first deployment usually improves one owned task before the company connects systems across departments.
-
-## Compare candidates on six buyer-relevant questions
-
-Score each candidate against those questions using evidence from your own process. Do not give a workflow a high score just because the AI demonstration looks impressive. OECD’s SME-function examples cover applications such as customer work, administration and operational analysis; the appropriate first use still depends on the inputs, controls and capability a particular business has.[OECD SME digital transformation](https://www.oecd.org/en/publications/the-digital-transformation-of-smes_bdb9256a-en/full-report/component-9.html)
-
-- Volume: how often does the task occur, and is the workload steady enough to measure?
-- Repeatability: do staff follow a recognisable sequence, or does each case require fresh judgement?
-- Inputs: are the source records accessible, current, and permitted for the proposed tool?
-- Failure cost: what happens if the output is wrong, late, incomplete or sent to the wrong person?
-- Reviewability: can a named employee spot a bad result before it affects a customer, payment or filing?
-- Ownership: who can maintain the process, monitor exceptions and stop it if performance degrades?
-
-## Pick a first workflow with a reversible output
-
-A strong first pilot produces a draft, classification, summary or recommendation that a person can check before an external or financial action. Examples include drafting a response from approved product information, routing a support request, extracting fields from a supplier document, or preparing a weekly exception list.
-
-Avoid starting with a task where the system can independently approve a refund, commit a discount, change employee status, release a payment or make a compliance decision. Keep those decisions with an authorised person until the organisation has evidence, controls and a clear accountability model.
-
-## Set the baseline and stop rule before building
-
-Choose one primary measure that represents the problem: median handling time, time to first response, rework per case, exception rate, backlog age or cost per completed item. Record a baseline from real work and specify the measurement window. Add a quality measure too; a faster process that increases incorrect replies or unresolved exceptions is not an improvement.
-
-Write down the conditions for continuing, changing or stopping the pilot. For example: continue only if handling time improves without a material increase in errors, and every high-risk exception reaches the assigned reviewer. The NIST AI Risk Management Framework organises risk work around GOVERN, MAP, MEASURE and MANAGE, which supports treating oversight and monitoring as part of implementation rather than launch-day paperwork.[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-
-## Put the human and data controls into the workflow
-
-India’s AI Governance Guidelines describe a principles-based and risk-proportionate approach.[India AI Governance Guidelines](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639) For an operating team, the practical translation is to match review depth to impact: a draft internal summary needs a different gate from a customer commitment or a finance instruction.
-
-- Use only the minimum data needed for the task and confirm the tool and account are approved for that data.
-- Show the source record or evidence alongside an AI-generated answer where practical.
-- Route low-confidence, missing-data and policy-sensitive cases to a named reviewer.
-- Keep a record of the output, reviewer decision, correction and final action.
-- Assign a process owner who can pause the automation and review its performance.
-
-## A simple 30-day evaluation sequence
-
-The sequence is a planning template, not a promise that every integration can be delivered in a month. Data access, security review, vendor approval and system dependencies can extend it. If you need a cross-functional shortlist, the [AI Opportunity Scorecard](https://pratikbajoria.com/scorecard) is a free starting point; the [AI Opportunity Audit](https://pratikbajoria.com/audit) maps workflows and turns a selected use case into a scoped 90-day roadmap.
-
-- Days 1–5: document the current process, collect a baseline and choose a small set of representative cases.
-- Days 6–10: configure the workflow in a sandbox or shadow mode; compare its outputs with the existing process.
-- Days 11–20: let a small group use it with human approval on every consequential output; log corrections and exceptions.
-- Days 21–30: compare the agreed measures, interview users, document failure modes and make a continue, revise or stop decision.
-
-## Frequently asked questions
-
-### Which business function should automate first with AI?
-
-Choose the specific workflow with repeatable work, accessible and approved inputs, measurable friction, a tolerable failure cost and a named human reviewer. Compare workflows across functions rather than selecting a department by trend.
-
-### What is a good first AI automation pilot?
-
-A bounded task that produces a draft, classification or exception list for a person to review before consequential action. Set a baseline and quality measure before deployment.
-
-### How do I measure whether AI workflow automation works?
-
-Track a baseline and one main outcome such as handling time, backlog age or rework, alongside a quality or risk measure. Decide in advance what results mean continue, revise or stop.
-
-### Should AI automation make decisions without human review?
-
-Not by default. Keep consequential customer, payment, employment and compliance decisions with an authorised person until the business has validated the system, designed suitable controls and assigned accountability.
-
-## Sources
-
-- [OECD: AI Adoption by Small and Medium-Sized Enterprises (2025)](https://www.oecd.org/en/publications/ai-adoption-by-small-and-medium-sized-enterprises_426399c1-en.html)
-- [OECD: The Digital Transformation of SMEs — business applications of AI across SME functions](https://www.oecd.org/en/publications/the-digital-transformation-of-smes_bdb9256a-en/full-report/component-9.html)
-- [NIST: AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-- [PIB: MeitY unveils the India AI Governance Guidelines (5 November 2025)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186639)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [Workflow automation with AI for mid-market firms](https://pratikbajoria.com/workflow-automation-with-ai-for-mid-market)
-- [Free AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
-- [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
-- [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
-- [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 66 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 67 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework.md)
 - [Auditing a Client That Uses AI: How a CA Tests Internal Financial Controls](https://pratikbajoria.com/blog/2026-11-30-auditing-a-client-that-uses-ai-how-a-ca-tests-internal-financial-controls.md)
 - [AI for Vendor Reconciliation in India: A CA’s Method for Year-End Balance Confirmations](https://pratikbajoria.com/blog/2026-11-23-ai-for-vendor-reconciliation-in-india-a-cas-method-for-year-end-balance-confirmations.md)
 - [Advance Tax by 15 December 2026: How a CA Firm Can Use AI Without Getting the Estimate Wrong](https://pratikbajoria.com/blog/2026-11-16-advance-tax-by-15-december-2026-how-a-ca-firm-can-use-ai-without-getting-the-estimate-wrong.md)

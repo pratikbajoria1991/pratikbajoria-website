@@ -110,6 +110,7 @@ Pratik works from India with business leaders in India, the United States, the U
 
 ## AI implementation, finance and operations
 
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely.md): AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
 - [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company.md): A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.
 - [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme.md): A plain guide for manufacturing owners: which steps from purchase order to payment can be automated, where a person must still approve, and how to keep payments to micro and small suppliers inside the 45-day limit.
 - [What Does the DPDP Act Mean for a Startup’s CRM and Marketing Lists?](https://pratikbajoria.com/blog/2026-12-26-what-does-the-dpdp-act-mean-for-a-startup-s-crm-and-marketing-lists.md): What the DPDP Act and Rules mean for a startup’s CRM, email lists and lead forms, and a seven-step cleanup founders can run before the phased deadlines.
