@@ -95,4 +95,5 @@ It can be, if the tool keeps the original image, shows its extracted fields for 
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
+- [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme)
 - [All articles](https://pratikbajoria.com/blog)

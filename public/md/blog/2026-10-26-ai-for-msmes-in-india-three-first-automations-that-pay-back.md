@@ -76,4 +76,5 @@ It can draft specific, timely reminders from the ageing report for a person to a
 - [AI finance automation roadmap for CFOs and controllers](https://pratikbajoria.com/blog/2026-10-04-ai-finance-automation-roadmap-for-cfos-and-controllers)
 - [How to build a monthly business dashboard](https://pratikbajoria.com/blog/how-to-build-a-monthly-business-dashboard)
 - [The AI Opportunity Audit: a scoped 90-day map](https://pratikbajoria.com/audit)
+- [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme)
 - [All articles](https://pratikbajoria.com/blog)

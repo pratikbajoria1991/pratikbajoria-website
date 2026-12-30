@@ -112,4 +112,5 @@ Stop when, after full costs, there is no clear gain over the baseline by day 90,
 - [What should an AI automation proposal include before you sign it?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
 - [How do you know finance AI will pay for itself before you buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy)
 - [The Monday morning test for any AI workflow](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow)
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
 - [All articles](https://pratikbajoria.com/blog)

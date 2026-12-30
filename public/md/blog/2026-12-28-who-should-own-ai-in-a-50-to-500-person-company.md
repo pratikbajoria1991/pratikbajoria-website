@@ -98,4 +98,6 @@ Keeps the tool and workflow register, reviews results against baselines, approve
 - [AI governance for mid-market teams who do not have a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
 - [Managed AI transformation: when is it better than a one-off AI project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check)
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely)
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
 - [All articles](https://pratikbajoria.com/blog)

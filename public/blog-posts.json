@@ -455,6 +455,14 @@
       {
         "title": "What Does an AI Readiness Assessment Check?",
         "url": "/blog/2026-12-23-what-does-an-ai-readiness-assessment-check"
+      },
+      {
+        "title": "How Can a Professional Services Firm Draft Proposals with AI Safely?",
+        "url": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely"
+      },
+      {
+        "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
+        "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
       }
     ],
     "keywords": [
@@ -1889,6 +1897,10 @@
       {
         "title": "The Monday morning test for any AI workflow",
         "url": "/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow"
+      },
+      {
+        "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
+        "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
       }
     ],
     "keywords": [
@@ -2220,6 +2232,10 @@
       {
         "title": "Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?",
         "url": "/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits"
+      },
+      {
+        "title": "How Do You Automate Purchase Order to Payment in a Manufacturing MSME?",
+        "url": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme"
       }
     ],
     "keywords": [
@@ -2397,6 +2413,10 @@
       {
         "title": "How Do You Measure ROI on an AI Workflow in the First 90 Days?",
         "url": "/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days"
+      },
+      {
+        "title": "How Can a Professional Services Firm Draft Proposals with AI Safely?",
+        "url": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely"
       }
     ],
     "keywords": [
@@ -3143,6 +3163,10 @@
       {
         "title": "Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?",
         "url": "/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits"
+      },
+      {
+        "title": "How Do You Automate Purchase Order to Payment in a Manufacturing MSME?",
+        "url": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme"
       }
     ],
     "keywords": [
@@ -5539,6 +5563,10 @@
       {
         "title": "The AI Opportunity Audit: a scoped 90-day map",
         "url": "/audit"
+      },
+      {
+        "title": "How Do You Automate Purchase Order to Payment in a Manufacturing MSME?",
+        "url": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme"
       }
     ],
     "keywords": [
@@ -7994,7 +8022,13 @@
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
     "seoTitle": "Best AI Course for Chartered Accountants in India (2026)",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-22",
+    "related": [
+      {
+        "title": "Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research",
+        "url": "/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets"
+      }
+    ]
   },
   {
     "id": "2026-10-07-will-ai-replace-chartered-accountants-in-india",
@@ -8138,7 +8172,13 @@
     "affiliate": {
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
-    "seoTitle": "ChatGPT, Copilot or Gemini for a CA Firm in India?"
+    "seoTitle": "ChatGPT, Copilot or Gemini for a CA Firm in India?",
+    "related": [
+      {
+        "title": "Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research",
+        "url": "/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets"
+      }
+    ]
   },
   {
     "id": "2026-09-30-ai-for-audit-working-papers-in-india-what-a-ca-should-automate-and-what-must-stay-human",
@@ -8556,7 +8596,13 @@
     "affiliate": {
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
-    "seoTitle": "AI Governance Without a Chief AI Officer"
+    "seoTitle": "AI Governance Without a Chief AI Officer",
+    "related": [
+      {
+        "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
+        "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
+      }
+    ]
   },
   {
     "id": "2026-09-17-the-finance-function-is-ai-s-highest-roi-starting-point",

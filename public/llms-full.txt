@@ -3041,6 +3041,8 @@ Keeps the tool and workflow register, reviews results against baselines, approve
 - [AI governance for mid-market teams who do not have a Chief AI Officer](https://pratikbajoria.com/blog/2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer)
 - [Managed AI transformation: when is it better than a one-off AI project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check)
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely)
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -4280,6 +4282,7 @@ Stop when, after full costs, there is no clear gain over the baseline by day 90,
 - [What should an AI automation proposal include before you sign it?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
 - [How do you know finance AI will pay for itself before you buy?](https://pratikbajoria.com/blog/2026-09-21-how-do-you-know-finance-ai-will-pay-for-itself-before-you-buy)
 - [The Monday morning test for any AI workflow](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow)
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -4507,6 +4510,7 @@ It can be, if the tool keeps the original image, shows its extracted fields for 
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
+- [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -4614,6 +4618,7 @@ If the vendor handles personal data of your customers, patients or staff on your
 - [Managed AI Transformation: When Is It Better Than a One-Off AI Project?](https://pratikbajoria.com/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project)
 - [AI Opportunity Audit](https://pratikbajoria.com/audit)
 - [How Do You Measure ROI on an AI Workflow in the First 90 Days?](https://pratikbajoria.com/blog/2026-12-20-how-do-you-measure-roi-on-an-ai-workflow-in-the-first-90-days)
+- [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely)
 - [All articles](https://pratikbajoria.com/blog)
 
 ---
@@ -5223,6 +5228,7 @@ Start with bounded document checks, receipt matching or bank-query tracking. Est
 This file is capped at about 450k characters. 70 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections.md)
+- [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI Agents for Startups: A Workflow Readiness Checklist for Founders](https://pratikbajoria.com/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders.md)
 - [AI Automation for Small Businesses: Five Workflows to Assess First](https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first.md)
 - [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework.md)
@@ -5233,7 +5239,6 @@ This file is capped at about 450k characters. 70 older articles are not included
 - [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely.md)
 - [Using AI for Ind AS Research and Disclosure Checklists](https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists.md)
 - [AI for GSTR-9 and GSTR-9C: What a CA Can Automate Before 31 December](https://pratikbajoria.com/blog/2026-11-09-ai-for-gstr-9-and-gstr-9c-what-a-ca-can-automate-before-31-december.md)
-- [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md)
 - [AI for Marketplace Seller Reconciliation in India: GST TCS and 194-O TDS](https://pratikbajoria.com/blog/2026-11-04-ai-for-marketplace-seller-reconciliation-in-india-gst-tcs-and-194-o-tds.md)
 - [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm.md)
