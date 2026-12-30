@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover) - When the person who built an AI workflow leaves, the workflow often stops being trusted. Here is what to write down, where to keep it, and how to check it works without them.
 - [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely) - AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
 - [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company) - A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.
 - [Tools for Founders, Small Businesses and CA Firms: Courses, Funnels, AI Content, SEO, Tax Filing and Market Research](https://pratikbajoria.com/blog/2026-12-28-tools-for-founders-and-ca-firms-courses-funnels-ai-content-seo-tax-and-markets) - Ten tools for selling courses, building funnels, keeping up with clients, making voiceovers and decks, tracking SEO, filing income tax and following markets: who each one suits, where it falls short, and what to check before you pay.

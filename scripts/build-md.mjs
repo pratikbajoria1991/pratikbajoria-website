@@ -94,6 +94,16 @@ for (const p of ordered) {
   parts.push(block);
   size += block.length + 2;
 }
+// The list of omitted articles also takes space: drop the oldest inlined posts until it fits.
+const omittedLine = (p) => `- [${p.title.replace(/[\[\]]/g, '')}](${mdUrlFor(p.path)})`.length + 1;
+let listSize = omitted.length ? 400 + omitted.reduce((n, p) => n + omittedLine(p), 0) : 0;
+while (omitted.length && size + listSize + reserve > FULL_CAP) {
+  const i = parts.map((b, idx) => [b, idx]).filter(([, idx]) => idx > 0).map(([, idx]) => idx).reverse()
+    .find((idx) => ordered.some((q) => q.section === 'posts' && parts[idx] === `---\n\n${strip(q.markdown)}`));
+  if (i === undefined) break;
+  const q = ordered.find((x) => x.section === 'posts' && parts[i] === `---\n\n${strip(x.markdown)}`);
+  size -= parts[i].length + 2; parts.splice(i, 1); omitted.unshift(q); listSize += omittedLine(q);
+}
 if (omitted.length) {
   parts.push(`---\n\n${heading(2, 'Articles not included in this file')}\n\nThis file is capped at about ${Math.round(FULL_CAP / 1000)}k characters. ${omitted.length} older articles are not included here; each is listed in ${SITE.url}/llms.txt and has its own markdown version:\n\n${list(omitted.map((p) => `[${p.title.replace(/[\[\]]/g, '')}](${mdUrlFor(p.path)})`))}`);
   console.warn(`build-md: llms-full.txt hit the ${FULL_CAP} character cap; ${omitted.length} posts listed but not inlined.`);

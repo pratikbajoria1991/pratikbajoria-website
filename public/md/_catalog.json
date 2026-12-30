@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-29",
-  "count": 109,
+  "generated": "2026-12-30",
+  "count": 110,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7824
+      "tokens": 7912
     },
     {
       "path": "/startup-operations",
@@ -663,6 +663,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover",
+      "url": "https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover",
+      "markdown": "https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover.md",
+      "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
+      "summary": "When the person who built an AI workflow leaves, the workflow often stops being trusted. Here is what to write down, where to keep it, and how to check it works without them.",
+      "section": "posts",
+      "lastModified": "2026-12-30",
+      "tokens": 2156
     },
     {
       "path": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely",
