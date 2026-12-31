@@ -2,7 +2,7 @@
 
 > Pratik Bajoria is a Chartered Accountant and ex-Big 4 AI implementation consultant helping companies create measurable P&L impact. Consulting entity is primary; Findost is product proof.
 
-Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-30
+Source: https://pratikbajoria.com · Index: https://pratikbajoria.com/llms.txt · Last updated: 2026-12-31
 
 ---
 
@@ -1191,6 +1191,7 @@ Share your sector, state, approximate business stage and a short description of 
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Should a Startup’s First Finance Stack in India Look Like?](https://pratikbajoria.com/blog/2026-12-31-what-should-a-startup-s-first-finance-stack-in-india-look-like) - Your first finance stack does not need to be expensive. It needs six parts that talk to each other, one owner, and accounting software that meets India’s audit trail rule.
 - [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover) - When the person who built an AI workflow leaves, the workflow often stops being trusted. Here is what to write down, where to keep it, and how to check it works without them.
 - [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely) - AI can cut the time a professional services firm spends on proposals, but only if client data, pricing and promises stay under human control. Here is a safe workflow.
 - [Who Should Own AI in a 50 to 500 Person Company?](https://pratikbajoria.com/blog/2026-12-28-who-should-own-ai-in-a-50-to-500-person-company) - A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.
@@ -2338,6 +2339,128 @@ Try the free [Scorecard](https://pratikbajoria.com/scorecard), review the [Audit
 - [Scorecard](https://pratikbajoria.com/scorecard)
 - [Audit](https://pratikbajoria.com/audit)
 - [CA Pratik Bajoria](https://pratikbajoria.com/about)
+
+---
+
+# What Should a Startup’s First Finance Stack in India Look Like?
+
+> Your first finance stack does not need to be expensive. It needs six parts that talk to each other, one owner, and accounting software that meets India’s audit trail rule.
+
+Canonical: https://pratikbajoria.com/blog/2026-12-31-what-should-a-startup-s-first-finance-stack-in-india-look-like
+Last updated: 2026-12-31
+
+Startup operations · 2026-12-31 · 6 min read
+
+A startup’s first finance stack in India needs six parts: a separate business bank account, accounting software that keeps an audit trail, an invoicing and collections tool, a way to capture expenses and bills, payroll once you hire, and a compliance calendar with a shared document folder. Start with the fewest tools that cover these six, connect them to one set of books, and give one person the job of closing the books every month. Buy more software only when a real problem shows up, not before.
+
+Many founders do the opposite. They sign up for a payments app, a spend card, a payroll tool and a dashboard in the first quarter, and none of them feed the same ledger. The result looks modern but cannot answer simple questions, such as how much cash is left or which customer has not paid. This guide sets out what each part must do, so you can pick tools that fit together.
+
+## Part 1: A separate business bank account
+
+Everything starts here. Keep business money in a current account in the company’s name, and never mix it with a founder’s personal account. Every other tool will read from this account, so choose a bank that gives you a clean statement download or a feed your accounting software can import.
+
+- Open the account in the company’s name as soon as incorporation is done.
+- Give payment approval to at least two people, so one person alone cannot move large sums.
+- Pay founders a salary or reimburse them through the books, never by personal transfers that nobody records.
+
+## Part 2: Accounting software that meets India’s rules
+
+This is the core of the stack, and it is the one choice that carries a legal requirement. Since 1 April 2023, every company in India that keeps its books in accounting software must use software that records an audit trail, an edit log of each change with the date and the person who made it, and the audit trail cannot be switched off. The same rules require books kept in electronic form to have a daily backup on servers physically located in India ([SR Batliboi on the audit trail rule](https://www.srbatliboi.in/article/audit-trail-implementation-challenges-and-learnings-from-first-year); [Microsoft Learn on Rule 3(5)](https://learn.microsoft.com/en-us/dynamics365/finance/localizations/india/india-audit-trail-edit)).
+
+- Confirm the audit trail is on and cannot be disabled by a normal user.
+- Confirm a daily backup is kept on servers in India, and note who can restore it.
+- Set up a chart of accounts once, with your accountant, and do not let everyone add new ledgers.
+
+In practice, that rules out keeping the company’s books in a plain spreadsheet. Guidance on the rule notes that a spreadsheet used as part of the books of account also attracts the audit trail requirement, which most spreadsheets cannot meet. Popular Indian options such as TallyPrime and Zoho Books offer audit trail settings, but check the current version, confirm the setting is on, and ask the vendor where backups are stored.
+
+If you already use TallyPrime, the [guide to automating TallyPrime data entry without losing control](https://pratikbajoria.com/blog/2026-10-22-ai-for-tally-prime-automating-data-entry-without-losing-control-of-the-books) shows where automation helps and where a person must still check.
+
+## Part 3: Invoicing and collections
+
+Cash comes in through invoices, so this part matters more than any dashboard. Your invoicing tool should create GST-compliant invoices, post them straight into the accounting software, and show which invoices are overdue.
+
+- Use one invoice numbering series per GSTIN, issued from one tool.
+- Match every customer payment to an invoice in the books, not just in the bank.
+- Review overdue invoices every week, with a named person who follows up.
+
+Watch the e-invoicing rule as you grow. Under GST, e-invoicing is mandatory for registered businesses whose aggregate turnover crossed ₹5 crore in any financial year from 2017-18 onwards, under CBIC Notification No. 10/2023 ([GST e-invoice portal notifications](https://einvoice1.gst.gov.in/Others/Notifications)). Turnover is counted across all GSTINs on one PAN, and once you cross the line it keeps applying even if sales fall later. Pick an invoicing tool that can generate e-invoices now, so you do not have to switch in a hurry.
+
+The [MSME invoice follow-up workflow](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections) sets out a simple weekly routine.
+
+## Part 4: Expenses, bills and vendor payments
+
+Every rupee that goes out needs a bill or receipt behind it, especially if you want to claim GST input credit. Pick one place where vendor bills and employee expense receipts are collected, approved and then posted to the books.
+
+- Collect bills in one inbox or folder, not across personal WhatsApp chats.
+- Approve before you pay, and record who approved.
+- Deduct TDS where the law requires it at the time of payment, with your accountant’s guidance on which payments are covered.
+
+## Part 5: Payroll, once you hire
+
+You do not need a payroll tool for the founders alone. Once you have employees, use a payroll process that calculates salary, TDS on salary and statutory deductions such as provident fund where they apply, and posts one summary journal into the accounting software each month. Keep salary details visible only to the people who need them.
+
+## Part 6: A compliance calendar and one document folder
+
+The last part is not software at all. Keep a shared calendar of every filing date your company has, such as GST returns, TDS payments and returns, and annual company filings, with an owner for each. Keep one folder, with clear access rights, for incorporation documents, board minutes, agreements, invoices and filed returns.
+
+This folder is what investors ask for later. The [checklist for investor due diligence](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence) shows how a tidy folder from day one saves weeks when a term sheet arrives.
+
+## How the six parts should connect
+
+The test of a good first stack is simple: can you close last month’s books within the first two weeks of this month and explain the cash balance? To pass, the six parts should feed one ledger.
+
+- The bank feed and invoices flow into the accounting software.
+- Approved bills and expenses flow into the accounting software.
+- Payroll posts one journal a month.
+- One person reconciles the bank, reviews overdue invoices and closes the month.
+- A short monthly report goes to the founders.
+
+When that report needs to grow into something investors read, the guide to [building a monthly MIS pack investors actually read](https://pratikbajoria.com/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read) is the next step.
+
+## When to add more tools
+
+Add a tool only when one of these shows up: month-end close keeps slipping, the same data is typed twice, approvals are lost, or you cannot see cash for the next few months. Then fix that one problem. A spend card, a forecasting tool or an AI assistant for bank categorisation can all help, but each should post into the same books.
+
+This guide is general information, not tax or legal advice. Confirm your GST, TDS and company law obligations with a qualified professional who acts for your company.
+
+If you are setting up operations more broadly, the [startup operations page](https://pratikbajoria.com/startup-operations) and the [90-day startup operations blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint) cover the rest of the first quarter.
+
+## Frequently asked questions
+
+### What finance tools does an Indian startup need first?
+
+A separate business bank account, accounting software with an audit trail, an invoicing tool that posts into the books, one place to collect and approve bills and expenses, payroll once you hire, and a compliance calendar with a shared document folder.
+
+### Can a startup keep its books in Excel or Google Sheets?
+
+For a company, it is risky. Since 1 April 2023, companies that keep books in accounting software must use software with an audit trail that cannot be disabled, and guidance on the rule treats spreadsheets used as books of account as covered too. Most spreadsheets cannot meet that requirement.
+
+### When does a startup need e-invoicing under GST?
+
+E-invoicing is mandatory once aggregate turnover across all GSTINs on the same PAN crosses ₹5 crore in any financial year from 2017-18 onwards. Once it applies, it continues even if turnover later falls.
+
+### Does accounting data have to be stored in India?
+
+The Companies (Accounts) Rules require a daily backup of books kept in electronic form on servers physically located in India. Ask your software vendor where backups are stored and confirm this in writing.
+
+### Who should own the finance stack in a small startup?
+
+One named person, often a founder at first, should own the monthly close: reconciling the bank, reviewing overdue invoices and sending a short report. An outside accountant can do the work, but someone inside the company must still review it.
+
+## Sources
+
+- [SR Batliboi: Audit trail implementation challenges and learnings from the first year](https://www.srbatliboi.in/article/audit-trail-implementation-challenges-and-learnings-from-first-year)
+- [Microsoft Learn: Audit trail and edit logs for accounting software in India (Rule 3(5) daily backup)](https://learn.microsoft.com/en-us/dynamics365/finance/localizations/india/india-audit-trail-edit)
+- [GST e-invoice portal: notifications, including Notification No. 10/2023 Central Tax](https://einvoice1.gst.gov.in/Others/Notifications)
+
+*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
+
+*Educational content; not financial, investment, or legal advice.*
+
+## Related
+- [India Startup Operations: A Practical 90-Day Setup Blueprint](https://pratikbajoria.com/blog/2026-12-16-india-startup-operations-a-practical-90-day-setup-blueprint)
+- [What Does a Startup Need Ready Before Investor Due Diligence?](https://pratikbajoria.com/blog/2026-12-19-what-does-a-startup-need-ready-before-investor-due-diligence)
+- [All articles](https://pratikbajoria.com/blog)
 
 ---
 
@@ -5063,172 +5186,13 @@ Start with a draft for authorised staff to review. Keep approval with a person f
 
 ---
 
-# AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide
-
-> Map an AI-assisted sales workflow from enquiry to meeting with clean CRM data, transparent qualification, approved follow-up and human ownership.
-
-Canonical: https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide
-Last updated: 2026-12-13
-
-Sales operations · 2026-12-13 · 4 min read
-
-Sales teams often lose momentum between an inbound enquiry, a first response and a correctly updated CRM record. AI can help classify an enquiry, summarise the context and prepare a follow-up, but the workflow still needs clear ownership and a reliable source for every customer-facing claim.
-
-A sensible sales automation project improves hand-offs without turning a score into an unsupported judgement about a person or company. Begin with one channel and one stage, define what a qualified hand-off means for your own sales process, and measure whether representatives spend less time correcting records or chasing missing context.
-
-## Map the path from enquiry to a human-owned next step
-
-Draw the current process from form, email or referral through acknowledgement, qualification, assignment, meeting and CRM update. Mark each data field, decision, system and person involved. Include cases that do not fit the standard route, such as an existing customer, a partner referral, a duplicate enquiry or a request that needs support rather than sales.
-
-For each stage, define a named owner and a completion condition. An enquiry is not “handled” merely because an automated acknowledgement went out. A useful hand-off contains the original request, source channel, verified contact details, missing information and the next action for the representative.
-
-## Use transparent qualification rules and preserve uncertainty
-
-Write down the qualification signals the sales team already uses, such as stated need, product fit, region served, timing or an explicit budget range. Distinguish customer-provided facts from model-generated summaries. If information is absent, record “unknown” and ask a relevant question rather than filling the gap with a guess.
-
-An AI score should help prioritise a queue, not silently reject a lead or determine access to an opportunity. Check whether the fields used are appropriate, whether the score behaves differently across sources, and whether sales representatives can correct it. OECD material on SME AI adoption highlights that adoption depends on more than access to tools; data, skills and integration with existing processes matter too [OECD SME AI adoption](https://www.oecd.org/en/topics/sub-issues/ai-adoption-by-small-and-medium-sized-enterprises.html).
-
-## Keep CRM updates reviewable and customer data bounded
-
-Start with low-risk updates: normalise a company name, identify a possible duplicate, summarise the request and suggest an owner. Show source text beside extracted fields. Require a representative to approve uncertain values, changes to account ownership and any update that could materially affect a customer relationship.
-
-Inventory the personal data collected in forms and messages, why the business needs each field, where it is stored and which vendors receive it. The Digital Personal Data Protection Act, 2023 is the statutory text; confirm current commencement, rules and business-specific obligations with the accountable privacy or legal owner before deployment [DPDP Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf). Restrict access, set retention rules and give the workflow a clear deletion or correction path.
-
-## Make follow-up useful, consent-aware and easy to stop
-
-A follow-up draft should refer to the actual enquiry and offer one clear next step. Use approved templates and ensure the representative can edit or discard the draft. Avoid sending a sequence merely because a timer expired: stop when a person replies, opts out, the lead is disqualified, the contact is incorrect or an employee takes ownership.
-
-Record the message channel, approval, send time and resulting status in the CRM. Keep channel permissions and applicable communication requirements under review; the workflow should not infer permission from a scraped address or an old interaction. Give staff an immediate pause control and a manual route for urgent or sensitive requests.
-
-## Pilot for quality and pipeline movement, not automation volume
-
-Set a baseline for time to first meaningful response, required fields complete, duplicate rate, time spent correcting CRM records, accepted hand-offs, meetings booked and no-show rate. Define each measure precisely and segment by channel or team. Do not claim the automation caused a change unless the comparison accounts for seasonality, staffing, campaign mix and other material changes.
-
-Run a small pilot in shadow or draft mode, review a sample of routine and edge cases, and ask representatives where the suggestions added or removed work. NIST’s AI RMF Core offers a practical structure for assigning governance, mapping context, measuring performance and managing risk through the lifecycle [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/). Expand only after the process owner accepts the evidence and monitoring plan.
-
-## Frequently asked questions
-
-### What part of sales should a business automate first?
-
-Start with a repeated, bounded hand-off such as capturing enquiry details, checking required fields, identifying possible duplicates or preparing a follow-up draft. Keep qualification and ownership rules visible.
-
-### Can AI decide which leads a sales team should ignore?
-
-Do not make a generated score an unreviewable rejection rule. Preserve uncertainty, show the signals used, monitor for uneven outcomes and allow staff to correct the result.
-
-### How can a company measure AI sales automation?
-
-Measure response time, record completeness, duplicates, correction effort, accepted hand-offs and meetings. Define the baseline and comparison period before attributing any change to automation.
-
-### Can AI send sales messages automatically?
-
-Begin with approved drafts and human approval. Apply channel-specific permissions and stop rules, log the decision, and keep a fast pause mechanism for replies, opt-outs and exceptions.
-
-## Sources
-
-- [NIST AI Risk Management Framework Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
-- [Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf)
-- [OECD, AI adoption by small and medium-sized enterprises](https://www.oecd.org/en/topics/sub-issues/ai-adoption-by-small-and-medium-sized-enterprises.html)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
-- [Find the right workflow to automate](https://pratikbajoria.com/scorecard)
-- [The AI Opportunity Audit](https://pratikbajoria.com/audit)
-- [AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook](https://pratikbajoria.com/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
-# India Export Operations in 2026: Update Your Workflow for RBI’s New Rules
-
-> A checklist for Indian exporters reviewing transaction dates, invoices, delivery evidence, authorised-dealer coordination and exceptions under RBI’s 2026 trade rules.
-
-Canonical: https://pratikbajoria.com/blog/2026-12-12-india-export-operations-in-2026-update-your-workflow-for-rbi-s-new-rules
-Last updated: 2026-12-12
-
-Cross-border operations · 2026-12-12 · 4 min read
-
-Export operations span commercial, delivery, finance and authorised-dealer bank teams. A missed hand-off can leave people unsure which document or event is blocking closure.
-
-The RBI’s 2026 Foreign Exchange Management (Export and Import of Goods and Services) Regulations took effect on 1 October 2026. RBI later issued amendments and FAQs, so teams should refresh procedures against the current official text and their bank’s instructions instead of reusing an old checklist without review [RBI notification](https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13277).
-
-## Decide which rule set applies
-
-Register transaction type—goods, software or services, or merchanting trade—along with initiation date, contract and invoice references, authorised dealer and closure owner. RBI’s FAQ says the new rules govern transactions undertaken on or after 1 October 2026; transactions initiated earlier continue under the framework in force at commencement [RBI FAQ](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQSEDF20112026.pdf).
-
-Do not classify an older open item from payment receipt date alone. The transition may depend on when the underlying transaction began and its type. Flag legacy items for review rather than letting an automated rule decide from one invoice date. Store the applicable regulation version and amendment date in the internal procedure. RBI’s November release describes the second amendment and its effective date [RBI amendment release](https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64009).
-
-## Map documents and operational hand-offs
-
-Link each transaction’s contract or order, invoice, shipment or service-delivery evidence, applicable export declaration, bank submission, receipt and reconciliation. Assign an owner to each transition and specify the evidence that completes it. Preserve originals and log corrections, submissions, queries and responses.
-
-Goods and service exports do not necessarily share documents or trigger events. Use separate checklists by transaction type and ask trade and banking owners to review edge cases. Do not assume one declaration form applies to every transaction; consult current rules and authorised dealer guidance. Create an exception queue for missing records, wrong references, partial receipts, deductions, cancelled orders and bank clarifications.
-
-## Automate completeness checks, not legal conclusions
-
-Automation can compare required fields across an invoice, contract and delivery record; flag missing references; identify an unmatched receipt; and prepare a document pack or query draft. Start with read-only checks and human approval. Detecting a missing field is not the same as deciding that a regulatory obligation is satisfied.
-
-Version control logic. Each alert should show its source record, rule version and failed field. Route uncertain classification, amendments and non-standard terms to a competent reviewer. Restrict access by role, log changes and test on completed transactions before live use. Measure first-submission completeness, query resolution time, unmatched receipts and staff effort; attribute improvement only after a fair comparison.
-
-## Coordinate with the authorised dealer
-
-RBI’s January 2026 circular describes the revised framework as supporting ease of doing business and empowering authorised dealers to provide efficient service, while requiring them to ensure compliance with FEMA, related rules and Foreign Trade Policy [RBI circular](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13278&Mode=0). The bank relationship and transaction evidence therefore belong in the operating workflow.
-
-Ask your authorised dealer which fields, supporting documents, formats and escalation channels it expects. Record the answer and effective date in your SOP. Label bank-specific checklists and review them when the bank changes its process. Assign an owner and response target for clarifications, but do not promise a processing time your business or bank cannot control.
-
-## Refresh the process over four weeks
-
-In week one, inventory open transactions and identify transaction type and start date. In week two, compare the SOP with current RBI regulations, amendments, FAQs and authorised dealer guidance. In week three, test revised checklists and exception handling on completed items. In week four, train owners and schedule review of unresolved exceptions.
-
-Begin with a bounded process such as document completeness, invoice-to-receipt matching or bank-query tracking. Establish a baseline, confirm permissions and keep human review for exceptions. The free AI Opportunity Scorecard can help assess fit. For regulatory interpretation or unusual transactions, consult the authorised dealer and a qualified professional. This is an operational overview, not legal or foreign-exchange advice.
-
-## Frequently asked questions
-
-### When did RBI’s 2026 export and import regulations take effect?
-
-RBI says the Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 came into force on 1 October 2026. Check current amendments and the FAQ for your transaction.
-
-### Do the new rules apply to everything paid after 1 October?
-
-RBI’s FAQ distinguishes transactions undertaken on or after that date from transactions initiated earlier. Do not use receipt date alone; confirm transaction type and initiation facts against official guidance.
-
-### Can automation determine FEMA compliance?
-
-A workflow can check completeness, match references, surface exceptions and prepare documents. Regulatory interpretation, unusual transactions and final approval should remain with qualified reviewers.
-
-### What should an exporter automate first?
-
-Start with bounded document checks, receipt matching or bank-query tracking. Establish a baseline, confirm data access and keep human review for exceptions.
-
-## Sources
-
-- [RBI: FEMA Export and Import Regulations 2026, as amended](https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13277)
-- [RBI FAQ: New Trade Regulations](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQSEDF20112026.pdf)
-- [RBI press release: 2026 second amendment](https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64009)
-- [RBI circular RBI/2025-26/194](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13278&Mode=0)
-
-*Disclaimer: this article is general educational commentary. It is not legal, tax, audit or data-protection advice and does not create an adviser–client relationship. Laws, standards and thresholds change; check the current official text and take professional advice on your facts before acting.*
-
-*Educational content; not financial, investment, or legal advice.*
-
-## Related
-- [The AI Opportunity Scorecard](https://pratikbajoria.com/scorecard)
-- [Cross-border operations insights](https://pratikbajoria.com/blog)
-- [The AI Opportunity Audit](https://pratikbajoria.com/audit)
-- [All articles](https://pratikbajoria.com/blog)
-
----
-
 ## Articles not included in this file
 
-This file is capped at about 450k characters. 70 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
+This file is capped at about 450k characters. 72 older articles are not included here; each is listed in https://pratikbajoria.com/llms.txt and has its own markdown version:
 
+- [AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide](https://pratikbajoria.com/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide.md)
+- [India Export Operations in 2026: Update Your Workflow for RBI’s New Rules](https://pratikbajoria.com/blog/2026-12-12-india-export-operations-in-2026-update-your-workflow-for-rbi-s-new-rules.md)
 - [MSME Invoice Follow-Up: A Practical Workflow for Cleaner Collections](https://pratikbajoria.com/blog/2026-12-12-msme-invoice-follow-up-a-practical-workflow-for-cleaner-collections.md)
-- [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI Agents for Startups: A Workflow Readiness Checklist for Founders](https://pratikbajoria.com/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders.md)
 - [AI Automation for Small Businesses: Five Workflows to Assess First](https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first.md)
 - [AI Workflow Automation Across Business Functions: A Practical Selection Framework](https://pratikbajoria.com/blog/2026-12-10-ai-workflow-automation-across-business-functions-a-practical-selection-framework.md)
@@ -5239,6 +5203,7 @@ This file is capped at about 450k characters. 70 older articles are not included
 - [Income-tax Act, 2025 Transition: How a CA Firm Can Use AI to Remap Templates Safely](https://pratikbajoria.com/blog/2026-11-11-income-tax-act-2025-transition-how-a-ca-firm-can-use-ai-to-remap-templates-safely.md)
 - [Using AI for Ind AS Research and Disclosure Checklists](https://pratikbajoria.com/blog/2026-11-10-using-ai-for-ind-as-research-and-disclosure-checklists.md)
 - [AI for GSTR-9 and GSTR-9C: What a CA Can Automate Before 31 December](https://pratikbajoria.com/blog/2026-11-09-ai-for-gstr-9-and-gstr-9c-what-a-ca-can-automate-before-31-december.md)
+- [AI for Bank Statement Categorisation for Bookkeeping Clients in India](https://pratikbajoria.com/blog/2026-11-06-ai-for-bank-statement-categorisation-for-bookkeeping-clients-in-india.md)
 - [AI for Month-End Close in Indian Mid-Market Finance Teams](https://pratikbajoria.com/blog/2026-11-05-ai-for-month-end-close-in-indian-mid-market-finance-teams.md)
 - [AI for Marketplace Seller Reconciliation in India: GST TCS and 194-O TDS](https://pratikbajoria.com/blog/2026-11-04-ai-for-marketplace-seller-reconciliation-in-india-gst-tcs-and-194-o-tds.md)
 - [Updating Engagement Letters for AI Use in a CA Firm](https://pratikbajoria.com/blog/2026-11-04-updating-engagement-letters-for-ai-use-in-a-ca-firm.md)
