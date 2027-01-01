@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2026-12-31",
-  "count": 111,
+  "generated": "2027-01-01",
+  "count": 112,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 7999
+      "tokens": 8094
     },
     {
       "path": "/startup-operations",
@@ -663,6 +663,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2027-01-01-how-can-distributors-automate-dealer-stock-and-secondary-sales-reporting",
+      "url": "https://pratikbajoria.com/blog/2027-01-01-how-can-distributors-automate-dealer-stock-and-secondary-sales-reporting",
+      "markdown": "https://pratikbajoria.com/blog/2027-01-01-how-can-distributors-automate-dealer-stock-and-secondary-sales-reporting.md",
+      "title": "How Can Distributors Automate Dealer Stock and Secondary-Sales Reporting?",
+      "summary": "A plain guide for Indian distributors on automating dealer stock and secondary-sales reports: what to collect, how to collect it, where AI helps and what a person must still check.",
+      "section": "posts",
+      "lastModified": "2027-01-01",
+      "tokens": 2153
     },
     {
       "path": "/blog/2026-12-31-what-should-a-startup-s-first-finance-stack-in-india-look-like",
