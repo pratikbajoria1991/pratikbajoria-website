@@ -4,6 +4,7 @@
 
 Canonical: https://pratikbajoria.com/blog
 
+- [What Is Human-in-the-Loop AI, and Where Must a Person Stay in the Loop?](https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop) - Human-in-the-loop AI means a named person checks, approves or can stop what an AI system does before it counts. Here is where that person must stay, and how to set it up so the review is real.
 - [How Can Distributors Automate Dealer Stock and Secondary-Sales Reporting?](https://pratikbajoria.com/blog/2027-01-01-how-can-distributors-automate-dealer-stock-and-secondary-sales-reporting) - A plain guide for Indian distributors on automating dealer stock and secondary-sales reports: what to collect, how to collect it, where AI helps and what a person must still check.
 - [What Should a Startup’s First Finance Stack in India Look Like?](https://pratikbajoria.com/blog/2026-12-31-what-should-a-startup-s-first-finance-stack-in-india-look-like) - Your first finance stack does not need to be expensive. It needs six parts that talk to each other, one owner, and accounting software that meets India’s audit trail rule.
 - [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover) - When the person who built an AI workflow leaves, the workflow often stops being trusted. Here is what to write down, where to keep it, and how to check it works without them.

@@ -674,7 +674,8 @@ function inlineHtml(raw, sources) {
       return src && /^https:\/\//.test(src.url || '') ? `<a href="${escHtml(src.url)}" target="_blank" rel="noopener noreferrer">${label}</a>` : label;
     })
     .replace(/\[([^\]]+)\]\((\/[a-z0-9\-\/]*)\)/gi, (m, label, href) => `<a href="${href}">${label}</a>`)
-    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*([^*\s][^*]*[^*\s]|[^*\s])\*(?![*\w])/g, '$1<em>$2</em>');
 }
 function structuredBodyHtml(post, sources) {
   const out = [];

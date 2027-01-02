@@ -1,8 +1,8 @@
 {
   "site": "https://pratikbajoria.com",
   "name": "Pratik Bajoria — AI Implementation for Business",
-  "generated": "2027-01-01",
-  "count": 112,
+  "generated": "2027-01-02",
+  "count": 113,
   "routes": [
     {
       "path": "/",
@@ -72,7 +72,7 @@
       "summary": "Index of every article on pratikbajoria.com about AI for Chartered Accountants in India, AI automation, finance implementation and business tools, newest first, each with a one-line summary.",
       "section": "core",
       "lastModified": null,
-      "tokens": 8094
+      "tokens": 8190
     },
     {
       "path": "/startup-operations",
@@ -663,6 +663,16 @@
       "section": "posts",
       "lastModified": "2026-12-22",
       "tokens": 7189
+    },
+    {
+      "path": "/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop",
+      "url": "https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop",
+      "markdown": "https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop.md",
+      "title": "What Is Human-in-the-Loop AI, and Where Must a Person Stay in the Loop?",
+      "summary": "Human-in-the-loop AI means a named person checks, approves or can stop what an AI system does before it counts. Here is where that person must stay, and how to set it up so the review is real.",
+      "section": "posts",
+      "lastModified": "2027-01-02",
+      "tokens": 2390
     },
     {
       "path": "/blog/2027-01-01-how-can-distributors-automate-dealer-stock-and-secondary-sales-reporting",
