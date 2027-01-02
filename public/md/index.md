@@ -153,6 +153,24 @@ STEP 04
 
 Training, documentation and handover so the capability outlives the engagement. Optional retainer for the next horizon.
 
+Workflow walkthroughs 05 INDUSTRIES
+
+## See the work *before you automate.*
+
+Explore a practical example in each industry. Select a sector and follow the work from the incoming request through review and handoff.
+
+Illustrative workflow Interactive walkthrough
+
+### Client onboarding review
+
+Incomplete onboarding packs create repeated follow-ups. A workflow can organise documents and flag missing information for an authorised reviewer.
+
+1. Receive the onboarding pack
+2. Check for missing fields
+3. Reviewer approves the next step
+
+Examples use hypothetical workflows, not client results. Your controls, systems and data access determine the final design.
+
 Sectors I help 01 — 08
 
 ## Where I do my *best work.*

@@ -196,7 +196,7 @@ async function xbRobots(request, env) {
   try {
     const r = await env.ASSETS.fetch(internalAssetRequest(request, '/robots.txt'));
     if (r.status === 200) {
-      const main = await r.text();
+      const main = (await r.text()).replace(/\r\n?/g, '\n');
       const body = `# ${XB_HOST} (same rules as https://pratikbajoria.com/robots.txt)\n${main
         .split('\n')
         .filter((l) => !/^\s*(sitemap|host)\s*:/i.test(l) && !/^# pratikbajoria\.com robots\.txt/.test(l))
