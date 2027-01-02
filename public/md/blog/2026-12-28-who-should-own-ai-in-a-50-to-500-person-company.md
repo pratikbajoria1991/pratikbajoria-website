@@ -100,4 +100,5 @@ Keeps the tool and workflow register, reviews results against baselines, approve
 - [What Does an AI Readiness Assessment Check?](https://pratikbajoria.com/blog/2026-12-23-what-does-an-ai-readiness-assessment-check)
 - [How Can a Professional Services Firm Draft Proposals with AI Safely?](https://pratikbajoria.com/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely)
 - [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
+- [What is human-in-the-loop AI, and where must a person stay in the loop?](https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop)
 - [All articles](https://pratikbajoria.com/blog)

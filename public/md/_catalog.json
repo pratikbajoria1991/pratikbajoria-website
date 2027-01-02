@@ -682,7 +682,7 @@
       "summary": "A plain guide for Indian distributors on automating dealer stock and secondary-sales reports: what to collect, how to collect it, where AI helps and what a person must still check.",
       "section": "posts",
       "lastModified": "2027-01-01",
-      "tokens": 2153
+      "tokens": 2198
     },
     {
       "path": "/blog/2026-12-31-what-should-a-startup-s-first-finance-stack-in-india-look-like",
@@ -722,7 +722,7 @@
       "summary": "A plain guide for Indian founders and leadership teams on who should own AI as the company grows from 50 to 500 people, and what that owner actually does each month.",
       "section": "posts",
       "lastModified": "2026-12-28",
-      "tokens": 2434
+      "tokens": 2481
     },
     {
       "path": "/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme",
@@ -772,7 +772,7 @@
       "summary": "A plain guide for Indian mid-market owners: the six areas a real AI readiness assessment checks, what the report should give you, and when to skip it.",
       "section": "posts",
       "lastModified": "2026-12-23",
-      "tokens": 2399
+      "tokens": 2446
     },
     {
       "path": "/blog/2026-12-22-how-should-a-founder-build-a-monthly-mis-pack-investors-actually-read",
@@ -902,7 +902,7 @@
       "summary": "A practical guide to choosing a small-business workflow for AI automation, measuring the baseline, setting human review and deciding whether to scale.",
       "section": "posts",
       "lastModified": "2026-12-11",
-      "tokens": 2060
+      "tokens": 2108
     },
     {
       "path": "/blog/2026-12-11-ai-agents-for-startups-a-workflow-readiness-checklist-for-founders",
@@ -922,7 +922,7 @@
       "summary": "A practical way to compare sales, customer service, operations and finance workflows before choosing an AI automation pilot, with measures and review gates.",
       "section": "posts",
       "lastModified": "2026-12-10",
-      "tokens": 2337
+      "tokens": 2383
     },
     {
       "path": "/blog/2026-11-11-ai-for-virtual-cfo-services-mis-packs-clients-actually-read",
@@ -1002,7 +1002,7 @@
       "summary": "Hiring help for AI automation in India? When an agency fits, when an independent consultant fits, and the questions to ask either before signing anything.",
       "section": "posts",
       "lastModified": "2026-11-24",
-      "tokens": 1835
+      "tokens": 1881
     },
     {
       "path": "/blog/2026-10-27-ai-agents-for-accounting-in-india-what-to-let-them-do-unsupervised",
@@ -1012,7 +1012,7 @@
       "summary": "AI agents can now act inside accounting systems, not just answer questions. A CA’s rule of thumb for which tasks they may run alone and which need a human gate.",
       "section": "posts",
       "lastModified": "2026-10-27",
-      "tokens": 1746
+      "tokens": 1793
     },
     {
       "path": "/blog/2026-10-26-ai-for-msmes-in-india-three-first-automations-that-pay-back",

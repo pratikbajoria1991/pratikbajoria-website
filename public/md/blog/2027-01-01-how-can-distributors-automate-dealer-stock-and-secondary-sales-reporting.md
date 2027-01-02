@@ -92,4 +92,5 @@ It can be. Where a dealer is an individual or sole proprietor, their details may
 ## Related
 - [How Do You Automate Purchase Order to Payment in a Manufacturing MSME?](https://pratikbajoria.com/blog/2026-12-27-how-do-you-automate-purchase-order-to-payment-in-a-manufacturing-msme)
 - [Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?](https://pratikbajoria.com/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits)
+- [How Do You Document an AI Workflow So It Survives Staff Turnover?](https://pratikbajoria.com/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover)
 - [All articles](https://pratikbajoria.com/blog)

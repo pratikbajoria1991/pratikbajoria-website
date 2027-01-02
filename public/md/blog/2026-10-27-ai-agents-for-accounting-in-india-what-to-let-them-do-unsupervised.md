@@ -74,4 +74,5 @@ Allow read-only and reversible preparation, put a human gate on actions that cha
 - [AI controls checklist for CA firms in India](https://pratikbajoria.com/blog/ai-controls-checklist-ca-firms-india)
 - [AI automation in India: a practical hub for business owners](https://pratikbajoria.com/ai-automation-in-india)
 - [AI for internal audit in Indian companies](https://pratikbajoria.com/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point)
+- [What is human-in-the-loop AI, and where must a person stay in the loop?](https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop)
 - [All articles](https://pratikbajoria.com/blog)

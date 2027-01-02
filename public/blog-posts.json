@@ -260,6 +260,10 @@
       {
         "title": "Can WhatsApp Automate Order Updates for an Indian MSME, and Where Are the Limits?",
         "url": "/blog/2026-12-21-can-whatsapp-automate-order-updates-for-an-indian-msme-and-where-are-the-limits"
+      },
+      {
+        "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
+        "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
       }
     ],
     "keywords": [
@@ -929,6 +933,10 @@
       {
         "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
         "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
+      },
+      {
+        "title": "What is human-in-the-loop AI, and where must a person stay in the loop?",
+        "url": "/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop"
       }
     ],
     "keywords": [
@@ -1810,6 +1818,10 @@
       {
         "title": "What should an AI automation proposal include before you sign it?",
         "url": "/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it"
+      },
+      {
+        "title": "What is human-in-the-loop AI, and where must a person stay in the loop?",
+        "url": "/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop"
       }
     ],
     "keywords": [
@@ -3895,6 +3907,10 @@
       {
         "title": "How Can an MSME Collect GST Invoices From Vendors Automatically Without Losing Control?",
         "url": "/blog/2026-12-18-how-can-an-msme-collect-gst-invoices-from-vendors-automatically-without-losing-control"
+      },
+      {
+        "title": "AI Sales Workflow Automation: A Practical Lead-to-Meeting Operating Guide",
+        "url": "/blog/2026-12-13-ai-sales-workflow-automation-a-practical-lead-to-meeting-operating-guide"
       }
     ],
     "keywords": [
@@ -4190,6 +4206,10 @@
       {
         "title": "AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook",
         "url": "/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook"
+      },
+      {
+        "title": "How Can a Professional Services Firm Draft Proposals with AI Safely?",
+        "url": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely"
       }
     ],
     "keywords": [
@@ -5711,6 +5731,10 @@
       {
         "title": "Managed AI Transformation: When Is It Better Than a One-Off AI Project?",
         "url": "/blog/2026-12-16-managed-ai-transformation-when-is-it-better-than-a-one-off-ai-project"
+      },
+      {
+        "title": "How Can a Professional Services Firm Draft Proposals with AI Safely?",
+        "url": "/blog/2026-12-29-how-can-a-professional-services-firm-draft-proposals-with-ai-safely"
       }
     ],
     "keywords": [
@@ -5895,6 +5919,10 @@
       {
         "title": "AI for internal audit in Indian companies",
         "url": "/blog/2026-10-08-ai-for-internal-audit-in-indian-companies-a-practical-starting-point"
+      },
+      {
+        "title": "What is human-in-the-loop AI, and where must a person stay in the loop?",
+        "url": "/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop"
       }
     ],
     "keywords": [
@@ -8822,7 +8850,13 @@
     "affiliate": {
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
-    "seoTitle": "WhatsApp Automation That Still Feels Like Care"
+    "seoTitle": "WhatsApp Automation That Still Feels Like Care",
+    "related": [
+      {
+        "title": "AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook",
+        "url": "/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook"
+      }
+    ]
   },
   {
     "id": "2026-09-27-hubspot-vs-spreadsheet-crm-the-real-switching-cost",
@@ -9030,7 +9064,13 @@
     "affiliate": {
       "disclosure": "Tool links go to the vendor’s official site unless an affiliate URL is configured. Recommendations are based on fit for finance, ops and AI implementation — not on commission."
     },
-    "seoTitle": "Ecommerce Reconciliation: Where Automation Helps"
+    "seoTitle": "Ecommerce Reconciliation: Where Automation Helps",
+    "related": [
+      {
+        "title": "AI Customer Support Automation for Indian E-Commerce: A Human-Review Playbook",
+        "url": "/blog/2026-12-13-ai-customer-support-automation-for-indian-e-commerce-a-human-review-playbook"
+      }
+    ]
   },
   {
     "id": "2026-09-19-ai-governance-for-mid-market-teams-who-do-not-have-a-chief-ai-officer",
@@ -9067,6 +9107,10 @@
       {
         "title": "How Do You Document an AI Workflow So It Survives Staff Turnover?",
         "url": "/blog/2026-12-30-how-do-you-document-an-ai-workflow-so-it-survives-staff-turnover"
+      },
+      {
+        "title": "What is human-in-the-loop AI, and where must a person stay in the loop?",
+        "url": "/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop"
       }
     ]
   },

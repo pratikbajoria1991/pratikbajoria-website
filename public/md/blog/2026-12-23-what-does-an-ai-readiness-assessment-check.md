@@ -114,4 +114,5 @@ Often, yes. With one simple workflow, a named owner and no personal data, a smal
 - [The Monday Morning Test for any AI workflow](https://pratikbajoria.com/blog/2026-09-29-the-monday-morning-test-for-any-ai-workflow)
 - [AI automation for small businesses: five workflows to assess first](https://pratikbajoria.com/blog/2026-12-11-ai-automation-for-small-businesses-five-workflows-to-assess-first)
 - [What should an AI automation proposal include before you sign it?](https://pratikbajoria.com/blog/2026-12-17-what-should-an-ai-automation-proposal-include-before-you-sign-it)
+- [What is human-in-the-loop AI, and where must a person stay in the loop?](https://pratikbajoria.com/blog/2027-01-02-what-is-human-in-the-loop-ai-and-where-must-a-person-stay-in-the-loop)
 - [All articles](https://pratikbajoria.com/blog)
